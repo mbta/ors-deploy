@@ -4,9 +4,19 @@
 
 ors:
   engine:
+    init_threads: 1
+    graphs_data_access: MMAP
+    preparation_type: FOLDER
     profile_default:
       build:
         source_file: /home/ors/files/data.osm.pbf
+      service:
+        maximum_distance: 100000
+        execution:
+          methods:
+            core:
+              active_landmarks: 6
+
     elevation:
       # Disabling elevation for now because ORS tries to download
       # elevation data from URL's that are not always available,
@@ -51,15 +61,9 @@ ors:
             HeavyVehicle:
               restrictions: true
             WaySurfaceType:
-      service:
-       maximum_distance: 100000
-       execution:
-         methods:
-           core:
-             active_landmarks: 6
 
 logging:
   level:
-    root: DEBUG
+    root: INFO
     org:
       heigit: INFO
