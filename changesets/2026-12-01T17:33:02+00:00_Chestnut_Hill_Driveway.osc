@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8645609">
+		<nd ref="61349210"/>
+		<nd ref="9661173233"/>
+		<nd ref="3305060496"/>
+		<nd ref="61349211"/>
+		<nd ref="61350967"/>
+		<nd ref="9661173247"/>
+		<nd ref="3305060471"/>
+		<nd ref="3305060472"/>
+		<nd ref="61350965"/>
+		<nd ref="3321902397"/>
+		<nd ref="3321902401"/>
+		<nd ref="61350971"/>
+		<nd ref="3321902396"/>
+		<nd ref="3321902400"/>
+		<nd ref="3321902398"/>
+		<nd ref="61350959"/>
+		<nd ref="3321902399"/>
+		<nd ref="3321902395"/>
+		<nd ref="61350957"/>
+		<nd ref="61350963"/>
+		<nd ref="61350961"/>
+		<nd ref="61350983"/>
+		<nd ref="3321919882"/>
+		<nd ref="3321919878"/>
+		<nd ref="61350981"/>
+		<nd ref="3321919872"/>
+		<nd ref="3321919876"/>
+		<nd ref="61350987"/>
+		<nd ref="3321919870"/>
+		<nd ref="61350985"/>
+		<nd ref="3321919881"/>
+		<nd ref="61350976"/>
+		<nd ref="3321919880"/>
+		<nd ref="61350974"/>
+		<nd ref="3321919879"/>
+		<nd ref="3297667568"/>
+		<nd ref="3321919871"/>
+		<nd ref="61350978"/>
+		<nd ref="3321919874"/>
+		<nd ref="61350935"/>
+		<nd ref="8413761094"/>
+		<nd ref="8282023789"/>
+		<nd ref="61350937"/>
+		<nd ref="61350939"/>
+		<nd ref="3321977776"/>
+		<nd ref="3321977777"/>
+		<nd ref="61350941"/>
+		<nd ref="3322103084"/>
+		<nd ref="61350927"/>
+		<nd ref="3322103083"/>
+		<nd ref="3322103082"/>
+		<nd ref="9661173279"/>
+		<nd ref="61350929"/>
+		<nd ref="61350931"/>
+		<nd ref="8413761062"/>
+		<nd ref="8413761063"/>
+		<nd ref="8282023782"/>
+		<nd ref="61350950"/>
+		<nd ref="3324407278"/>
+		<nd ref="3324407277"/>
+		<nd ref="3324407283"/>
+		<nd ref="61350952"/>
+		<nd ref="3324407284"/>
+		<nd ref="3324407279"/>
+		<nd ref="61350954"/>
+		<nd ref="61350956"/>
+		<nd ref="3324407276"/>
+		<nd ref="61350942"/>
+		<nd ref="61350944"/>
+		<nd ref="61350946"/>
+		<nd ref="3324407280"/>
+		<nd ref="3324407281"/>
+		<nd ref="3324407282"/>
+		<nd ref="61350948"/>
+		<nd ref="3324407275"/>
+		<nd ref="8645420058"/>
+		<nd ref="3306736330"/>
+		<nd ref="61351030"/>
+		<nd ref="3306736337"/>
+		<nd ref="61351028"/>
+		<nd ref="3306736334"/>
+		<nd ref="61351026"/>
+		<nd ref="3306736331"/>
+		<nd ref="61351024"/>
+		<nd ref="3306736335"/>
+		<nd ref="61351023"/>
+		<nd ref="61349226"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="145064"/>
+		<tag k="name" v="Chestnut Hill Driveway"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="323900484">
+		<nd ref="61366400"/>
+		<nd ref="13946457773"/>
+		<nd ref="3306736341"/>
+		<nd ref="8562145486"/>
+		<nd ref="3306736329"/>
+		<nd ref="3306736339"/>
+		<nd ref="3306736326"/>
+		<nd ref="61349226"/>
+		<nd ref="61349217"/>
+		<nd ref="61349215"/>
+		<nd ref="61349221"/>
+		<nd ref="13946457774"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="145064"/>
+		<tag k="name" v="Chestnut Hill Driveway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.5"/>
+	</way>
+  </modify>
+</osmChange>

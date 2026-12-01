@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="9184291">
+		<nd ref="68348909"/>
+		<nd ref="68328696"/>
+		<nd ref="68310450"/>
+		<nd ref="68329001"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="massgis:way_id" v="121168"/>
+		<tag k="name" v="Pine Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091501"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9242077">
+		<nd ref="69134085"/>
+		<nd ref="7656515441"/>
+		<nd ref="69172286"/>
+		<nd ref="7656515442"/>
+		<nd ref="7656515443"/>
+		<nd ref="1463570231"/>
+		<nd ref="7656515444"/>
+		<nd ref="10114824095"/>
+		<nd ref="1463570223"/>
+		<nd ref="7656515445"/>
+		<nd ref="69138129"/>
+		<nd ref="7656515446"/>
+		<nd ref="69132888"/>
+		<nd ref="69155525"/>
+		<nd ref="69126650"/>
+		<nd ref="69141300"/>
+		<nd ref="1463570234"/>
+		<nd ref="1463570208"/>
+		<nd ref="69145603"/>
+		<nd ref="69171346"/>
+		<nd ref="69119875"/>
+		<nd ref="69114679"/>
+		<nd ref="69138861"/>
+		<nd ref="69111100"/>
+		<nd ref="69151801"/>
+		<nd ref="69164630"/>
+		<nd ref="69129967"/>
+		<nd ref="69167271"/>
+		<nd ref="69156989"/>
+		<nd ref="69114775"/>
+		<nd ref="69166121"/>
+		<nd ref="69133819"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185171"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Pine Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094103"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="9327971">
+		<nd ref="70325856"/>
+		<nd ref="70295944"/>
+		<nd ref="70377826"/>
+		<nd ref="8320697516"/>
+		<nd ref="70311036"/>
+		<nd ref="70330791"/>
+		<nd ref="70400908"/>
+		<nd ref="70329974"/>
+		<nd ref="70368379"/>
+		<nd ref="70312120"/>
+		<nd ref="70346789"/>
+		<nd ref="70346285"/>
+		<nd ref="70300794"/>
+		<nd ref="70357534"/>
+		<nd ref="70370852"/>
+		<nd ref="70365404"/>
+		<nd ref="70355219"/>
+		<nd ref="70378191"/>
+		<nd ref="70397818"/>
+		<nd ref="70321246"/>
+		<nd ref="70373752"/>
+		<nd ref="70299132"/>
+		<nd ref="70353700"/>
+		<nd ref="70357040"/>
+		<nd ref="70385359"/>
+		<nd ref="70341160"/>
+		<nd ref="70328727"/>
+		<nd ref="70391864"/>
+		<nd ref="70327522"/>
+		<nd ref="70399349"/>
+		<nd ref="70397011"/>
+		<nd ref="70380545"/>
+		<nd ref="70304669"/>
+		<nd ref="70357532"/>
+		<nd ref="70314372"/>
+		<nd ref="70333323"/>
+		<nd ref="70351636"/>
+		<nd ref="70310918"/>
+		<nd ref="70381223"/>
+		<nd ref="70396782"/>
+		<nd ref="70335957"/>
+		<nd ref="70302100"/>
+		<nd ref="70333256"/>
+		<nd ref="70369678"/>
+		<nd ref="70390486"/>
+		<nd ref="70306649"/>
+		<nd ref="70300191"/>
+		<nd ref="70293781"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122006"/>
+		<tag k="name" v="Pine Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092036"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9637032">
+		<nd ref="75217304"/>
+		<nd ref="75226376"/>
+		<nd ref="75222106"/>
+		<nd ref="6907939539"/>
+		<nd ref="7640951207"/>
+		<nd ref="7640951087"/>
+		<nd ref="75203597"/>
+		<nd ref="75211738"/>
+		<nd ref="7952955947"/>
+		<nd ref="7640951101"/>
+		<nd ref="7640951119"/>
+		<nd ref="7952955944"/>
+		<nd ref="7963884020"/>
+		<nd ref="7640951121"/>
+		<nd ref="7963884023"/>
+		<nd ref="7963884025"/>
+		<nd ref="7595973336"/>
+		<nd ref="7640951120"/>
+		<nd ref="75227105"/>
+		<nd ref="7640951143"/>
+		<nd ref="7640951134"/>
+		<nd ref="7640951163"/>
+		<nd ref="7640951161"/>
+		<nd ref="75221859"/>
+		<nd ref="7595973338"/>
+		<nd ref="9527442713"/>
+		<nd ref="75203167"/>
+		<nd ref="9527442712"/>
+		<nd ref="7595973339"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147868"/>
+		<tag k="name" v="Pine Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093150"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="461918557">
+		<nd ref="75220270"/>
+		<nd ref="7722570920"/>
+		<nd ref="7722570921"/>
+		<nd ref="7722570922"/>
+		<nd ref="7722570923"/>
+		<nd ref="7722570924"/>
+		<nd ref="7722570925"/>
+		<nd ref="7722570926"/>
+		<nd ref="75195969"/>
+		<nd ref="75213449"/>
+		<nd ref="75224510"/>
+		<nd ref="7640830778"/>
+		<nd ref="75224128"/>
+		<nd ref="75208772"/>
+		<nd ref="7595973352"/>
+		<nd ref="7949394021"/>
+		<nd ref="7949394020"/>
+		<nd ref="75210729"/>
+		<nd ref="7949394019"/>
+		<nd ref="7949394018"/>
+		<nd ref="7949394017"/>
+		<nd ref="75204465"/>
+		<nd ref="7949394016"/>
+		<nd ref="7704065193"/>
+		<nd ref="7949394015"/>
+		<nd ref="7704065192"/>
+		<nd ref="75204349"/>
+		<nd ref="7704065191"/>
+		<nd ref="7595973335"/>
+		<nd ref="75196961"/>
+		<nd ref="75217304"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Pine Street"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="635300492">
+		<nd ref="68329001"/>
+		<nd ref="68345524"/>
+		<nd ref="68352394"/>
+		<nd ref="68346388"/>
+		<nd ref="68358884"/>
+		<nd ref="68345543"/>
+		<nd ref="68314196"/>
+		<nd ref="12747542427"/>
+		<nd ref="68355464"/>
+		<nd ref="6866397094"/>
+		<nd ref="68347509"/>
+		<nd ref="68329110"/>
+		<nd ref="68326117"/>
+		<nd ref="68305774"/>
+		<nd ref="68341303"/>
+		<nd ref="8370424361"/>
+		<nd ref="8370424362"/>
+		<nd ref="68328645"/>
+		<nd ref="68328702"/>
+		<nd ref="9654524846"/>
+		<nd ref="68329143"/>
+		<nd ref="10110287118"/>
+		<nd ref="68354508"/>
+		<nd ref="68313420"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121168"/>
+		<tag k="name" v="Pine Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091501"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

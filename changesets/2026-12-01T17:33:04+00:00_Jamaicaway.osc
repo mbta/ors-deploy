@@ -1,0 +1,704 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8641601">
+		<nd ref="61370770"/>
+		<nd ref="4876799538"/>
+		<nd ref="3186718287"/>
+		<nd ref="8645393618"/>
+		<nd ref="8645393617"/>
+		<nd ref="4876799528"/>
+		<nd ref="61450547"/>
+		<nd ref="2576583190"/>
+		<nd ref="4062883815"/>
+		<nd ref="8645389016"/>
+		<nd ref="61450586"/>
+		<nd ref="61450577"/>
+		<nd ref="2576583181"/>
+		<nd ref="2576583179"/>
+		<nd ref="2576583180"/>
+		<nd ref="2576583182"/>
+		<nd ref="2576583183"/>
+		<nd ref="8642889084"/>
+		<nd ref="2576583185"/>
+		<nd ref="4876799533"/>
+		<nd ref="8642889085"/>
+		<nd ref="8642889086"/>
+		<nd ref="8642889087"/>
+		<nd ref="8642889088"/>
+		<nd ref="8642889089"/>
+		<tag k="alt_name" v="Pond Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="8644492">
+		<nd ref="13373277413"/>
+		<nd ref="13373277418"/>
+		<nd ref="13373277417"/>
+		<nd ref="13373277424"/>
+		<nd ref="13373277416"/>
+		<nd ref="13373277423"/>
+		<nd ref="13373277419"/>
+		<nd ref="13373277422"/>
+		<nd ref="13373277415"/>
+		<nd ref="13373277426"/>
+		<nd ref="13373277420"/>
+		<nd ref="13373277425"/>
+		<nd ref="13373277414"/>
+		<nd ref="13373277427"/>
+		<nd ref="13373277421"/>
+		<nd ref="13373277428"/>
+		<nd ref="61341124"/>
+		<nd ref="61341126"/>
+		<nd ref="4876781343"/>
+		<nd ref="2576583184"/>
+		<nd ref="3405331019"/>
+		<tag k="alt_name" v="Pond Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1412641333">
+		<nd ref="61385129"/>
+		<nd ref="12981568602"/>
+		<nd ref="12981568601"/>
+		<nd ref="12981568600"/>
+		<nd ref="12981568599"/>
+		<nd ref="12981568598"/>
+		<nd ref="12981568597"/>
+		<nd ref="12981568596"/>
+		<nd ref="61346145"/>
+		<nd ref="12981555616"/>
+		<nd ref="12981555617"/>
+		<nd ref="12981555618"/>
+		<nd ref="12981555619"/>
+		<nd ref="12981555620"/>
+		<nd ref="12981555621"/>
+		<nd ref="12981555622"/>
+		<nd ref="12981555623"/>
+		<nd ref="12981555624"/>
+		<nd ref="12981555625"/>
+		<nd ref="12981555626"/>
+		<nd ref="12981555627"/>
+		<nd ref="12981555628"/>
+		<nd ref="12981555629"/>
+		<nd ref="12981555630"/>
+		<nd ref="12981555631"/>
+		<nd ref="12981555632"/>
+		<nd ref="12981555633"/>
+		<nd ref="12981555634"/>
+		<nd ref="12981555635"/>
+		<nd ref="12981555636"/>
+		<nd ref="12981555637"/>
+		<nd ref="12981555638"/>
+		<nd ref="12981555639"/>
+		<nd ref="12981555640"/>
+		<nd ref="12981555641"/>
+		<nd ref="12981555642"/>
+		<nd ref="12981555643"/>
+		<nd ref="12981555644"/>
+		<nd ref="12981555645"/>
+		<nd ref="12981555646"/>
+		<nd ref="12981555647"/>
+		<nd ref="12981555648"/>
+		<nd ref="12981555649"/>
+		<nd ref="12981555650"/>
+		<nd ref="12981555651"/>
+		<nd ref="12981555652"/>
+		<nd ref="12981555653"/>
+		<nd ref="12981555654"/>
+		<nd ref="12981555655"/>
+		<nd ref="12981555656"/>
+		<nd ref="12981555657"/>
+		<nd ref="12981555658"/>
+		<nd ref="12981555659"/>
+		<nd ref="12981555660"/>
+		<nd ref="12981555661"/>
+		<nd ref="12981555662"/>
+		<nd ref="12981555663"/>
+		<nd ref="12981555664"/>
+		<nd ref="12981555665"/>
+		<nd ref="12981555666"/>
+		<nd ref="12981555667"/>
+		<nd ref="12981555668"/>
+		<nd ref="12981555669"/>
+		<nd ref="12981555670"/>
+		<nd ref="12981555671"/>
+		<nd ref="12981555672"/>
+		<nd ref="12981555673"/>
+		<nd ref="12981555674"/>
+		<nd ref="12981555675"/>
+		<nd ref="12981555682"/>
+		<nd ref="12981555676"/>
+		<nd ref="12981555677"/>
+		<nd ref="12981555681"/>
+		<nd ref="12981555678"/>
+		<nd ref="12981555679"/>
+		<nd ref="12981555680"/>
+		<nd ref="12981555683"/>
+		<nd ref="12981555684"/>
+		<nd ref="12981555685"/>
+		<nd ref="12981555686"/>
+		<nd ref="12981555687"/>
+		<nd ref="12981555688"/>
+		<nd ref="12981555689"/>
+		<nd ref="12981555690"/>
+		<nd ref="12981555691"/>
+		<nd ref="12981555692"/>
+		<nd ref="12981555693"/>
+		<nd ref="12981555694"/>
+		<nd ref="12981555695"/>
+		<nd ref="12981555696"/>
+		<nd ref="12981555697"/>
+		<nd ref="12981555698"/>
+		<nd ref="12981555699"/>
+		<nd ref="12981555700"/>
+		<nd ref="12981568591"/>
+		<nd ref="12981568592"/>
+		<nd ref="12989030933"/>
+		<nd ref="12981568590"/>
+		<nd ref="12981567352"/>
+		<nd ref="12981568589"/>
+		<nd ref="12981568595"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1412641334">
+		<nd ref="12981568529"/>
+		<nd ref="13954687111"/>
+		<nd ref="13954687110"/>
+		<nd ref="13954687109"/>
+		<nd ref="12981568530"/>
+		<nd ref="12981568574"/>
+		<nd ref="12981568531"/>
+		<nd ref="12995902624"/>
+		<nd ref="12981568532"/>
+		<nd ref="12981568533"/>
+		<nd ref="12995902634"/>
+		<nd ref="12981568534"/>
+		<nd ref="12995902633"/>
+		<nd ref="12981568535"/>
+		<nd ref="12995902635"/>
+		<nd ref="12981568536"/>
+		<nd ref="12981568537"/>
+		<nd ref="12981568538"/>
+		<nd ref="12981568573"/>
+		<nd ref="12981568539"/>
+		<nd ref="12981568540"/>
+		<nd ref="12981568541"/>
+		<nd ref="12981568542"/>
+		<nd ref="12981568543"/>
+		<nd ref="12981568544"/>
+		<nd ref="12981568545"/>
+		<nd ref="12981568546"/>
+		<nd ref="12981568547"/>
+		<nd ref="12981568572"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1412641335">
+		<nd ref="12981568435"/>
+		<nd ref="12981568436"/>
+		<nd ref="12981568437"/>
+		<nd ref="12981568438"/>
+		<nd ref="12981568443"/>
+		<nd ref="12981568439"/>
+		<nd ref="12981568440"/>
+		<nd ref="12981568441"/>
+		<nd ref="12981568442"/>
+		<nd ref="12981568444"/>
+		<nd ref="12981568445"/>
+		<nd ref="12981568446"/>
+		<nd ref="12981568447"/>
+		<nd ref="12981568448"/>
+		<nd ref="12981568449"/>
+		<nd ref="12981568450"/>
+		<nd ref="12981568451"/>
+		<nd ref="12981568452"/>
+		<nd ref="12981568453"/>
+		<nd ref="12981568454"/>
+		<nd ref="12981568455"/>
+		<nd ref="12981568456"/>
+		<nd ref="12981568457"/>
+		<nd ref="12981568458"/>
+		<nd ref="12981568459"/>
+		<nd ref="12981568460"/>
+		<nd ref="12995287546"/>
+		<nd ref="12981568461"/>
+		<nd ref="12995287544"/>
+		<nd ref="12981568462"/>
+		<nd ref="12995287547"/>
+		<nd ref="12995287545"/>
+		<nd ref="12981568463"/>
+		<nd ref="12995287548"/>
+		<nd ref="12981568464"/>
+		<nd ref="12981568465"/>
+		<nd ref="12981568466"/>
+		<nd ref="12981568467"/>
+		<nd ref="12981568468"/>
+		<nd ref="12981568469"/>
+		<nd ref="12981568470"/>
+		<nd ref="12981568471"/>
+		<nd ref="12981568472"/>
+		<nd ref="12981568475"/>
+		<nd ref="12981568473"/>
+		<nd ref="12981568474"/>
+		<nd ref="12981568576"/>
+		<nd ref="12989030934"/>
+		<nd ref="12981568577"/>
+		<nd ref="12981568578"/>
+		<nd ref="12981568579"/>
+		<nd ref="12981568584"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1414063323">
+		<nd ref="12981568595"/>
+		<nd ref="12981568593"/>
+		<nd ref="12981568587"/>
+		<nd ref="12981568594"/>
+		<nd ref="12981568586"/>
+		<nd ref="12981568588"/>
+		<nd ref="12981568585"/>
+		<nd ref="12981567351"/>
+		<nd ref="12981568401"/>
+		<nd ref="12981568402"/>
+		<nd ref="12981568403"/>
+		<nd ref="12981568404"/>
+		<nd ref="12981568405"/>
+		<nd ref="12981568406"/>
+		<nd ref="12981568407"/>
+		<nd ref="12981568408"/>
+		<nd ref="12981568409"/>
+		<nd ref="12981568410"/>
+		<nd ref="12981568411"/>
+		<nd ref="12981568412"/>
+		<nd ref="12981568413"/>
+		<nd ref="12981568425"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1414067056">
+		<nd ref="12981568575"/>
+		<nd ref="12981568494"/>
+		<nd ref="12981568495"/>
+		<nd ref="12981568496"/>
+		<nd ref="12981568497"/>
+		<nd ref="12981568498"/>
+		<nd ref="12981568499"/>
+		<nd ref="12981568500"/>
+		<nd ref="12981568501"/>
+		<nd ref="12981568502"/>
+		<nd ref="12981568503"/>
+		<nd ref="12981568504"/>
+		<nd ref="12981568505"/>
+		<nd ref="12981568506"/>
+		<nd ref="12981568507"/>
+		<nd ref="12981568508"/>
+		<nd ref="12981568509"/>
+		<nd ref="12981568510"/>
+		<nd ref="12981568511"/>
+		<nd ref="12981568512"/>
+		<nd ref="12981568513"/>
+		<nd ref="12981568514"/>
+		<nd ref="12981568515"/>
+		<nd ref="12981568516"/>
+		<nd ref="12981568517"/>
+		<nd ref="12981568518"/>
+		<nd ref="12981568519"/>
+		<nd ref="12981568520"/>
+		<nd ref="14136420791"/>
+		<nd ref="12981568521"/>
+		<nd ref="14136420797"/>
+		<nd ref="12981568522"/>
+		<nd ref="12981568523"/>
+		<nd ref="12981568524"/>
+		<nd ref="12981568525"/>
+		<nd ref="12995902631"/>
+		<nd ref="12981568526"/>
+		<nd ref="12995902632"/>
+		<nd ref="12995902620"/>
+		<nd ref="12981568527"/>
+		<nd ref="12995902621"/>
+		<nd ref="12995902636"/>
+		<nd ref="12995902628"/>
+		<nd ref="12995902630"/>
+		<nd ref="12981568528"/>
+		<nd ref="12995902629"/>
+		<nd ref="12995902622"/>
+		<nd ref="12981568529"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1414621177">
+		<nd ref="12981568584"/>
+		<nd ref="12981568583"/>
+		<nd ref="12981568582"/>
+		<nd ref="12981567361"/>
+		<nd ref="12981568581"/>
+		<nd ref="12981568580"/>
+		<nd ref="12981568476"/>
+		<nd ref="12981568477"/>
+		<nd ref="12981568478"/>
+		<nd ref="12981568479"/>
+		<nd ref="12981568482"/>
+		<nd ref="12981568480"/>
+		<nd ref="12981568481"/>
+		<nd ref="12981568483"/>
+		<nd ref="12981568487"/>
+		<nd ref="12981568484"/>
+		<nd ref="12981568485"/>
+		<nd ref="12981568486"/>
+		<nd ref="12981568488"/>
+		<nd ref="12981568489"/>
+		<nd ref="12981568490"/>
+		<nd ref="12981568491"/>
+		<nd ref="12981568492"/>
+		<nd ref="12981568493"/>
+		<nd ref="12981568575"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1414626611">
+		<nd ref="12981568572"/>
+		<nd ref="12981568548"/>
+		<nd ref="12981568549"/>
+		<nd ref="12981568550"/>
+		<nd ref="12981568551"/>
+		<nd ref="7222409538"/>
+		<nd ref="12981568552"/>
+		<nd ref="12981568553"/>
+		<nd ref="12981568554"/>
+		<nd ref="12981568555"/>
+		<nd ref="12981568556"/>
+		<nd ref="12981568557"/>
+		<nd ref="12981568558"/>
+		<nd ref="12981568559"/>
+		<nd ref="12981568563"/>
+		<nd ref="12981568560"/>
+		<nd ref="12981568562"/>
+		<nd ref="12981568561"/>
+		<nd ref="12981568567"/>
+		<nd ref="12981568569"/>
+		<nd ref="12989030937"/>
+		<nd ref="12981568570"/>
+		<nd ref="12981568571"/>
+		<nd ref="12981568568"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1458400602">
+		<nd ref="12981568643"/>
+		<nd ref="13375183462"/>
+		<nd ref="13375183479"/>
+		<nd ref="13375183463"/>
+		<nd ref="13375183480"/>
+		<nd ref="13375183464"/>
+		<nd ref="13375183481"/>
+		<nd ref="13240129532"/>
+		<nd ref="13375183482"/>
+		<nd ref="13375183465"/>
+		<nd ref="13375183483"/>
+		<nd ref="13375183466"/>
+		<nd ref="13375183484"/>
+		<nd ref="13375183467"/>
+		<nd ref="13375183485"/>
+		<nd ref="13375183468"/>
+		<nd ref="13375183486"/>
+		<nd ref="13375183469"/>
+		<nd ref="13375183487"/>
+		<nd ref="13375183470"/>
+		<nd ref="13375183471"/>
+		<nd ref="61385129"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="mapillary" v="936847691128901"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="survey:date" v="2024-03-19"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1458593548">
+		<nd ref="12981568661"/>
+		<nd ref="13918662289"/>
+		<nd ref="13376909611"/>
+		<nd ref="13376896095"/>
+		<nd ref="13376909612"/>
+		<nd ref="13376896096"/>
+		<nd ref="13376909613"/>
+		<nd ref="13376896097"/>
+		<nd ref="13376909614"/>
+		<nd ref="13376896098"/>
+		<nd ref="13376909615"/>
+		<nd ref="13376896099"/>
+		<nd ref="13376909616"/>
+		<nd ref="13376909653"/>
+		<nd ref="13376896100"/>
+		<nd ref="13376909617"/>
+		<nd ref="13376909601"/>
+		<nd ref="13376909618"/>
+		<nd ref="13376909602"/>
+		<nd ref="13376909619"/>
+		<nd ref="13376909603"/>
+		<nd ref="13376909620"/>
+		<nd ref="13376909604"/>
+		<nd ref="13376909621"/>
+		<nd ref="13376909605"/>
+		<nd ref="13376909622"/>
+		<nd ref="13376909606"/>
+		<nd ref="13376909623"/>
+		<nd ref="13376909607"/>
+		<nd ref="13376909624"/>
+		<nd ref="13376909608"/>
+		<nd ref="13376909625"/>
+		<nd ref="13376909609"/>
+		<nd ref="13376909626"/>
+		<nd ref="13376909610"/>
+		<nd ref="822453771"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1503247189">
+		<nd ref="61409196"/>
+		<nd ref="12981568650"/>
+		<nd ref="13375183478"/>
+		<nd ref="13375183456"/>
+		<nd ref="13375183477"/>
+		<nd ref="13375183457"/>
+		<nd ref="13375183476"/>
+		<nd ref="13375183458"/>
+		<nd ref="13375183475"/>
+		<nd ref="13375183459"/>
+		<nd ref="13375183474"/>
+		<nd ref="13375183460"/>
+		<nd ref="13375183473"/>
+		<nd ref="13375183461"/>
+		<nd ref="13375183472"/>
+		<nd ref="12981568643"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="mapillary" v="936847691128901"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="survey:date" v="2024-03-19"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1525639637">
+		<nd ref="61385129"/>
+		<nd ref="13438925638"/>
+		<nd ref="13438925636"/>
+		<nd ref="12981568661"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1525919309">
+		<nd ref="12981568425"/>
+		<nd ref="12981568426"/>
+		<nd ref="12981568427"/>
+		<nd ref="12981568428"/>
+		<nd ref="12981568429"/>
+		<nd ref="12981568430"/>
+		<nd ref="12981568431"/>
+		<nd ref="12981568432"/>
+		<nd ref="12981568433"/>
+		<nd ref="12981568434"/>
+		<nd ref="12981568435"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Jamaicaway"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+  </modify>
+</osmChange>

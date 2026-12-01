@@ -1,0 +1,407 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="9037959">
+		<nd ref="66442445"/>
+		<nd ref="1721276325"/>
+		<nd ref="66436891"/>
+		<nd ref="13198167017"/>
+		<nd ref="1721276306"/>
+		<nd ref="66459624"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="massgis:way_id" v="111918"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="16.5"/>
+	</way>
+<way id="9232553">
+		<nd ref="69039025"/>
+		<nd ref="69061941"/>
+		<nd ref="69021844"/>
+		<nd ref="69017291"/>
+		<nd ref="69033167"/>
+		<nd ref="69028739"/>
+		<nd ref="69026669"/>
+		<nd ref="69028960"/>
+		<nd ref="951464735"/>
+		<nd ref="69061911"/>
+		<nd ref="951464738"/>
+		<nd ref="69020805"/>
+		<nd ref="951016596"/>
+		<nd ref="69050673"/>
+		<nd ref="69062539"/>
+		<nd ref="951464744"/>
+		<nd ref="69027533"/>
+		<nd ref="69058854"/>
+		<nd ref="69040036"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204490"/>
+		<tag k="motor_vehicle" v="permit"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094037"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9415978">
+		<nd ref="71438168"/>
+		<nd ref="71445453"/>
+		<nd ref="71678582"/>
+		<nd ref="71673832"/>
+		<nd ref="12437548247"/>
+		<nd ref="12307933133"/>
+		<nd ref="71460716"/>
+		<nd ref="12307933142"/>
+		<nd ref="12307933151"/>
+		<nd ref="12307933162"/>
+		<nd ref="71632764"/>
+		<nd ref="12307933161"/>
+		<nd ref="12307935409"/>
+		<nd ref="12307935412"/>
+		<nd ref="12307935411"/>
+		<nd ref="71647229"/>
+		<nd ref="12307935423"/>
+		<nd ref="12307935427"/>
+		<nd ref="71678207"/>
+		<nd ref="12307935432"/>
+		<nd ref="12307935429"/>
+		<nd ref="12307935431"/>
+		<nd ref="12307935439"/>
+		<nd ref="12442242851"/>
+		<nd ref="71729758"/>
+		<nd ref="71468792"/>
+		<nd ref="71641937"/>
+		<nd ref="71617894"/>
+		<nd ref="8815227969"/>
+		<nd ref="71506316"/>
+		<nd ref="12307935455"/>
+		<nd ref="71696780"/>
+		<nd ref="12307935456"/>
+		<nd ref="6871199948"/>
+		<nd ref="12307935448"/>
+		<nd ref="12307935463"/>
+		<nd ref="12307935464"/>
+		<nd ref="71622602"/>
+		<nd ref="71527398"/>
+		<nd ref="12307935470"/>
+		<nd ref="71721852"/>
+		<nd ref="71716744"/>
+		<nd ref="71382342"/>
+		<nd ref="12307935519"/>
+		<nd ref="71616921"/>
+		<nd ref="12307935517"/>
+		<nd ref="71459573"/>
+		<nd ref="12307935522"/>
+		<nd ref="71462169"/>
+		<nd ref="8624584884"/>
+		<nd ref="12308486731"/>
+		<nd ref="71713161"/>
+		<nd ref="12308486761"/>
+		<nd ref="71708280"/>
+		<nd ref="12308486755"/>
+		<nd ref="71711287"/>
+		<nd ref="12308538196"/>
+		<nd ref="71691358"/>
+		<nd ref="12308561201"/>
+		<nd ref="12308561203"/>
+		<nd ref="12308561205"/>
+		<nd ref="71722446"/>
+		<nd ref="12308561207"/>
+		<nd ref="12308561208"/>
+		<nd ref="12308561216"/>
+		<nd ref="9543967879"/>
+		<nd ref="71420533"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199261"/>
+		<tag k="maxweight" v="5000 lbs"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9616498">
+		<nd ref="69040036"/>
+		<nd ref="74946343"/>
+		<nd ref="74961954"/>
+		<nd ref="74919771"/>
+		<nd ref="74959902"/>
+		<nd ref="74939054"/>
+		<nd ref="74955146"/>
+		<nd ref="74952986"/>
+		<nd ref="74938387"/>
+		<nd ref="74925496"/>
+		<nd ref="2409200503"/>
+		<nd ref="74942599"/>
+		<nd ref="74910916"/>
+		<nd ref="74942707"/>
+		<nd ref="74961850"/>
+		<nd ref="5665244385"/>
+		<nd ref="74916208"/>
+		<nd ref="5665244386"/>
+		<nd ref="74928004"/>
+		<nd ref="74938027"/>
+		<nd ref="74919010"/>
+		<nd ref="74921618"/>
+		<nd ref="74954244"/>
+		<nd ref="74959998"/>
+		<nd ref="74912821"/>
+		<nd ref="74950029"/>
+		<nd ref="74959758"/>
+		<nd ref="74947639"/>
+		<nd ref="74959867"/>
+		<nd ref="951464718"/>
+		<nd ref="74963759"/>
+		<nd ref="74920612"/>
+		<nd ref="74921128"/>
+		<nd ref="74939224"/>
+		<nd ref="74910901"/>
+		<nd ref="74948325"/>
+		<nd ref="74949740"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="2"/>
+		<tag k="motor_vehicle" v="permit"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="92345636">
+		<nd ref="1451370089"/>
+		<nd ref="13545368438"/>
+		<nd ref="73072854"/>
+		<nd ref="1451370081"/>
+		<nd ref="1451370076"/>
+		<nd ref="1451370104"/>
+		<nd ref="5070559811"/>
+		<nd ref="5070559814"/>
+		<nd ref="73082659"/>
+		<nd ref="73122357"/>
+		<nd ref="73088270"/>
+		<nd ref="73126255"/>
+		<nd ref="5848235745"/>
+		<nd ref="1451370085"/>
+		<nd ref="5848235752"/>
+		<nd ref="73088652"/>
+		<nd ref="1451370074"/>
+		<nd ref="73093723"/>
+		<nd ref="5848235748"/>
+		<nd ref="73074480"/>
+		<nd ref="1451370080"/>
+		<nd ref="1451370093"/>
+		<nd ref="1451370108"/>
+		<nd ref="73131151"/>
+		<nd ref="1451370075"/>
+		<nd ref="9525797907"/>
+		<nd ref="4288385767"/>
+		<nd ref="1400940027"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="161243"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="163879427">
+		<nd ref="940357401"/>
+		<nd ref="66431201"/>
+		<nd ref="66424401"/>
+		<nd ref="66470346"/>
+		<nd ref="1755555861"/>
+		<nd ref="66436616"/>
+		<nd ref="1755555898"/>
+		<nd ref="1755555920"/>
+		<nd ref="66483005"/>
+		<nd ref="66481666"/>
+		<nd ref="1755556008"/>
+		<nd ref="66475650"/>
+		<nd ref="66472409"/>
+		<nd ref="13198167062"/>
+		<nd ref="66458918"/>
+		<nd ref="66425184"/>
+		<nd ref="66474287"/>
+		<nd ref="66435116"/>
+		<nd ref="66426834"/>
+		<nd ref="1721275780"/>
+		<nd ref="66438214"/>
+		<nd ref="66441442"/>
+		<nd ref="1721275784"/>
+		<nd ref="1721275786"/>
+		<nd ref="1721275807"/>
+		<nd ref="66421739"/>
+		<nd ref="1721275829"/>
+		<nd ref="940357465"/>
+		<nd ref="1721275856"/>
+		<nd ref="66471559"/>
+		<nd ref="1721275864"/>
+		<nd ref="1721275889"/>
+		<nd ref="1721275910"/>
+		<nd ref="66443281"/>
+		<nd ref="1721275959"/>
+		<nd ref="66438497"/>
+		<nd ref="1721275988"/>
+		<nd ref="1721275989"/>
+		<nd ref="66432614"/>
+		<nd ref="1721276012"/>
+		<nd ref="1721276047"/>
+		<nd ref="66440355"/>
+		<nd ref="1721276121"/>
+		<nd ref="66478840"/>
+		<nd ref="1721276152"/>
+		<nd ref="66452982"/>
+		<nd ref="1721276172"/>
+		<nd ref="66425869"/>
+		<nd ref="66486909"/>
+		<nd ref="66478323"/>
+		<nd ref="66478044"/>
+		<nd ref="1721348123"/>
+		<nd ref="66477930"/>
+		<nd ref="66459624"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111918"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="16.5"/>
+	</way>
+<way id="592147996">
+		<nd ref="1721276309"/>
+		<nd ref="1721276315"/>
+		<nd ref="66434391"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="111918"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="16.5"/>
+	</way>
+<way id="714377515">
+		<nd ref="71396863"/>
+		<nd ref="71486161"/>
+		<nd ref="71652498"/>
+		<nd ref="71569394"/>
+		<nd ref="71438168"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199261"/>
+		<tag k="maxweight" v="5000 lbs"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="923279951">
+		<nd ref="1721348185"/>
+		<nd ref="13198167016"/>
+		<nd ref="1721276309"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="111918"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="16.5"/>
+	</way>
+<way id="1035235451">
+		<nd ref="71396863"/>
+		<nd ref="11501487151"/>
+		<nd ref="71618321"/>
+		<nd ref="6869461870"/>
+		<nd ref="71421593"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199261"/>
+		<tag k="maxweight" v="5000 lbs"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1035235453">
+		<nd ref="71475998"/>
+		<nd ref="71552598"/>
+		<nd ref="71396863"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="199261"/>
+		<tag k="maxweight" v="5000 lbs"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1476750591">
+		<nd ref="73067993"/>
+		<nd ref="13545381341"/>
+		<nd ref="5067634343"/>
+		<nd ref="5067634348"/>
+		<nd ref="73123516"/>
+		<nd ref="5067634342"/>
+		<nd ref="5067634339"/>
+		<nd ref="73047326"/>
+		<nd ref="73121804"/>
+		<nd ref="73127839"/>
+		<nd ref="5070556344"/>
+		<nd ref="73128569"/>
+		<nd ref="5070556345"/>
+		<nd ref="5070556346"/>
+		<nd ref="1451370101"/>
+		<nd ref="5070556343"/>
+		<nd ref="1451370089"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="161243"/>
+		<tag k="name" v="Elm Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>
