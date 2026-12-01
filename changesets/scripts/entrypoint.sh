@@ -3,7 +3,7 @@
 search_key=""
 search_value=""
 cached=false
-modify_string="hgv=no to =yes hgv=destination to =yes name!=* add name=Other"
+modify_string="hgv=no to =yes hgv=destination to =yes"
 
 escape_spaces() {
   echo "${1// /\\ }"
