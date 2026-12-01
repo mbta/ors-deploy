@@ -1,0 +1,1920 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8646225">
+		<nd ref="2253523098"/>
+		<nd ref="8846802598"/>
+		<nd ref="9502893302"/>
+		<nd ref="8846802597"/>
+		<nd ref="2253424481"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8646516">
+		<nd ref="4957879571"/>
+		<nd ref="61393867"/>
+		<nd ref="4957879568"/>
+		<nd ref="61393869"/>
+		<nd ref="4957879566"/>
+		<nd ref="2247540671"/>
+		<nd ref="61393874"/>
+		<nd ref="61393261"/>
+		<nd ref="61421100"/>
+		<nd ref="61421080"/>
+		<nd ref="2247613346"/>
+		<nd ref="2247613352"/>
+		<nd ref="2247613343"/>
+		<nd ref="2247613348"/>
+		<nd ref="61421072"/>
+		<nd ref="61421086"/>
+		<nd ref="7737147955"/>
+		<nd ref="61376451"/>
+		<nd ref="10012505527"/>
+		<nd ref="61376455"/>
+		<nd ref="2249075940"/>
+		<nd ref="61376459"/>
+		<nd ref="61376463"/>
+		<nd ref="2249818832"/>
+		<nd ref="2249818869"/>
+		<nd ref="61376279"/>
+		<nd ref="2249818833"/>
+		<nd ref="2249818864"/>
+		<nd ref="61376271"/>
+		<nd ref="2249818836"/>
+		<nd ref="5459249173"/>
+		<nd ref="2249818834"/>
+		<nd ref="61376265"/>
+		<nd ref="61376258"/>
+		<nd ref="2249818860"/>
+		<nd ref="61376256"/>
+		<nd ref="2249818845"/>
+		<nd ref="61376250"/>
+		<nd ref="61376245"/>
+		<nd ref="10019166350"/>
+		<nd ref="61359234"/>
+		<nd ref="5459249194"/>
+		<nd ref="61476071"/>
+		<nd ref="61476043"/>
+		<nd ref="1242508486"/>
+		<nd ref="61476038"/>
+		<nd ref="5459249189"/>
+		<nd ref="1332807983"/>
+		<nd ref="61476054"/>
+		<nd ref="2249818862"/>
+		<nd ref="61394109"/>
+		<nd ref="5459249178"/>
+		<nd ref="61394103"/>
+		<nd ref="61394096"/>
+		<nd ref="13770998433"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="8646802">
+		<nd ref="61447372"/>
+		<nd ref="11345484447"/>
+		<nd ref="11345484448"/>
+		<nd ref="11345484449"/>
+		<nd ref="61475213"/>
+		<nd ref="11345484450"/>
+		<nd ref="61475102"/>
+		<nd ref="11345327360"/>
+		<nd ref="2251751947"/>
+		<nd ref="11345327361"/>
+		<nd ref="2251565907"/>
+		<nd ref="11345484451"/>
+		<nd ref="61475119"/>
+		<nd ref="11345484452"/>
+		<nd ref="61475114"/>
+		<nd ref="11345484453"/>
+		<nd ref="11345484454"/>
+		<nd ref="2251751945"/>
+		<nd ref="2251751942"/>
+		<nd ref="11345484455"/>
+		<nd ref="11345484456"/>
+		<nd ref="61475093"/>
+		<nd ref="11345484457"/>
+		<nd ref="61475148"/>
+		<nd ref="11345484458"/>
+		<nd ref="61475144"/>
+		<nd ref="11345484459"/>
+		<nd ref="11345484460"/>
+		<nd ref="2251565911"/>
+		<nd ref="11345484461"/>
+		<nd ref="11345484462"/>
+		<nd ref="61475160"/>
+		<nd ref="11345502472"/>
+		<nd ref="11345502473"/>
+		<nd ref="11345502470"/>
+		<nd ref="11345502471"/>
+		<nd ref="61393902"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="bus" v="no"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="8648137">
+		<nd ref="61508801"/>
+		<nd ref="2254061914"/>
+		<nd ref="8855049024"/>
+		<nd ref="8855049021"/>
+		<nd ref="8855049022"/>
+		<nd ref="8855049023"/>
+		<nd ref="61508690"/>
+		<nd ref="4947706916"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="Frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="42789356">
+		<nd ref="61393857"/>
+		<nd ref="11477105466"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="ref" v="MA 203"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="215726052">
+		<nd ref="11168369013"/>
+		<nd ref="2251836595"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|through|through|right"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215731091">
+		<nd ref="61454592"/>
+		<nd ref="9873404159"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215731093">
+		<nd ref="9627709057"/>
+		<nd ref="61376571"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215731094">
+		<nd ref="61376571"/>
+		<nd ref="11168369029"/>
+		<nd ref="4952739225"/>
+		<nd ref="8098425621"/>
+		<nd ref="61376621"/>
+		<nd ref="61376613"/>
+		<nd ref="61376606"/>
+		<nd ref="61376600"/>
+		<nd ref="2251901209"/>
+		<nd ref="9627709058"/>
+		<nd ref="61376644"/>
+		<nd ref="4942952739"/>
+		<nd ref="4942952756"/>
+		<nd ref="61376639"/>
+		<nd ref="61376635"/>
+		<nd ref="61376630"/>
+		<nd ref="61376661"/>
+		<nd ref="61376658"/>
+		<nd ref="61376653"/>
+		<nd ref="61376651"/>
+		<nd ref="61376679"/>
+		<nd ref="61376674"/>
+		<nd ref="61376670"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215731096">
+		<nd ref="61454617"/>
+		<nd ref="61454612"/>
+		<nd ref="2251836575"/>
+		<nd ref="11340535998"/>
+		<nd ref="2251836579"/>
+		<nd ref="11340535997"/>
+		<nd ref="61454607"/>
+		<nd ref="11340578378"/>
+		<nd ref="2251836553"/>
+		<nd ref="11340578377"/>
+		<nd ref="61454681"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215744466">
+		<nd ref="61394721"/>
+		<nd ref="61403332"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="maxweight:signed" v="no"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215744468">
+		<nd ref="61403332"/>
+		<nd ref="61341051"/>
+		<nd ref="61454508"/>
+		<nd ref="4945045922"/>
+		<nd ref="4945045716"/>
+		<nd ref="4945045924"/>
+		<nd ref="61454493"/>
+		<nd ref="4945045720"/>
+		<nd ref="4945045717"/>
+		<nd ref="4945045718"/>
+		<nd ref="61454497"/>
+		<nd ref="4945045923"/>
+		<nd ref="61454525"/>
+		<nd ref="61454571"/>
+		<nd ref="61454513"/>
+		<nd ref="2567106923"/>
+		<nd ref="9627709059"/>
+		<nd ref="61454519"/>
+		<nd ref="2567106912"/>
+		<nd ref="61454576"/>
+		<nd ref="61454578"/>
+		<nd ref="61454573"/>
+		<nd ref="61454574"/>
+		<nd ref="2251884548"/>
+		<nd ref="2567106706"/>
+		<nd ref="61454583"/>
+		<nd ref="2567106399"/>
+		<nd ref="2567106296"/>
+		<nd ref="61454592"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215744470">
+		<nd ref="61376670"/>
+		<nd ref="61376565"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="maxweight:signed" v="no"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215744472">
+		<nd ref="61376565"/>
+		<nd ref="4945028202"/>
+		<nd ref="61376552"/>
+		<nd ref="4945028197"/>
+		<nd ref="7747240124"/>
+		<nd ref="2253082658"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215895487">
+		<nd ref="61376856"/>
+		<nd ref="8853992808"/>
+		<nd ref="8853992809"/>
+		<nd ref="61376870"/>
+		<nd ref="8853992810"/>
+		<nd ref="61376866"/>
+		<nd ref="2253136023"/>
+		<nd ref="2253136033"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="destination" v="Boston"/>
+		<tag k="destination:street" v="Columbia Road"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215895489">
+		<nd ref="2253136021"/>
+		<nd ref="61407982"/>
+		<nd ref="8855050109"/>
+		<nd ref="8855050108"/>
+		<nd ref="61407932"/>
+		<nd ref="8855050107"/>
+		<nd ref="8855050106"/>
+		<nd ref="8855050105"/>
+		<nd ref="61407905"/>
+		<nd ref="8855050104"/>
+		<nd ref="61407957"/>
+		<nd ref="61407950"/>
+		<nd ref="61407968"/>
+		<nd ref="8855050102"/>
+		<nd ref="8855050103"/>
+		<nd ref="61411766"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215895491">
+		<nd ref="61411792"/>
+		<nd ref="8843243737"/>
+		<nd ref="8843243738"/>
+		<nd ref="8843243736"/>
+		<nd ref="8843243735"/>
+		<nd ref="2253136032"/>
+		<nd ref="8843243734"/>
+		<nd ref="2253136034"/>
+		<nd ref="8843243733"/>
+		<nd ref="2253136019"/>
+		<nd ref="8843243731"/>
+		<nd ref="8843243732"/>
+		<nd ref="2253136029"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215895494">
+		<nd ref="2253136042"/>
+		<nd ref="2253136036"/>
+		<nd ref="4945007186"/>
+		<nd ref="2253136038"/>
+		<nd ref="4945007176"/>
+		<nd ref="2253136040"/>
+		<nd ref="8848910347"/>
+		<nd ref="8848910348"/>
+		<nd ref="8843116520"/>
+		<nd ref="8848910346"/>
+		<nd ref="3403864646"/>
+		<nd ref="4945007179"/>
+		<nd ref="8843116521"/>
+		<nd ref="3403864645"/>
+		<nd ref="8843116522"/>
+		<nd ref="61347114"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="destination" v="Boston"/>
+		<tag k="destination:street" v="Columbia Road"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215895497">
+		<nd ref="2253136033"/>
+		<nd ref="2253136042"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="destination" v="Boston"/>
+		<tag k="destination:street" v="Columbia Road"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215895500">
+		<nd ref="61341042"/>
+		<nd ref="2253082588"/>
+		<nd ref="7747242708"/>
+		<nd ref="4945028191"/>
+		<nd ref="2253082612"/>
+		<nd ref="4945028186"/>
+		<nd ref="2253082584"/>
+		<nd ref="61394721"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215895503">
+		<nd ref="2253136029"/>
+		<nd ref="2253136021"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="215896290">
+		<nd ref="5056993835"/>
+		<nd ref="8843434444"/>
+		<nd ref="5458426908"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="215896292">
+		<nd ref="61348250"/>
+		<nd ref="8843529750"/>
+		<nd ref="8843529752"/>
+		<nd ref="8843529753"/>
+		<nd ref="8843529754"/>
+		<nd ref="8843529755"/>
+		<nd ref="8843529756"/>
+		<nd ref="8843529757"/>
+		<nd ref="8846102108"/>
+		<nd ref="9171840062"/>
+		<nd ref="2253424483"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="426489201">
+		<nd ref="2251797838"/>
+		<nd ref="11340601544"/>
+		<nd ref="11340601543"/>
+		<nd ref="61360865"/>
+		<nd ref="11340601542"/>
+		<nd ref="2251797813"/>
+		<nd ref="11340601545"/>
+		<nd ref="9627709053"/>
+		<nd ref="11168374669"/>
+		<nd ref="61360862"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|through|through|through;right"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="426489204">
+		<nd ref="11340628575"/>
+		<nd ref="11340620020"/>
+		<nd ref="11340601549"/>
+		<nd ref="11340601548"/>
+		<nd ref="61372851"/>
+		<nd ref="2251836581"/>
+		<nd ref="11340601547"/>
+		<nd ref="11340601546"/>
+		<nd ref="61372855"/>
+		<nd ref="61372862"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="426643227">
+		<nd ref="2247514430"/>
+		<nd ref="14197660663"/>
+		<nd ref="8397379615"/>
+		<nd ref="14197660665"/>
+		<nd ref="61355035"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="ref" v="MA 203"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|left;through|through|through"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="426670545">
+		<nd ref="4259435793"/>
+		<nd ref="9627709060"/>
+		<nd ref="61341042"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="through|through|through"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="426670546">
+		<nd ref="61411766"/>
+		<nd ref="4945028198"/>
+		<nd ref="61411755"/>
+		<nd ref="4945028206"/>
+		<nd ref="61411761"/>
+		<nd ref="4259435793"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="505969449">
+		<nd ref="61380946"/>
+		<nd ref="61393949"/>
+		<nd ref="4957826617"/>
+		<nd ref="61393946"/>
+		<nd ref="61393796"/>
+		<nd ref="61393934"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="518417765">
+		<nd ref="61348250"/>
+		<nd ref="61348247"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="541860540">
+		<nd ref="61351987"/>
+		<nd ref="61468275"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="591217302">
+		<nd ref="61348247"/>
+		<nd ref="5056993835"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:lane" v="advisory"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="591691944">
+		<nd ref="2247590164"/>
+		<nd ref="13273110017"/>
+		<nd ref="61393815"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 3A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left;through|through|none|none"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="591691956">
+		<nd ref="13770998435"/>
+		<nd ref="61394020"/>
+		<nd ref="2251565915"/>
+		<nd ref="61394002"/>
+		<nd ref="11345502482"/>
+		<nd ref="11235277720"/>
+		<nd ref="2251565900"/>
+		<nd ref="11345771344"/>
+		<nd ref="11345771343"/>
+		<nd ref="61393998"/>
+		<nd ref="11345771345"/>
+		<nd ref="2251565913"/>
+		<nd ref="2251565902"/>
+		<nd ref="11345771346"/>
+		<nd ref="11345771347"/>
+		<nd ref="61394007"/>
+		<nd ref="61393978"/>
+		<nd ref="61370610"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="591691957">
+		<nd ref="61421162"/>
+		<nd ref="2249074431"/>
+		<nd ref="2249074425"/>
+		<nd ref="8400918365"/>
+		<nd ref="61475994"/>
+		<nd ref="61393235"/>
+		<nd ref="7633477890"/>
+		<nd ref="61393241"/>
+		<nd ref="5013007621"/>
+		<nd ref="2247507698"/>
+		<nd ref="5013007535"/>
+		<nd ref="2247507707"/>
+		<nd ref="5013007578"/>
+		<nd ref="2247507703"/>
+		<nd ref="5013007559"/>
+		<nd ref="61393259"/>
+		<nd ref="5013007561"/>
+		<nd ref="61393254"/>
+		<nd ref="5013007584"/>
+		<nd ref="61393267"/>
+		<nd ref="13273110015"/>
+		<nd ref="5013007586"/>
+		<nd ref="61393857"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="723782290">
+		<nd ref="2251836595"/>
+		<nd ref="11340605437"/>
+		<nd ref="11340605436"/>
+		<nd ref="2251797836"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="923353894">
+		<nd ref="61376878"/>
+		<nd ref="8855012026"/>
+		<nd ref="61376874"/>
+		<nd ref="8855012028"/>
+		<nd ref="2253136027"/>
+		<nd ref="8855012029"/>
+		<nd ref="61376884"/>
+		<nd ref="8855012030"/>
+		<nd ref="2253136044"/>
+		<nd ref="8855012031"/>
+		<nd ref="61376879"/>
+		<nd ref="8855012032"/>
+		<nd ref="61376894"/>
+		<nd ref="8855012033"/>
+		<nd ref="2253136025"/>
+		<nd ref="61376856"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="||slight_right"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="923353895">
+		<nd ref="2253082658"/>
+		<nd ref="61341041"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="955897888">
+		<nd ref="61376547"/>
+		<nd ref="8854684455"/>
+		<nd ref="2253082662"/>
+		<nd ref="4945003576"/>
+		<nd ref="4945003552"/>
+		<nd ref="4945003568"/>
+		<nd ref="4945003571"/>
+		<nd ref="2253082614"/>
+		<nd ref="4945003558"/>
+		<nd ref="2253082656"/>
+		<nd ref="8854684454"/>
+		<nd ref="61469863"/>
+		<nd ref="61469853"/>
+		<nd ref="8854684453"/>
+		<nd ref="61469858"/>
+		<nd ref="8854684448"/>
+		<nd ref="61469886"/>
+		<nd ref="8854684449"/>
+		<nd ref="61391509"/>
+		<nd ref="2254013650"/>
+		<nd ref="8854684450"/>
+		<nd ref="61541067"/>
+		<nd ref="8854684451"/>
+		<nd ref="2254013653"/>
+		<nd ref="8854684452"/>
+		<nd ref="61541072"/>
+		<nd ref="61396767"/>
+		<nd ref="8853992813"/>
+		<nd ref="8853992812"/>
+		<nd ref="61557408"/>
+		<nd ref="5458336952"/>
+		<nd ref="8846793756"/>
+		<nd ref="61557373"/>
+		<nd ref="2253104023"/>
+		<nd ref="8846765237"/>
+		<nd ref="8846765238"/>
+		<nd ref="8846765255"/>
+		<nd ref="8846765254"/>
+		<nd ref="2254061893"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="128854"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="956937576">
+		<nd ref="61376547"/>
+		<nd ref="8855012023"/>
+		<nd ref="61376524"/>
+		<nd ref="8855012024"/>
+		<nd ref="61376529"/>
+		<nd ref="8855012025"/>
+		<nd ref="61376562"/>
+		<nd ref="61376878"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="reverse|||"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="956943576">
+		<nd ref="61357275"/>
+		<nd ref="8854459936"/>
+		<nd ref="8854459930"/>
+		<nd ref="8854459929"/>
+		<nd ref="2254061929"/>
+		<nd ref="8854201508"/>
+		<nd ref="8854201509"/>
+		<nd ref="2254061911"/>
+		<nd ref="8854603718"/>
+		<nd ref="61357266"/>
+		<nd ref="8854603719"/>
+		<nd ref="8854603717"/>
+		<nd ref="8854201516"/>
+		<nd ref="5458426881"/>
+		<nd ref="6757142674"/>
+		<nd ref="61508801"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="956943578">
+		<nd ref="4947706916"/>
+		<nd ref="61508817"/>
+		<nd ref="4945028189"/>
+		<nd ref="4945028188"/>
+		<nd ref="2253082586"/>
+		<nd ref="8855136633"/>
+		<nd ref="61508785"/>
+		<nd ref="8855136634"/>
+		<nd ref="8855136635"/>
+		<nd ref="8855136636"/>
+		<nd ref="8855136637"/>
+		<nd ref="8855136638"/>
+		<nd ref="2253082589"/>
+		<nd ref="8855136639"/>
+		<nd ref="4945028190"/>
+		<nd ref="8855136640"/>
+		<nd ref="61394779"/>
+		<nd ref="8855136641"/>
+		<nd ref="2253082597"/>
+		<nd ref="4945028200"/>
+		<nd ref="4945028185"/>
+		<nd ref="8855136642"/>
+		<nd ref="4945028201"/>
+		<nd ref="2253082651"/>
+		<nd ref="4945028195"/>
+		<nd ref="61394717"/>
+		<nd ref="4945028194"/>
+		<nd ref="4945028192"/>
+		<nd ref="61341042"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|left|left;through|through"/>
+	</way>
+<way id="1046988422">
+		<nd ref="61376558"/>
+		<nd ref="9627709056"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1046988423">
+		<nd ref="9627709056"/>
+		<nd ref="9627709057"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="metal"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1076716684">
+		<nd ref="9873404158"/>
+		<nd ref="61454617"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1076716685">
+		<nd ref="9873404159"/>
+		<nd ref="9873404158"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="metal"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1124202297">
+		<nd ref="61341041"/>
+		<nd ref="4945028199"/>
+		<nd ref="2253082635"/>
+		<nd ref="61376538"/>
+		<nd ref="61376547"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1134430099">
+		<nd ref="61454681"/>
+		<nd ref="11340578379"/>
+		<nd ref="11340578380"/>
+		<nd ref="11340578381"/>
+		<nd ref="2251797830"/>
+		<nd ref="11340578382"/>
+		<nd ref="11168369013"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="shoulder" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="||right"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1137220729">
+		<nd ref="7180551637"/>
+		<nd ref="2249824923"/>
+		<nd ref="61572757"/>
+		<nd ref="7180551636"/>
+		<nd ref="11345485683"/>
+		<nd ref="11345485682"/>
+		<nd ref="2249824926"/>
+		<nd ref="5458554785"/>
+		<nd ref="61572782"/>
+		<nd ref="11345485674"/>
+		<nd ref="2249824921"/>
+		<nd ref="11345485681"/>
+		<nd ref="61572788"/>
+		<nd ref="11345485680"/>
+		<nd ref="11345485679"/>
+		<nd ref="61360883"/>
+		<nd ref="11345485678"/>
+		<nd ref="2251797831"/>
+		<nd ref="61360870"/>
+		<nd ref="61360868"/>
+		<nd ref="2251797834"/>
+		<nd ref="11345485675"/>
+		<nd ref="2251797839"/>
+		<nd ref="61360876"/>
+		<nd ref="2251797882"/>
+		<nd ref="61360873"/>
+		<nd ref="2251797816"/>
+		<nd ref="2251797818"/>
+		<nd ref="61360861"/>
+		<nd ref="61360858"/>
+		<nd ref="2251797838"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="destination:street" v="Morrissey Boulevard"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1137220730">
+		<nd ref="61393897"/>
+		<nd ref="11345464950"/>
+		<nd ref="11345464951"/>
+		<nd ref="61393894"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="destination:street" v="Morrissey Boulevard"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="slight_left;through||"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1203868969">
+		<nd ref="5458426908"/>
+		<nd ref="8854449715"/>
+		<nd ref="8854449716"/>
+		<nd ref="5458426909"/>
+		<nd ref="2254061896"/>
+		<nd ref="2254061931"/>
+		<nd ref="8854459931"/>
+		<nd ref="8854459937"/>
+		<nd ref="61357275"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1236139391">
+		<nd ref="61393815"/>
+		<nd ref="61355247"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 3A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left;through|through|none|none"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="1236139392">
+		<nd ref="11477105466"/>
+		<nd ref="2247514430"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="5"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="ref" v="MA 203"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|left;through|through|through|right"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="1245684632">
+		<nd ref="61393934"/>
+		<nd ref="10012479961"/>
+		<nd ref="13273110016"/>
+		<nd ref="4957827328"/>
+		<nd ref="2247590161"/>
+		<nd ref="61393808"/>
+		<nd ref="2247590164"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="1281864470">
+		<nd ref="61355247"/>
+		<nd ref="2247540665"/>
+		<nd ref="4957879571"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1303611199">
+		<nd ref="2253523091"/>
+		<nd ref="2255821070"/>
+		<nd ref="8846793755"/>
+		<nd ref="9171840068"/>
+		<nd ref="2255821138"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="128854"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1413526946">
+		<nd ref="2251797836"/>
+		<nd ref="2173936791"/>
+		<nd ref="4947830284"/>
+		<nd ref="61447355"/>
+		<nd ref="4947830296"/>
+		<nd ref="11340605433"/>
+		<nd ref="11340605434"/>
+		<nd ref="2251797821"/>
+		<nd ref="4947830292"/>
+		<nd ref="4947830293"/>
+		<nd ref="11340605435"/>
+		<nd ref="61447366"/>
+		<nd ref="2251797856"/>
+		<nd ref="2251797878"/>
+		<nd ref="61484288"/>
+		<nd ref="2251797850"/>
+		<nd ref="2251797840"/>
+		<nd ref="4947830277"/>
+		<nd ref="2251797884"/>
+		<nd ref="61447372"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="bus" v="no"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1413526947">
+		<nd ref="61372862"/>
+		<nd ref="11340536000"/>
+		<nd ref="2251836527"/>
+		<nd ref="11340535999"/>
+		<nd ref="61372868"/>
+		<nd ref="61376558"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1413593077">
+		<nd ref="2254061893"/>
+		<nd ref="5458336993"/>
+		<nd ref="8846765253"/>
+		<nd ref="61557395"/>
+		<nd ref="8846765252"/>
+		<nd ref="8846765248"/>
+		<nd ref="9455992516"/>
+		<nd ref="2253104017"/>
+		<nd ref="2253523091"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="128854"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1413593078">
+		<nd ref="2253523091"/>
+		<nd ref="2253523093"/>
+		<nd ref="8846800676"/>
+		<nd ref="2253523098"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1413869327">
+		<nd ref="61393894"/>
+		<nd ref="61572619"/>
+		<nd ref="2249818844"/>
+		<nd ref="2249818842"/>
+		<nd ref="61572610"/>
+		<nd ref="2249824919"/>
+		<nd ref="2249824925"/>
+		<nd ref="11345464937"/>
+		<nd ref="2249824922"/>
+		<nd ref="61572632"/>
+		<nd ref="2249824915"/>
+		<nd ref="61572627"/>
+		<nd ref="61572754"/>
+		<nd ref="7180551637"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="destination:street" v="Morrissey Boulevard"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1413870255">
+		<nd ref="61393993"/>
+		<nd ref="11345464942"/>
+		<nd ref="61362322"/>
+		<nd ref="4947854813"/>
+		<nd ref="11345464943"/>
+		<nd ref="12207906070"/>
+		<nd ref="61393885"/>
+		<nd ref="4947854808"/>
+		<nd ref="11345464944"/>
+		<nd ref="2249818865"/>
+		<nd ref="11345464947"/>
+		<nd ref="61393897"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1413917003">
+		<nd ref="61370610"/>
+		<nd ref="61433976"/>
+		<nd ref="10019166352"/>
+		<nd ref="2249827090"/>
+		<nd ref="2249827092"/>
+		<nd ref="61433982"/>
+		<nd ref="2249827086"/>
+		<nd ref="2249827099"/>
+		<nd ref="2249827081"/>
+		<nd ref="61434050"/>
+		<nd ref="2249827094"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1444137489">
+		<nd ref="61360862"/>
+		<nd ref="11340628575"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|through|through|through;right"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1444817605">
+		<nd ref="61468275"/>
+		<nd ref="2254061909"/>
+		<nd ref="61468263"/>
+		<nd ref="8843529744"/>
+		<nd ref="8843529746"/>
+		<nd ref="8843529747"/>
+		<nd ref="8843529748"/>
+		<nd ref="8843529749"/>
+		<nd ref="61348250"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1444817606">
+		<nd ref="2253424483"/>
+		<nd ref="8025826979"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125483"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1446622793">
+		<nd ref="2249827094"/>
+		<nd ref="7799677939"/>
+		<nd ref="2249827091"/>
+		<nd ref="61561300"/>
+		<nd ref="2249827097"/>
+		<nd ref="61561308"/>
+		<nd ref="2249827093"/>
+		<nd ref="2249827084"/>
+		<nd ref="61561283"/>
+		<nd ref="61365345"/>
+		<nd ref="5013007594"/>
+		<nd ref="61420971"/>
+		<nd ref="5013007642"/>
+		<nd ref="10012505528"/>
+		<nd ref="61420976"/>
+		<nd ref="2249074435"/>
+		<nd ref="2249074447"/>
+		<nd ref="61421162"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1505110065">
+		<nd ref="13770998432"/>
+		<nd ref="11345447855"/>
+		<nd ref="11345464941"/>
+		<nd ref="61393993"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1505110066">
+		<nd ref="13770998433"/>
+		<nd ref="13770998432"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="-1"/>
+		<tag k="massgis:ref" v="0 N118"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxheight" v="13'6&quot;"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="tunnel" v="yes"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1505110067">
+		<nd ref="61393902"/>
+		<nd ref="2251565897"/>
+		<nd ref="11345502474"/>
+		<nd ref="2251565909"/>
+		<nd ref="11345502475"/>
+		<nd ref="11345502476"/>
+		<nd ref="2249818866"/>
+		<nd ref="11345502477"/>
+		<nd ref="11345502478"/>
+		<nd ref="61393909"/>
+		<nd ref="11345502479"/>
+		<nd ref="61393892"/>
+		<nd ref="11345502480"/>
+		<nd ref="11345502481"/>
+		<nd ref="13770998434"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1505110068">
+		<nd ref="13770998434"/>
+		<nd ref="13770998435"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="layer" v="-1"/>
+		<tag k="massgis:way_id" v="122591"/>
+		<tag k="maxheight" v="13'5&quot;"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="tunnel" v="yes"/>
+		<tag k="width" v="32.0"/>
+	</way>
+<way id="1516162153">
+		<nd ref="2255821138"/>
+		<nd ref="8846802587"/>
+		<nd ref="8846802588"/>
+		<nd ref="8846802589"/>
+		<nd ref="8846802590"/>
+		<nd ref="8846802591"/>
+		<nd ref="8846802593"/>
+		<nd ref="8846802592"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="128854"/>
+		<tag k="name" v="William T. Morrissey Boulevard"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>

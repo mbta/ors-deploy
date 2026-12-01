@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8663277">
+		<nd ref="61829213"/>
+		<nd ref="61822321"/>
+		<nd ref="61827575"/>
+		<nd ref="61824897"/>
+		<nd ref="61824922"/>
+		<nd ref="61824637"/>
+		<nd ref="61824663"/>
+		<nd ref="61826190"/>
+		<nd ref="61828257"/>
+		<nd ref="61829216"/>
+		<nd ref="61822724"/>
+		<nd ref="61825295"/>
+		<nd ref="61827658"/>
+		<nd ref="61822172"/>
+		<nd ref="61827748"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185150"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009084827"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8714748">
+		<nd ref="62384615"/>
+		<nd ref="9047936750"/>
+		<nd ref="9049670701"/>
+		<nd ref="13593656804"/>
+		<nd ref="62388998"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="146271"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009084949"/>
+		<tag k="width" v="8.5"/>
+	</way>
+<way id="8767405">
+		<nd ref="63010550"/>
+		<nd ref="62961955"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203105"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085127"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="8858734">
+		<nd ref="64324997"/>
+		<nd ref="8061645955"/>
+		<nd ref="13542815568"/>
+		<nd ref="64036213"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="172042"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8943526">
+		<nd ref="3590376053"/>
+		<nd ref="65451358"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151335"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090456"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8954702">
+		<nd ref="65591483"/>
+		<nd ref="5343497955"/>
+		<nd ref="65587702"/>
+		<nd ref="65593171"/>
+		<nd ref="65556730"/>
+		<nd ref="65575015"/>
+		<nd ref="65567907"/>
+		<nd ref="65546062"/>
+		<nd ref="65560639"/>
+		<nd ref="65580820"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="180156"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9013214">
+		<nd ref="66143238"/>
+		<nd ref="66116866"/>
+		<nd ref="66136235"/>
+		<nd ref="66149940"/>
+		<nd ref="66144775"/>
+		<nd ref="66102977"/>
+		<nd ref="66099785"/>
+		<nd ref="66097962"/>
+		<nd ref="66091523"/>
+		<nd ref="66088711"/>
+		<nd ref="66114460"/>
+		<nd ref="66102721"/>
+		<nd ref="66101377"/>
+		<nd ref="66139955"/>
+		<nd ref="66141777"/>
+		<nd ref="66099175"/>
+		<nd ref="66128787"/>
+		<nd ref="66130121"/>
+		<nd ref="66091098"/>
+		<nd ref="66123631"/>
+		<nd ref="66139836"/>
+		<nd ref="66151108"/>
+		<nd ref="66109164"/>
+		<nd ref="66122227"/>
+		<nd ref="66139399"/>
+		<nd ref="66163069"/>
+		<nd ref="66095201"/>
+		<nd ref="66118360"/>
+		<nd ref="66102658"/>
+		<nd ref="66125461"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203898"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9225232">
+		<nd ref="68854011"/>
+		<nd ref="2701368069"/>
+		<nd ref="68810922"/>
+		<nd ref="68755775"/>
+		<nd ref="68818408"/>
+		<nd ref="68884906"/>
+		<nd ref="68829334"/>
+		<nd ref="3637984062"/>
+		<nd ref="68794371"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxweight" v="2.5 st"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9433252">
+		<nd ref="71970064"/>
+		<nd ref="13319877018"/>
+		<nd ref="71763615"/>
+		<nd ref="13319877051"/>
+		<nd ref="71849882"/>
+		<nd ref="13319877053"/>
+		<nd ref="71776971"/>
+		<nd ref="9169921827"/>
+		<nd ref="71815872"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="110829"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094509"/>
+		<tag k="width" v="16.8"/>
+	</way>
+<way id="9594148">
+		<nd ref="74555216"/>
+		<nd ref="74544839"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147678"/>
+		<tag k="name" v="Day Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="308670526">
+		<nd ref="3139382604"/>
+		<nd ref="12228184437"/>
+		<nd ref="12228184438"/>
+		<nd ref="12228184436"/>
+		<nd ref="3139382599"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Day Avenue"/>
+	</way>
+  </modify>
+</osmChange>

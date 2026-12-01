@@ -1,0 +1,532 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8646127">
+		<nd ref="61566213"/>
+		<nd ref="11823699266"/>
+		<nd ref="61566219"/>
+		<nd ref="61566223"/>
+		<nd ref="12989856782"/>
+		<nd ref="61353961"/>
+		<nd ref="12989856799"/>
+		<nd ref="61353982"/>
+		<nd ref="61353984"/>
+		<nd ref="61353978"/>
+		<nd ref="61353980"/>
+		<nd ref="61353974"/>
+		<nd ref="61554679"/>
+		<nd ref="61554645"/>
+		<nd ref="61354414"/>
+		<nd ref="61404737"/>
+		<nd ref="61404675"/>
+		<nd ref="12113384569"/>
+		<nd ref="61404679"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="136834"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8814818">
+		<nd ref="63563110"/>
+		<nd ref="63587813"/>
+		<nd ref="3184708935"/>
+		<nd ref="63589037"/>
+		<nd ref="3184708934"/>
+		<nd ref="63530011"/>
+		<nd ref="63574539"/>
+		<nd ref="3184708933"/>
+		<nd ref="3184708932"/>
+		<nd ref="3184708931"/>
+		<nd ref="63531722"/>
+		<nd ref="63592621"/>
+		<nd ref="3184708930"/>
+		<nd ref="63569447"/>
+		<nd ref="3184708929"/>
+		<nd ref="3184708928"/>
+		<nd ref="63532302"/>
+		<nd ref="11848341095"/>
+		<nd ref="63527867"/>
+		<nd ref="3124794173"/>
+		<nd ref="63533667"/>
+		<nd ref="3124794174"/>
+		<nd ref="3124794176"/>
+		<nd ref="63592537"/>
+		<nd ref="63589094"/>
+		<nd ref="63552698"/>
+		<nd ref="3124794189"/>
+		<nd ref="63546190"/>
+		<nd ref="63552010"/>
+		<nd ref="3124794191"/>
+		<nd ref="3124794196"/>
+		<nd ref="3124794200"/>
+		<nd ref="63580382"/>
+		<nd ref="63563617"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111405"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="motor_vehicle" v="destination"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101959"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8874429">
+		<nd ref="64622355"/>
+		<nd ref="12040859516"/>
+		<nd ref="64599993"/>
+		<nd ref="64618162"/>
+		<nd ref="64614917"/>
+		<nd ref="2750546148"/>
+		<nd ref="64608669"/>
+		<nd ref="64625141"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="153150"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8891131">
+		<nd ref="64852201"/>
+		<nd ref="64812073"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158350"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8895292">
+		<nd ref="64972540"/>
+		<nd ref="6148252593"/>
+		<nd ref="6392067906"/>
+		<nd ref="6392067907"/>
+		<nd ref="5276408881"/>
+		<nd ref="64982945"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="161399"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102447"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8911961">
+		<nd ref="65206277"/>
+		<nd ref="65176492"/>
+		<nd ref="65198653"/>
+		<nd ref="65224734"/>
+		<nd ref="65172394"/>
+		<nd ref="65203101"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8995121">
+		<nd ref="65813266"/>
+		<nd ref="65834277"/>
+		<nd ref="65898085"/>
+		<nd ref="65908160"/>
+		<nd ref="11352771501"/>
+		<nd ref="65875944"/>
+		<nd ref="65768301"/>
+		<nd ref="11352771457"/>
+		<nd ref="11352771456"/>
+		<nd ref="65806269"/>
+		<nd ref="6772235025"/>
+		<nd ref="65868290"/>
+		<nd ref="6772235022"/>
+		<nd ref="65760862"/>
+		<nd ref="8620805062"/>
+		<nd ref="65795847"/>
+		<nd ref="65872887"/>
+		<nd ref="65858072"/>
+		<nd ref="65861623"/>
+		<nd ref="65872247"/>
+		<nd ref="65812339"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183483"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090609"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9038850">
+		<nd ref="2295021981"/>
+		<nd ref="7845752603"/>
+		<nd ref="66427664"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="167003"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="width" v="11.9"/>
+	</way>
+<way id="9045278">
+		<nd ref="66571862"/>
+		<nd ref="66570488"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Fairmount Street"/>
+	</way>
+<way id="9080119">
+		<nd ref="67031283"/>
+		<nd ref="67010006"/>
+		<nd ref="67002587"/>
+		<nd ref="67013460"/>
+		<nd ref="67030465"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="152612"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9083738">
+		<nd ref="66920857"/>
+		<nd ref="67000967"/>
+		<nd ref="7374644322"/>
+		<nd ref="66991568"/>
+		<nd ref="10888640345"/>
+		<nd ref="67038655"/>
+		<nd ref="10888640344"/>
+		<nd ref="66920455"/>
+		<nd ref="66968805"/>
+		<nd ref="67020480"/>
+		<nd ref="66956099"/>
+		<nd ref="66930776"/>
+		<nd ref="13546994156"/>
+		<nd ref="66942497"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122088"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9134927">
+		<nd ref="67587566"/>
+		<nd ref="12030606186"/>
+		<nd ref="67626534"/>
+		<nd ref="67666787"/>
+		<nd ref="67604334"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="massgis:way_id" v="202051"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9135036">
+		<nd ref="67604334"/>
+		<nd ref="67655494"/>
+		<nd ref="67613630"/>
+		<nd ref="67599854"/>
+		<nd ref="67714692"/>
+		<nd ref="67722092"/>
+		<nd ref="67574727"/>
+		<nd ref="67630001"/>
+		<nd ref="67637156"/>
+		<nd ref="67579975"/>
+		<nd ref="67630406"/>
+		<nd ref="67671844"/>
+		<nd ref="67728728"/>
+		<nd ref="67610841"/>
+		<nd ref="67737623"/>
+		<nd ref="67712392"/>
+		<nd ref="67608706"/>
+		<nd ref="67621716"/>
+		<nd ref="67689483"/>
+		<nd ref="67703848"/>
+		<nd ref="67572623"/>
+		<nd ref="67588325"/>
+		<nd ref="67727516"/>
+		<nd ref="67669694"/>
+		<nd ref="67688536"/>
+		<nd ref="67632298"/>
+		<nd ref="67643201"/>
+		<nd ref="67679994"/>
+		<nd ref="67651642"/>
+		<nd ref="67718031"/>
+		<nd ref="67690744"/>
+		<nd ref="67629645"/>
+		<nd ref="67693395"/>
+		<nd ref="13290030279"/>
+		<nd ref="67712899"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202051"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9324549">
+		<nd ref="70193237"/>
+		<nd ref="70299570"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121646"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9508356">
+		<nd ref="73169647"/>
+		<nd ref="5460810635"/>
+		<nd ref="5460810643"/>
+		<nd ref="5460810647"/>
+		<nd ref="73167613"/>
+		<nd ref="73204513"/>
+		<nd ref="73161113"/>
+		<nd ref="5460825239"/>
+		<nd ref="5460825234"/>
+		<nd ref="5460825243"/>
+		<nd ref="73194350"/>
+		<nd ref="10694786565"/>
+		<nd ref="73162478"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185131"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092735"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9569213">
+		<nd ref="969644598"/>
+		<nd ref="4445119912"/>
+		<nd ref="74164326"/>
+		<nd ref="74109891"/>
+		<nd ref="74156540"/>
+		<nd ref="4798956834"/>
+		<nd ref="74121919"/>
+		<nd ref="74159559"/>
+		<nd ref="4445119907"/>
+		<nd ref="74127813"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="139392"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094808"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.5"/>
+	</way>
+<way id="9588756">
+		<nd ref="74386861"/>
+		<nd ref="13042359066"/>
+		<nd ref="74309917"/>
+		<nd ref="13042359065"/>
+		<nd ref="13042359068"/>
+		<nd ref="11709490409"/>
+		<nd ref="74296936"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="sidewalk:both" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9594602">
+		<nd ref="74554177"/>
+		<nd ref="74526026"/>
+		<nd ref="74509824"/>
+		<nd ref="74556069"/>
+		<nd ref="74519057"/>
+		<nd ref="74507733"/>
+		<nd ref="74530992"/>
+		<nd ref="74509230"/>
+		<nd ref="74535519"/>
+		<nd ref="74548819"/>
+		<nd ref="74531733"/>
+		<nd ref="74519945"/>
+		<nd ref="11589895190"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107495"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="429787251">
+		<nd ref="4289752714"/>
+		<nd ref="13289963863"/>
+		<nd ref="4289752690"/>
+		<nd ref="13289963893"/>
+		<nd ref="13289963892"/>
+		<nd ref="67703513"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202051"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="429787252">
+		<nd ref="67564335"/>
+		<nd ref="4289752714"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202051"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="454580966">
+		<nd ref="4511281114"/>
+		<nd ref="64105692"/>
+		<nd ref="64257928"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Fairmount Street"/>
+	</way>
+<way id="1364658839">
+		<nd ref="8658759783"/>
+		<nd ref="64821100"/>
+		<nd ref="64846461"/>
+		<nd ref="64826323"/>
+		<nd ref="64845804"/>
+		<nd ref="64855444"/>
+		<nd ref="64876386"/>
+		<nd ref="64903363"/>
+		<nd ref="6759386903"/>
+		<nd ref="64905714"/>
+		<nd ref="6877863538"/>
+		<nd ref="6877863536"/>
+		<nd ref="64849077"/>
+		<nd ref="64858043"/>
+		<nd ref="64929665"/>
+		<nd ref="64863739"/>
+		<nd ref="64819166"/>
+		<nd ref="64816372"/>
+		<nd ref="64924414"/>
+		<nd ref="64838687"/>
+		<nd ref="64909471"/>
+		<nd ref="64908492"/>
+		<nd ref="64814706"/>
+		<nd ref="64872437"/>
+		<nd ref="64877638"/>
+		<nd ref="64838943"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158350"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1364658840">
+		<nd ref="64812073"/>
+		<nd ref="8658759783"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158350"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1448516327">
+		<nd ref="13289921094"/>
+		<nd ref="13289921096"/>
+		<nd ref="13289921095"/>
+		<nd ref="67628948"/>
+		<nd ref="67666787"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202051"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1477351094">
+		<nd ref="67712899"/>
+		<nd ref="4999848249"/>
+		<nd ref="67719624"/>
+		<nd ref="4999848241"/>
+		<nd ref="67667098"/>
+		<nd ref="4999848238"/>
+		<nd ref="67587395"/>
+		<nd ref="67608287"/>
+		<nd ref="67564335"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202051"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fairmount Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

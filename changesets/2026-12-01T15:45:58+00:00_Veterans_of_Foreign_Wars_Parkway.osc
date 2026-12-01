@@ -1,0 +1,2667 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8648385">
+		<nd ref="13392076864"/>
+		<nd ref="8317299487"/>
+		<nd ref="13392154274"/>
+		<nd ref="13392154273"/>
+		<nd ref="61595057"/>
+		<nd ref="13392076876"/>
+		<nd ref="13392076877"/>
+		<nd ref="13392076880"/>
+		<nd ref="13392076878"/>
+		<nd ref="13392076879"/>
+		<nd ref="11128494206"/>
+		<nd ref="6585254950"/>
+		<nd ref="13392077048"/>
+		<nd ref="11128494198"/>
+		<nd ref="13392076881"/>
+		<nd ref="13392076882"/>
+		<nd ref="13392076883"/>
+		<nd ref="61595048"/>
+		<nd ref="13392076884"/>
+		<nd ref="13392076885"/>
+		<nd ref="13392076886"/>
+		<nd ref="61594972"/>
+		<nd ref="13392076887"/>
+		<nd ref="13392076888"/>
+		<nd ref="61595145"/>
+		<nd ref="61595141"/>
+		<nd ref="13392076889"/>
+		<nd ref="61595134"/>
+		<nd ref="13392076890"/>
+		<nd ref="13392154214"/>
+		<nd ref="13392076891"/>
+		<nd ref="13392154213"/>
+		<nd ref="13392076892"/>
+		<nd ref="13392154212"/>
+		<nd ref="61595125"/>
+		<nd ref="13392154211"/>
+		<nd ref="13392076893"/>
+		<nd ref="13392154210"/>
+		<nd ref="13392076894"/>
+		<nd ref="13392154209"/>
+		<nd ref="13392076895"/>
+		<nd ref="13392154202"/>
+		<nd ref="61406557"/>
+		<nd ref="13392154203"/>
+		<nd ref="13392076896"/>
+		<nd ref="13392154204"/>
+		<nd ref="13392076897"/>
+		<nd ref="13392154205"/>
+		<nd ref="61406554"/>
+		<nd ref="13392154206"/>
+		<nd ref="13392076898"/>
+		<nd ref="13392154207"/>
+		<nd ref="13392076899"/>
+		<nd ref="13392154208"/>
+		<nd ref="61406564"/>
+		<nd ref="13392153599"/>
+		<nd ref="13392076900"/>
+		<nd ref="13392153598"/>
+		<nd ref="13392076901"/>
+		<nd ref="13392153597"/>
+		<nd ref="61406561"/>
+		<nd ref="13392153596"/>
+		<nd ref="13392076902"/>
+		<nd ref="13392153595"/>
+		<nd ref="13392076903"/>
+		<nd ref="13392153594"/>
+		<nd ref="61406570"/>
+		<nd ref="13392153600"/>
+		<nd ref="13392076904"/>
+		<nd ref="13392154201"/>
+		<nd ref="13392076905"/>
+		<nd ref="13392076906"/>
+		<nd ref="61406567"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8648397">
+		<nd ref="61367425"/>
+		<nd ref="13392077040"/>
+		<nd ref="13392077045"/>
+		<nd ref="9227501498"/>
+		<nd ref="13392077039"/>
+		<nd ref="13392077046"/>
+		<nd ref="13392077041"/>
+		<nd ref="13392076907"/>
+		<nd ref="13392077042"/>
+		<nd ref="13392076908"/>
+		<nd ref="13392077035"/>
+		<nd ref="61408370"/>
+		<nd ref="13392077034"/>
+		<nd ref="13392076909"/>
+		<nd ref="13392077036"/>
+		<nd ref="61408376"/>
+		<nd ref="13392077037"/>
+		<nd ref="13392076910"/>
+		<nd ref="13392077038"/>
+		<nd ref="13392076911"/>
+		<nd ref="13392077025"/>
+		<nd ref="1055930632"/>
+		<nd ref="13392076912"/>
+		<nd ref="13392077024"/>
+		<nd ref="13392076913"/>
+		<nd ref="13392076914"/>
+		<nd ref="13392076915"/>
+		<nd ref="61408294"/>
+		<nd ref="13392076916"/>
+		<nd ref="13392076917"/>
+		<nd ref="61408308"/>
+		<nd ref="13392076918"/>
+		<nd ref="61408302"/>
+		<nd ref="13392076919"/>
+		<nd ref="13392077022"/>
+		<nd ref="13392076920"/>
+		<nd ref="61408324"/>
+		<nd ref="13392077023"/>
+		<nd ref="13392076921"/>
+		<nd ref="13392076922"/>
+		<nd ref="61408328"/>
+		<nd ref="13392077021"/>
+		<nd ref="14013574787"/>
+		<nd ref="13392076923"/>
+		<nd ref="13395748728"/>
+		<nd ref="13392076924"/>
+		<nd ref="13395748729"/>
+		<nd ref="13392076925"/>
+		<nd ref="13395748730"/>
+		<nd ref="13392076926"/>
+		<nd ref="13395748731"/>
+		<nd ref="13392076927"/>
+		<nd ref="13392077050"/>
+		<nd ref="13392076928"/>
+		<nd ref="13392076929"/>
+		<nd ref="13392076930"/>
+		<nd ref="13392076931"/>
+		<nd ref="13392076932"/>
+		<nd ref="10044514029"/>
+		<nd ref="13392076933"/>
+		<nd ref="13392076934"/>
+		<nd ref="61411551"/>
+		<nd ref="13392076935"/>
+		<nd ref="13392076936"/>
+		<nd ref="13392076937"/>
+		<nd ref="13392076938"/>
+		<nd ref="13392076939"/>
+		<nd ref="13392076940"/>
+		<nd ref="13392076941"/>
+		<nd ref="13392076942"/>
+		<nd ref="61411558"/>
+		<nd ref="13392076943"/>
+		<nd ref="13392076944"/>
+		<nd ref="13392076945"/>
+		<nd ref="13392076946"/>
+		<nd ref="13392076947"/>
+		<nd ref="13392076948"/>
+		<nd ref="13392076949"/>
+		<nd ref="13392076950"/>
+		<nd ref="13392076951"/>
+		<nd ref="13392076952"/>
+		<nd ref="61411572"/>
+		<nd ref="13392076953"/>
+		<nd ref="13392076954"/>
+		<nd ref="13392076955"/>
+		<nd ref="13392076956"/>
+		<nd ref="13392076957"/>
+		<nd ref="13392076958"/>
+		<nd ref="13392076959"/>
+		<nd ref="13392076960"/>
+		<nd ref="61393052"/>
+		<nd ref="13392076961"/>
+		<nd ref="13392076962"/>
+		<nd ref="13392076963"/>
+		<nd ref="13392076964"/>
+		<nd ref="13392076965"/>
+		<nd ref="11986891643"/>
+		<nd ref="13392076966"/>
+		<nd ref="13392076967"/>
+		<nd ref="13392076968"/>
+		<nd ref="13392076969"/>
+		<nd ref="11986891654"/>
+		<nd ref="13392076970"/>
+		<nd ref="13392076971"/>
+		<nd ref="13746299994"/>
+		<nd ref="13392076972"/>
+		<nd ref="13392076973"/>
+		<nd ref="13392076974"/>
+		<nd ref="13392076975"/>
+		<nd ref="13392076976"/>
+		<nd ref="13392076977"/>
+		<nd ref="13392076978"/>
+		<nd ref="13392076979"/>
+		<nd ref="13392076980"/>
+		<nd ref="13392076981"/>
+		<nd ref="13392076982"/>
+		<nd ref="13392076983"/>
+		<nd ref="13392076984"/>
+		<nd ref="13392076985"/>
+		<nd ref="14013574772"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="destination" v="Dedham;Providence Rhode Island"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="maxspeed" v="45 mph"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="25.6"/>
+	</way>
+<way id="8651588">
+		<nd ref="13391817581"/>
+		<nd ref="13392154229"/>
+		<nd ref="9212197011"/>
+		<nd ref="13391817546"/>
+		<nd ref="13392154237"/>
+		<nd ref="13391817547"/>
+		<nd ref="13391817548"/>
+		<nd ref="61407940"/>
+		<nd ref="13391817549"/>
+		<nd ref="13391817550"/>
+		<nd ref="61407937"/>
+		<nd ref="13391817551"/>
+		<nd ref="13391817552"/>
+		<nd ref="61407948"/>
+		<nd ref="13391817553"/>
+		<nd ref="13391817554"/>
+		<nd ref="13391817555"/>
+		<nd ref="61407943"/>
+		<nd ref="13391817556"/>
+		<nd ref="61407997"/>
+		<nd ref="13391817557"/>
+		<nd ref="13391817558"/>
+		<nd ref="13391817559"/>
+		<nd ref="13391817560"/>
+		<nd ref="13391817561"/>
+		<nd ref="13391817562"/>
+		<nd ref="13391817563"/>
+		<nd ref="13391817564"/>
+		<nd ref="13391817565"/>
+		<nd ref="13391817566"/>
+		<nd ref="61450346"/>
+		<nd ref="13391817567"/>
+		<nd ref="13391817568"/>
+		<nd ref="61450349"/>
+		<nd ref="13391817569"/>
+		<nd ref="13391817570"/>
+		<nd ref="61450341"/>
+		<nd ref="13391817571"/>
+		<nd ref="61450343"/>
+		<nd ref="13391817572"/>
+		<nd ref="13391817573"/>
+		<nd ref="61450297"/>
+		<nd ref="61450293"/>
+		<nd ref="13391817574"/>
+		<nd ref="61450288"/>
+		<nd ref="13391817575"/>
+		<nd ref="13391817576"/>
+		<nd ref="61450286"/>
+		<nd ref="13391817577"/>
+		<nd ref="13391817578"/>
+		<nd ref="13391817579"/>
+		<nd ref="61450316"/>
+		<nd ref="13392076812"/>
+		<nd ref="13392076813"/>
+		<nd ref="13392076814"/>
+		<nd ref="13392076815"/>
+		<nd ref="13392076816"/>
+		<nd ref="13392076817"/>
+		<nd ref="13392076818"/>
+		<nd ref="13392076819"/>
+		<nd ref="13392076820"/>
+		<nd ref="13392154222"/>
+		<nd ref="13392076821"/>
+		<nd ref="13392154219"/>
+		<nd ref="13392076822"/>
+		<nd ref="13392154218"/>
+		<nd ref="13392076823"/>
+		<nd ref="13392154217"/>
+		<nd ref="13392076824"/>
+		<nd ref="13392154215"/>
+		<nd ref="13392076825"/>
+		<nd ref="13392154216"/>
+		<nd ref="13392076826"/>
+		<nd ref="13392154220"/>
+		<nd ref="13392076827"/>
+		<nd ref="13392154221"/>
+		<nd ref="13392076828"/>
+		<nd ref="61393097"/>
+		<nd ref="13392076829"/>
+		<nd ref="13392076830"/>
+		<nd ref="61393119"/>
+		<nd ref="13392076831"/>
+		<nd ref="13392076832"/>
+		<nd ref="13392076833"/>
+		<nd ref="13392076834"/>
+		<nd ref="9233537518"/>
+		<nd ref="13392076835"/>
+		<nd ref="13392076836"/>
+		<nd ref="13392076837"/>
+		<nd ref="13392076838"/>
+		<nd ref="61393181"/>
+		<nd ref="61393178"/>
+		<nd ref="13392076839"/>
+		<nd ref="13392076840"/>
+		<nd ref="13392076841"/>
+		<nd ref="13392076842"/>
+		<nd ref="13392076843"/>
+		<nd ref="13392076844"/>
+		<nd ref="13392076845"/>
+		<nd ref="13392076846"/>
+		<nd ref="13392076847"/>
+		<nd ref="13392076848"/>
+		<nd ref="13392076849"/>
+		<nd ref="13392076850"/>
+		<nd ref="13392076851"/>
+		<nd ref="13392076852"/>
+		<nd ref="13392076853"/>
+		<nd ref="13392076854"/>
+		<nd ref="13392076855"/>
+		<nd ref="61593795"/>
+		<nd ref="61453415"/>
+		<nd ref="13392076856"/>
+		<nd ref="13392076857"/>
+		<nd ref="13392076858"/>
+		<nd ref="6358410981"/>
+		<nd ref="13392076859"/>
+		<nd ref="13392154275"/>
+		<nd ref="13392154278"/>
+		<nd ref="13392131388"/>
+		<nd ref="13392154277"/>
+		<nd ref="13392076868"/>
+		<nd ref="13392077047"/>
+		<nd ref="61552150"/>
+		<nd ref="13392154276"/>
+		<nd ref="6585254946"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="8652056">
+		<nd ref="63525079"/>
+		<nd ref="13398525423"/>
+		<nd ref="13398571052"/>
+		<nd ref="63534207"/>
+		<nd ref="13391817432"/>
+		<nd ref="13391817433"/>
+		<nd ref="13391817434"/>
+		<nd ref="13391817435"/>
+		<nd ref="13391817436"/>
+		<nd ref="13391817437"/>
+		<nd ref="63529518"/>
+		<nd ref="13391817438"/>
+		<nd ref="13391817439"/>
+		<nd ref="13391817440"/>
+		<nd ref="13391817441"/>
+		<nd ref="13391817442"/>
+		<nd ref="13391817443"/>
+		<nd ref="13391817444"/>
+		<nd ref="13391817445"/>
+		<nd ref="13391817446"/>
+		<nd ref="13391817447"/>
+		<nd ref="13391817448"/>
+		<nd ref="13391817449"/>
+		<nd ref="13391817450"/>
+		<nd ref="13391817451"/>
+		<nd ref="13391817452"/>
+		<nd ref="13391817453"/>
+		<nd ref="13391817454"/>
+		<nd ref="13391817455"/>
+		<nd ref="13391817456"/>
+		<nd ref="13391817457"/>
+		<nd ref="13391817458"/>
+		<nd ref="61405662"/>
+		<nd ref="13391817459"/>
+		<nd ref="13391817460"/>
+		<nd ref="13391817461"/>
+		<nd ref="13391817462"/>
+		<nd ref="13391817463"/>
+		<nd ref="5456485645"/>
+		<nd ref="13391817464"/>
+		<nd ref="13391817465"/>
+		<nd ref="13391817466"/>
+		<nd ref="13391817467"/>
+		<nd ref="13391817468"/>
+		<nd ref="61594815"/>
+		<nd ref="13391817469"/>
+		<nd ref="13391817470"/>
+		<nd ref="13391817471"/>
+		<nd ref="13391817472"/>
+		<nd ref="13391817473"/>
+		<nd ref="13391817474"/>
+		<nd ref="13391817475"/>
+		<nd ref="13391817476"/>
+		<nd ref="13392131380"/>
+		<nd ref="13391817477"/>
+		<nd ref="61361808"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="8652334">
+		<nd ref="3567187174"/>
+		<nd ref="9210073104"/>
+		<nd ref="14188469366"/>
+		<nd ref="14188469367"/>
+		<nd ref="14188469368"/>
+		<nd ref="61401510"/>
+		<nd ref="13391817513"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8858141">
+		<nd ref="64110173"/>
+		<nd ref="4726915366"/>
+		<nd ref="4726915365"/>
+		<nd ref="4726915364"/>
+		<nd ref="4726915363"/>
+		<nd ref="4726915362"/>
+		<nd ref="4726915361"/>
+		<nd ref="4726915360"/>
+		<nd ref="4726915359"/>
+		<nd ref="4726915358"/>
+		<nd ref="6955854829"/>
+		<nd ref="10120010855"/>
+		<nd ref="6955854830"/>
+		<nd ref="4726915357"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="paving_stones"/>
+	</way>
+<way id="9531607">
+		<nd ref="392964098"/>
+		<nd ref="392964099"/>
+		<nd ref="73594524"/>
+		<nd ref="5458826816"/>
+		<nd ref="73578772"/>
+		<nd ref="1119627520"/>
+		<nd ref="1119627513"/>
+		<nd ref="73567288"/>
+		<nd ref="9669056613"/>
+		<nd ref="9669056612"/>
+		<nd ref="1119627521"/>
+		<nd ref="9669056614"/>
+		<nd ref="9669056615"/>
+		<nd ref="73592041"/>
+		<nd ref="9669056616"/>
+		<nd ref="4259287376"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="9532092">
+		<nd ref="665541346"/>
+		<nd ref="942036036"/>
+		<nd ref="9668967467"/>
+		<nd ref="9668847679"/>
+		<nd ref="942036037"/>
+		<nd ref="9668847678"/>
+		<nd ref="9668847677"/>
+		<nd ref="9668847676"/>
+		<nd ref="942036041"/>
+		<nd ref="9668847675"/>
+		<nd ref="9668847674"/>
+		<nd ref="73571710"/>
+		<nd ref="9668911024"/>
+		<nd ref="9668911028"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="22.0"/>
+	</way>
+<way id="9532316">
+		<nd ref="392964100"/>
+		<nd ref="392964097"/>
+		<nd ref="8064789839"/>
+		<nd ref="1399796998"/>
+		<nd ref="73563505"/>
+		<nd ref="4261083046"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="9532345">
+		<nd ref="9673208258"/>
+		<nd ref="13458920047"/>
+		<nd ref="9498386548"/>
+		<nd ref="942036008"/>
+		<nd ref="9668876354"/>
+		<nd ref="9668876355"/>
+		<nd ref="9668876356"/>
+		<nd ref="9718195495"/>
+		<nd ref="73596102"/>
+		<nd ref="9668876357"/>
+		<nd ref="73561915"/>
+		<nd ref="9668967468"/>
+		<nd ref="9668967469"/>
+		<nd ref="665541346"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="22.0"/>
+	</way>
+<way id="52303805">
+		<nd ref="9668967466"/>
+		<nd ref="9669020170"/>
+		<nd ref="9669020190"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="22.0"/>
+	</way>
+<way id="52303806">
+		<nd ref="73591058"/>
+		<nd ref="9669077519"/>
+		<nd ref="9668932379"/>
+		<nd ref="9668932378"/>
+		<nd ref="665541350"/>
+		<nd ref="5458816680"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="22.0"/>
+	</way>
+<way id="426624638">
+		<nd ref="61406567"/>
+		<nd ref="9523003677"/>
+		<nd ref="9227501490"/>
+		<nd ref="61367425"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="45.7"/>
+	</way>
+<way id="426624641">
+		<nd ref="61520090"/>
+		<nd ref="9233592123"/>
+		<nd ref="13395748745"/>
+		<nd ref="61408345"/>
+		<nd ref="13389986428"/>
+		<nd ref="13389986427"/>
+		<nd ref="13389986426"/>
+		<nd ref="13389986425"/>
+		<nd ref="13389986424"/>
+		<nd ref="13389986423"/>
+		<nd ref="13391813647"/>
+		<nd ref="1055930633"/>
+		<nd ref="13391813646"/>
+		<nd ref="13389986422"/>
+		<nd ref="13391813645"/>
+		<nd ref="13389986421"/>
+		<nd ref="13391813640"/>
+		<nd ref="13389986420"/>
+		<nd ref="13391813639"/>
+		<nd ref="61551864"/>
+		<nd ref="13391813638"/>
+		<nd ref="13389986418"/>
+		<nd ref="13391813637"/>
+		<nd ref="13389986417"/>
+		<nd ref="9227501497"/>
+		<nd ref="61359659"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="maxspeed" v="45 mph"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="25.6"/>
+	</way>
+<way id="426634962">
+		<nd ref="4259091487"/>
+		<nd ref="9654364801"/>
+		<nd ref="9210534594"/>
+		<nd ref="61364446"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="43.9"/>
+	</way>
+<way id="426634963">
+		<nd ref="61364446"/>
+		<nd ref="9210534600"/>
+		<nd ref="13392154254"/>
+		<nd ref="61402982"/>
+		<nd ref="61357062"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="43.9"/>
+	</way>
+<way id="426635448">
+		<nd ref="61365452"/>
+		<nd ref="9212224236"/>
+		<nd ref="13392154241"/>
+		<nd ref="13391817524"/>
+		<nd ref="13392154242"/>
+		<nd ref="13392154243"/>
+		<nd ref="61595209"/>
+		<nd ref="13391817527"/>
+		<nd ref="13391817528"/>
+		<nd ref="13391817529"/>
+		<nd ref="13391817530"/>
+		<nd ref="13391817531"/>
+		<nd ref="61543792"/>
+		<nd ref="13391817534"/>
+		<nd ref="13391817533"/>
+		<nd ref="61543775"/>
+		<nd ref="13391817535"/>
+		<nd ref="13391817536"/>
+		<nd ref="13391817537"/>
+		<nd ref="13391817539"/>
+		<nd ref="61595214"/>
+		<nd ref="13391817538"/>
+		<nd ref="13391817543"/>
+		<nd ref="61595197"/>
+		<nd ref="13391817542"/>
+		<nd ref="13392154235"/>
+		<nd ref="4259096793"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="426653825">
+		<nd ref="73563089"/>
+		<nd ref="5458826811"/>
+		<nd ref="73595418"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="426653826">
+		<nd ref="73595418"/>
+		<nd ref="12066946687"/>
+		<nd ref="392964100"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="turn:lanes" v="||right"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="426653827">
+		<nd ref="4259287377"/>
+		<nd ref="73553998"/>
+		<nd ref="8064789842"/>
+		<nd ref="73563089"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="turn:lanes" v="left|||right"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="426653828">
+		<nd ref="4259287375"/>
+		<nd ref="9668932376"/>
+		<nd ref="9668932375"/>
+		<nd ref="1119627512"/>
+		<nd ref="5458816683"/>
+		<nd ref="9668967466"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="5"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="3"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="left||"/>
+		<tag k="width" v="22.0"/>
+	</way>
+<way id="426653829">
+		<nd ref="4259287378"/>
+		<nd ref="8064789840"/>
+		<nd ref="13542350684"/>
+		<nd ref="1399797000"/>
+		<nd ref="392964098"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="426653831">
+		<nd ref="73573121"/>
+		<nd ref="4259287379"/>
+		<nd ref="73590256"/>
+		<nd ref="73581188"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="turn:lanes" v="through|through;right"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="426653832">
+		<nd ref="4259287376"/>
+		<nd ref="1119627522"/>
+		<nd ref="9669077520"/>
+		<nd ref="5458827127"/>
+		<nd ref="73570119"/>
+		<nd ref="9669085704"/>
+		<nd ref="9669085705"/>
+		<nd ref="13545228666"/>
+		<nd ref="9669085709"/>
+		<nd ref="9669085710"/>
+		<nd ref="9669085711"/>
+		<nd ref="73591058"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="426653833">
+		<nd ref="73582754"/>
+		<nd ref="73583561"/>
+		<nd ref="4028814128"/>
+		<nd ref="4028814127"/>
+		<nd ref="73575685"/>
+		<nd ref="5458826439"/>
+		<nd ref="4259287378"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="426653834">
+		<nd ref="73591058"/>
+		<nd ref="9669085714"/>
+		<nd ref="1119627514"/>
+		<nd ref="9669085713"/>
+		<nd ref="9669085712"/>
+		<nd ref="73560545"/>
+		<nd ref="9669056611"/>
+		<nd ref="73554533"/>
+		<nd ref="73552513"/>
+		<nd ref="1119627524"/>
+		<nd ref="73558609"/>
+		<nd ref="1119627515"/>
+		<nd ref="4259287377"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="426846875">
+		<nd ref="4261083046"/>
+		<nd ref="73587055"/>
+		<nd ref="8064789841"/>
+		<nd ref="73573121"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="turn:lanes" v="through|through;right"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="578643877">
+		<nd ref="13040269509"/>
+		<nd ref="5543792332"/>
+		<nd ref="12988073967"/>
+		<tag k="crossing" v="traffic_signals"/>
+		<tag k="crossing:island" v="no"/>
+		<tag k="crossing:markings" v="ladder"/>
+		<tag k="crossing:signals" v="yes"/>
+		<tag k="footway" v="crossing"/>
+		<tag k="highway" v="footway"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="591277989">
+		<nd ref="61361808"/>
+		<nd ref="13391817512"/>
+		<nd ref="13391817511"/>
+		<nd ref="61595174"/>
+		<nd ref="13392154265"/>
+		<nd ref="61595180"/>
+		<nd ref="13392154266"/>
+		<nd ref="13391817478"/>
+		<nd ref="13392154267"/>
+		<nd ref="61595165"/>
+		<nd ref="13392154268"/>
+		<nd ref="13391817479"/>
+		<nd ref="61595169"/>
+		<nd ref="13391817480"/>
+		<nd ref="13391817481"/>
+		<nd ref="13391817482"/>
+		<nd ref="13391817483"/>
+		<nd ref="13391817484"/>
+		<nd ref="13391817485"/>
+		<nd ref="13391817486"/>
+		<nd ref="13391817487"/>
+		<nd ref="13391817488"/>
+		<nd ref="13391817489"/>
+		<nd ref="13391817490"/>
+		<nd ref="13391817491"/>
+		<nd ref="13391817492"/>
+		<nd ref="13391817493"/>
+		<nd ref="13391817494"/>
+		<nd ref="13391817495"/>
+		<nd ref="13391817496"/>
+		<nd ref="13391817497"/>
+		<nd ref="61507412"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="43.9"/>
+	</way>
+<way id="591278046">
+		<nd ref="6585254946"/>
+		<nd ref="6585254939"/>
+		<nd ref="13392076865"/>
+		<nd ref="13392076864"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="turn:lanes:forward" v="left||"/>
+		<tag k="width" v="45.7"/>
+	</way>
+<way id="701195546">
+		<nd ref="61355246"/>
+		<nd ref="12996810347"/>
+		<nd ref="12996810346"/>
+		<nd ref="12996810363"/>
+		<nd ref="12996810348"/>
+		<nd ref="5543792327"/>
+		<nd ref="12996810362"/>
+		<nd ref="12996810345"/>
+		<nd ref="12996810351"/>
+		<nd ref="12996810344"/>
+		<nd ref="12996810349"/>
+		<nd ref="12996810343"/>
+		<nd ref="12996810350"/>
+		<nd ref="12996810342"/>
+		<nd ref="12996810352"/>
+		<nd ref="12996810341"/>
+		<nd ref="12996810340"/>
+		<nd ref="12996810353"/>
+		<nd ref="12996810339"/>
+		<nd ref="12996810354"/>
+		<nd ref="12996810358"/>
+		<nd ref="12996810338"/>
+		<nd ref="12996810357"/>
+		<nd ref="12996810355"/>
+		<nd ref="12996810360"/>
+		<nd ref="12996810337"/>
+		<nd ref="12996810361"/>
+		<nd ref="12996810356"/>
+		<nd ref="12996810336"/>
+		<nd ref="12996810359"/>
+		<nd ref="5456682335"/>
+		<nd ref="12996810335"/>
+		<nd ref="6585254903"/>
+		<nd ref="6585254904"/>
+		<nd ref="61355143"/>
+		<nd ref="6585254914"/>
+		<nd ref="61355146"/>
+		<nd ref="13391813661"/>
+		<nd ref="13391813662"/>
+		<nd ref="61355145"/>
+		<nd ref="6585254911"/>
+		<nd ref="6585254912"/>
+		<nd ref="61355130"/>
+		<nd ref="6585254901"/>
+		<nd ref="6585254900"/>
+		<nd ref="61355129"/>
+		<nd ref="61355132"/>
+		<nd ref="13391813663"/>
+		<nd ref="61355131"/>
+		<nd ref="13391813664"/>
+		<nd ref="13391813665"/>
+		<nd ref="61355134"/>
+		<nd ref="13391813666"/>
+		<nd ref="13391813667"/>
+		<nd ref="13391813668"/>
+		<nd ref="61355133"/>
+		<nd ref="61355136"/>
+		<nd ref="13391813669"/>
+		<nd ref="61355135"/>
+		<nd ref="13391813670"/>
+		<nd ref="13391813671"/>
+		<nd ref="61355155"/>
+		<nd ref="61355156"/>
+		<nd ref="13391813672"/>
+		<nd ref="13391813673"/>
+		<nd ref="61355157"/>
+		<nd ref="13391813674"/>
+		<nd ref="61355158"/>
+		<nd ref="13391813675"/>
+		<nd ref="13391813676"/>
+		<nd ref="61355159"/>
+		<nd ref="13391813677"/>
+		<nd ref="61355160"/>
+		<nd ref="13391813678"/>
+		<nd ref="61355161"/>
+		<nd ref="61355162"/>
+		<nd ref="13391813679"/>
+		<nd ref="13391813680"/>
+		<nd ref="13391813681"/>
+		<nd ref="13391813682"/>
+		<nd ref="13391813683"/>
+		<nd ref="13391813684"/>
+		<nd ref="13391813685"/>
+		<nd ref="61355148"/>
+		<nd ref="13391813686"/>
+		<nd ref="13391813687"/>
+		<nd ref="61355149"/>
+		<nd ref="13391813688"/>
+		<nd ref="13391813689"/>
+		<nd ref="61355150"/>
+		<nd ref="13391813690"/>
+		<nd ref="13391813691"/>
+		<nd ref="13391813692"/>
+		<nd ref="13393165240"/>
+		<nd ref="13391813693"/>
+		<nd ref="13393165239"/>
+		<nd ref="13391813694"/>
+		<nd ref="13393165238"/>
+		<nd ref="13391813695"/>
+		<nd ref="13393165241"/>
+		<nd ref="13392174952"/>
+		<nd ref="13392942882"/>
+		<nd ref="61355153"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178925"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="rcn_ref" v="1"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="721592364">
+		<nd ref="5458816680"/>
+		<nd ref="9668932377"/>
+		<nd ref="1119627516"/>
+		<nd ref="4259287375"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="22.0"/>
+	</way>
+<way id="871133882">
+		<nd ref="14013574776"/>
+		<nd ref="14013574775"/>
+		<nd ref="61455054"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122540"/>
+		<tag k="maxspeed" v="45 mph"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102616"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="33.5"/>
+	</way>
+<way id="1052560650">
+		<nd ref="9669020190"/>
+		<nd ref="665541346"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="175373"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="ref" v="MA 1A"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="22.0"/>
+	</way>
+<way id="1088522769">
+		<nd ref="61507412"/>
+		<nd ref="4259091487"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="43.9"/>
+	</way>
+<way id="1088522771">
+		<nd ref="61357062"/>
+		<nd ref="13391817514"/>
+		<nd ref="13391817515"/>
+		<nd ref="61369042"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="43.9"/>
+	</way>
+<way id="1194385615">
+		<nd ref="65905519"/>
+		<nd ref="61593872"/>
+		<nd ref="61455054"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="73"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615;massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1413302754">
+		<nd ref="12988073968"/>
+		<nd ref="61518433"/>
+		<nd ref="13040269514"/>
+		<tag k="crossing" v="traffic_signals"/>
+		<tag k="crossing:island" v="no"/>
+		<tag k="crossing:markings" v="ladder"/>
+		<tag k="crossing:signals" v="yes"/>
+		<tag k="footway" v="crossing"/>
+		<tag k="highway" v="footway"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1413302755">
+		<nd ref="12988073967"/>
+		<nd ref="12988073968"/>
+		<tag k="footway" v="traffic_island"/>
+		<tag k="highway" v="footway"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="surface" v="paved"/>
+	</way>
+<way id="1414373617">
+		<nd ref="61594807"/>
+		<nd ref="13393165237"/>
+		<nd ref="13392174949"/>
+		<nd ref="13392174950"/>
+		<nd ref="13393165234"/>
+		<nd ref="13393165236"/>
+		<nd ref="13392174948"/>
+		<nd ref="13393165235"/>
+		<nd ref="13392174947"/>
+		<nd ref="13392174951"/>
+		<nd ref="13389804036"/>
+		<nd ref="13389804035"/>
+		<nd ref="13389804034"/>
+		<nd ref="13389804033"/>
+		<nd ref="13389804032"/>
+		<nd ref="13389804031"/>
+		<nd ref="13389804030"/>
+		<nd ref="13389804029"/>
+		<nd ref="13389804028"/>
+		<nd ref="13389804027"/>
+		<nd ref="13389804026"/>
+		<nd ref="13389804025"/>
+		<nd ref="13389804024"/>
+		<nd ref="13389804023"/>
+		<nd ref="13389804022"/>
+		<nd ref="13389804021"/>
+		<nd ref="13389804020"/>
+		<nd ref="13389804019"/>
+		<nd ref="13389804018"/>
+		<nd ref="13389804017"/>
+		<nd ref="13389804016"/>
+		<nd ref="13389804015"/>
+		<nd ref="13389804014"/>
+		<nd ref="13389804013"/>
+		<nd ref="13389804012"/>
+		<nd ref="13389804011"/>
+		<nd ref="61588956"/>
+		<nd ref="13389804010"/>
+		<nd ref="13389804009"/>
+		<nd ref="13389804008"/>
+		<nd ref="13389804007"/>
+		<nd ref="13389804006"/>
+		<nd ref="13389804005"/>
+		<nd ref="13389804004"/>
+		<nd ref="13389804003"/>
+		<nd ref="61450591"/>
+		<nd ref="13389804002"/>
+		<nd ref="14188483834"/>
+		<nd ref="13389804001"/>
+		<nd ref="13389795700"/>
+		<nd ref="13389795699"/>
+		<nd ref="13389795698"/>
+		<nd ref="13389795697"/>
+		<nd ref="13389795696"/>
+		<nd ref="13389795695"/>
+		<nd ref="13389795694"/>
+		<nd ref="13389795693"/>
+		<nd ref="13389795692"/>
+		<nd ref="13389795691"/>
+		<nd ref="13389795690"/>
+		<nd ref="13389795689"/>
+		<nd ref="13389795688"/>
+		<nd ref="13389795687"/>
+		<nd ref="13389795686"/>
+		<nd ref="13389795685"/>
+		<nd ref="13389795684"/>
+		<nd ref="13389795683"/>
+		<nd ref="13389795682"/>
+		<nd ref="13389795681"/>
+		<nd ref="13389795680"/>
+		<nd ref="13389795679"/>
+		<nd ref="13389795678"/>
+		<nd ref="13389795677"/>
+		<nd ref="61450657"/>
+		<nd ref="13389795676"/>
+		<nd ref="13389795675"/>
+		<nd ref="13389795674"/>
+		<nd ref="13389795673"/>
+		<nd ref="13389795672"/>
+		<nd ref="13389795671"/>
+		<nd ref="13389795670"/>
+		<nd ref="13389795669"/>
+		<nd ref="13389795668"/>
+		<nd ref="13389795667"/>
+		<nd ref="13389795666"/>
+		<nd ref="13389795665"/>
+		<nd ref="13389795664"/>
+		<nd ref="13389795663"/>
+		<nd ref="13389795662"/>
+		<nd ref="6585254907"/>
+		<nd ref="13389795661"/>
+		<nd ref="13389795660"/>
+		<nd ref="13389795659"/>
+		<nd ref="13389795658"/>
+		<nd ref="13389795657"/>
+		<nd ref="13389795656"/>
+		<nd ref="13389795655"/>
+		<nd ref="13389795654"/>
+		<nd ref="12996810375"/>
+		<nd ref="5543792330"/>
+		<nd ref="12996810371"/>
+		<nd ref="61434396"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="178925"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1419033300">
+		<nd ref="13040269514"/>
+		<nd ref="5543792333"/>
+		<tag k="crossing:island" v="no"/>
+		<tag k="crossing:markings" v="ladder"/>
+		<tag k="crossing:signals" v="yes"/>
+		<tag k="footway" v="sidewalk"/>
+		<tag k="highway" v="footway"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1459953573">
+		<nd ref="61361813"/>
+		<nd ref="13392154256"/>
+		<nd ref="9210350592"/>
+		<nd ref="13392154255"/>
+		<nd ref="13392154269"/>
+		<nd ref="13392154257"/>
+		<nd ref="13392154270"/>
+		<nd ref="13389803991"/>
+		<nd ref="13392154271"/>
+		<nd ref="13389803990"/>
+		<nd ref="13389803999"/>
+		<nd ref="14188469393"/>
+		<nd ref="14211161972"/>
+		<nd ref="13389803989"/>
+		<nd ref="5456486102"/>
+		<nd ref="13389804000"/>
+		<nd ref="13392154272"/>
+		<nd ref="14211161973"/>
+		<nd ref="13389803988"/>
+		<nd ref="13389803987"/>
+		<nd ref="13389803986"/>
+		<nd ref="13389803985"/>
+		<nd ref="13389803984"/>
+		<nd ref="61369002"/>
+		<nd ref="13389803983"/>
+		<nd ref="13389803982"/>
+		<nd ref="13389803981"/>
+		<nd ref="13389803980"/>
+		<nd ref="14188469392"/>
+		<nd ref="13389803993"/>
+		<nd ref="13389803979"/>
+		<nd ref="13389803978"/>
+		<nd ref="13389803977"/>
+		<nd ref="61361790"/>
+		<nd ref="13389803976"/>
+		<nd ref="13389803975"/>
+		<nd ref="13389803974"/>
+		<nd ref="13389803973"/>
+		<nd ref="13389803972"/>
+		<nd ref="13389803971"/>
+		<nd ref="13389803970"/>
+		<nd ref="13389803969"/>
+		<nd ref="13389803968"/>
+		<nd ref="13389803967"/>
+		<nd ref="13389803966"/>
+		<nd ref="13389803965"/>
+		<nd ref="13389803964"/>
+		<nd ref="13389803963"/>
+		<nd ref="13389803962"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1459971041">
+		<nd ref="61508966"/>
+		<nd ref="13389950010"/>
+		<nd ref="6585254947"/>
+		<nd ref="14188483111"/>
+		<nd ref="61367801"/>
+		<nd ref="13389950009"/>
+		<nd ref="13389950008"/>
+		<nd ref="13389950007"/>
+		<nd ref="13389950006"/>
+		<nd ref="13389950005"/>
+		<nd ref="5458848683"/>
+		<nd ref="13389950004"/>
+		<nd ref="5458848679"/>
+		<nd ref="13389950003"/>
+		<nd ref="13389950002"/>
+		<nd ref="13389950001"/>
+		<nd ref="13389950000"/>
+		<nd ref="5847677599"/>
+		<nd ref="13389949999"/>
+		<nd ref="13389949992"/>
+		<nd ref="13389949991"/>
+		<nd ref="61354355"/>
+		<nd ref="13389949990"/>
+		<nd ref="13389949989"/>
+		<nd ref="13389949988"/>
+		<nd ref="13389949987"/>
+		<nd ref="13389949986"/>
+		<nd ref="13389949985"/>
+		<nd ref="13389949984"/>
+		<nd ref="61456801"/>
+		<nd ref="13389949983"/>
+		<nd ref="5847677613"/>
+		<nd ref="13389949982"/>
+		<nd ref="13392131387"/>
+		<nd ref="13389949995"/>
+		<nd ref="13389949996"/>
+		<nd ref="13389949993"/>
+		<nd ref="13389949994"/>
+		<nd ref="13389949997"/>
+		<nd ref="13389949981"/>
+		<nd ref="13389949980"/>
+		<nd ref="61456812"/>
+		<nd ref="13389949979"/>
+		<nd ref="13389949978"/>
+		<nd ref="13389949977"/>
+		<nd ref="13389949976"/>
+		<nd ref="13392131386"/>
+		<nd ref="13389949975"/>
+		<nd ref="13389949974"/>
+		<nd ref="13389949973"/>
+		<nd ref="13389949972"/>
+		<nd ref="13389949971"/>
+		<nd ref="13389949970"/>
+		<nd ref="7983877395"/>
+		<nd ref="13389949969"/>
+		<nd ref="13389949968"/>
+		<nd ref="13389949967"/>
+		<nd ref="13389949966"/>
+		<nd ref="13389949965"/>
+		<nd ref="13389949964"/>
+		<nd ref="13389949963"/>
+		<nd ref="13389949962"/>
+		<nd ref="13389949961"/>
+		<nd ref="13389949960"/>
+		<nd ref="13389949959"/>
+		<nd ref="13389949958"/>
+		<nd ref="61456821"/>
+		<nd ref="13389949957"/>
+		<nd ref="13389949956"/>
+		<nd ref="13389949955"/>
+		<nd ref="13389949954"/>
+		<nd ref="13389949953"/>
+		<nd ref="13389949952"/>
+		<nd ref="13389949951"/>
+		<nd ref="13389949950"/>
+		<nd ref="13389949949"/>
+		<nd ref="13389949948"/>
+		<nd ref="13389949947"/>
+		<nd ref="13389949946"/>
+		<nd ref="13389949945"/>
+		<nd ref="5850992248"/>
+		<nd ref="13389949944"/>
+		<nd ref="13389949943"/>
+		<nd ref="13389949942"/>
+		<nd ref="13389949941"/>
+		<nd ref="13389949940"/>
+		<nd ref="13389949939"/>
+		<nd ref="13389949938"/>
+		<nd ref="13389949937"/>
+		<nd ref="13389949936"/>
+		<nd ref="13389949935"/>
+		<nd ref="13389949934"/>
+		<nd ref="13389949933"/>
+		<nd ref="13389949932"/>
+		<nd ref="13389949931"/>
+		<nd ref="13389949930"/>
+		<nd ref="13389949929"/>
+		<nd ref="13389949928"/>
+		<nd ref="13389949927"/>
+		<nd ref="13389949926"/>
+		<nd ref="13389949925"/>
+		<nd ref="13389949924"/>
+		<nd ref="13389949923"/>
+		<nd ref="13391163839"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="1459971042">
+		<nd ref="61360049"/>
+		<nd ref="13389950045"/>
+		<nd ref="13389950044"/>
+		<nd ref="13389950043"/>
+		<nd ref="13389950042"/>
+		<nd ref="13389950041"/>
+		<nd ref="13389950040"/>
+		<nd ref="13389950039"/>
+		<nd ref="13389950038"/>
+		<nd ref="13389950037"/>
+		<nd ref="13389950036"/>
+		<nd ref="13389950035"/>
+		<nd ref="13389950034"/>
+		<nd ref="13389950033"/>
+		<nd ref="13389950032"/>
+		<nd ref="13392131389"/>
+		<nd ref="13389950030"/>
+		<nd ref="13389950029"/>
+		<nd ref="13389950028"/>
+		<nd ref="13389950027"/>
+		<nd ref="13389950026"/>
+		<nd ref="6585254944"/>
+		<nd ref="13389950025"/>
+		<nd ref="61360117"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="1459972568">
+		<nd ref="61347930"/>
+		<nd ref="13392154223"/>
+		<nd ref="9212224250"/>
+		<nd ref="13392154224"/>
+		<nd ref="13392154225"/>
+		<nd ref="13389949907"/>
+		<nd ref="13392154226"/>
+		<nd ref="13389949906"/>
+		<nd ref="13392131384"/>
+		<nd ref="13389949905"/>
+		<nd ref="13389949904"/>
+		<nd ref="13389949903"/>
+		<nd ref="13389949902"/>
+		<nd ref="13389949901"/>
+		<nd ref="13389949900"/>
+		<nd ref="13389949899"/>
+		<nd ref="13389949898"/>
+		<nd ref="13389949897"/>
+		<nd ref="13389949896"/>
+		<nd ref="13389949895"/>
+		<nd ref="13389949894"/>
+		<nd ref="13389949893"/>
+		<nd ref="13389949892"/>
+		<nd ref="13389949891"/>
+		<nd ref="61360751"/>
+		<nd ref="13389949890"/>
+		<nd ref="13389949889"/>
+		<nd ref="13389949888"/>
+		<nd ref="13389949887"/>
+		<nd ref="13389949886"/>
+		<nd ref="13389949885"/>
+		<nd ref="13389949884"/>
+		<nd ref="61360743"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="1459972569">
+		<nd ref="13389941293"/>
+		<nd ref="13389949914"/>
+		<nd ref="13389949913"/>
+		<nd ref="13389949912"/>
+		<nd ref="13389949911"/>
+		<nd ref="9212197010"/>
+		<nd ref="61347930"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="43.9"/>
+	</way>
+<way id="1459972571">
+		<nd ref="61360746"/>
+		<nd ref="13392154248"/>
+		<nd ref="13389949865"/>
+		<nd ref="13392154247"/>
+		<nd ref="13389949866"/>
+		<nd ref="13392154252"/>
+		<nd ref="13389949864"/>
+		<nd ref="13392154251"/>
+		<nd ref="13389949863"/>
+		<nd ref="13389949862"/>
+		<nd ref="13389949867"/>
+		<nd ref="61373325"/>
+		<nd ref="13389949861"/>
+		<nd ref="13389949860"/>
+		<nd ref="13389949859"/>
+		<nd ref="13389949858"/>
+		<nd ref="61367254"/>
+		<nd ref="13389949857"/>
+		<nd ref="13389949856"/>
+		<nd ref="13389949855"/>
+		<nd ref="13389949854"/>
+		<nd ref="13389949853"/>
+		<nd ref="13389949852"/>
+		<nd ref="14188469397"/>
+		<nd ref="61518875"/>
+		<nd ref="13389949851"/>
+		<nd ref="13389949850"/>
+		<nd ref="13389949849"/>
+		<nd ref="13389949848"/>
+		<nd ref="13389949847"/>
+		<nd ref="13389949846"/>
+		<nd ref="61365510"/>
+		<nd ref="13389949845"/>
+		<nd ref="13389949844"/>
+		<nd ref="13389949843"/>
+		<nd ref="13389949842"/>
+		<nd ref="61359971"/>
+		<nd ref="13389949841"/>
+		<nd ref="13389949840"/>
+		<nd ref="13389949839"/>
+		<nd ref="13389949838"/>
+		<nd ref="13389949837"/>
+		<nd ref="13389949836"/>
+		<nd ref="61359973"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1459972572">
+		<nd ref="61359973"/>
+		<nd ref="13392131381"/>
+		<nd ref="13392154253"/>
+		<nd ref="61364271"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1459972573">
+		<nd ref="61364271"/>
+		<nd ref="13389949870"/>
+		<nd ref="13389949828"/>
+		<nd ref="13389949827"/>
+		<nd ref="13389949826"/>
+		<nd ref="13389949825"/>
+		<nd ref="13389949824"/>
+		<nd ref="13389949823"/>
+		<nd ref="13389949822"/>
+		<nd ref="13389949821"/>
+		<nd ref="13389949820"/>
+		<nd ref="13389949819"/>
+		<nd ref="13389949818"/>
+		<nd ref="13389949817"/>
+		<nd ref="13389949816"/>
+		<nd ref="13389949815"/>
+		<nd ref="13389949814"/>
+		<nd ref="13389949813"/>
+		<nd ref="13389949812"/>
+		<nd ref="13389949811"/>
+		<nd ref="13389949810"/>
+		<nd ref="13389949809"/>
+		<nd ref="13389949808"/>
+		<nd ref="13389949807"/>
+		<nd ref="13389949806"/>
+		<nd ref="13389949805"/>
+		<nd ref="13389949804"/>
+		<nd ref="13389949803"/>
+		<nd ref="13389949802"/>
+		<nd ref="13389949801"/>
+		<nd ref="13389891500"/>
+		<nd ref="13389891498"/>
+		<nd ref="13392154264"/>
+		<nd ref="13389941296"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1459972574">
+		<nd ref="13389941296"/>
+		<nd ref="13389891497"/>
+		<nd ref="13389891496"/>
+		<nd ref="13389891499"/>
+		<nd ref="13389891495"/>
+		<nd ref="13389949874"/>
+		<nd ref="13389891494"/>
+		<nd ref="13389891493"/>
+		<nd ref="13392154263"/>
+		<nd ref="13389891492"/>
+		<nd ref="13392154261"/>
+		<nd ref="13392154259"/>
+		<nd ref="13392154262"/>
+		<nd ref="13392154260"/>
+		<nd ref="13392131379"/>
+		<nd ref="13392154258"/>
+		<nd ref="61361813"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="43.3"/>
+	</way>
+<way id="1459972853">
+		<nd ref="13389950065"/>
+		<nd ref="13389950062"/>
+		<nd ref="13389950061"/>
+		<nd ref="13389950060"/>
+		<nd ref="13389950059"/>
+		<nd ref="13389950058"/>
+		<nd ref="13389950057"/>
+		<nd ref="13389950056"/>
+		<nd ref="13389950055"/>
+		<nd ref="13389950054"/>
+		<nd ref="13389950053"/>
+		<nd ref="13389950052"/>
+		<nd ref="13389950051"/>
+		<nd ref="13389950050"/>
+		<nd ref="13389950049"/>
+		<nd ref="13389950048"/>
+		<nd ref="13389950047"/>
+		<nd ref="13389950046"/>
+		<nd ref="61360049"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="1459972854">
+		<nd ref="61360117"/>
+		<nd ref="13389950024"/>
+		<nd ref="13392152630"/>
+		<nd ref="13392154281"/>
+		<nd ref="13392154282"/>
+		<nd ref="13392154285"/>
+		<nd ref="13392154280"/>
+		<nd ref="13392154284"/>
+		<nd ref="13392076811"/>
+		<nd ref="13392154283"/>
+		<nd ref="61508966"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="1459976052">
+		<nd ref="61455054"/>
+		<nd ref="13389986495"/>
+		<nd ref="13389986494"/>
+		<nd ref="6758717667"/>
+		<nd ref="13389986493"/>
+		<nd ref="13389986492"/>
+		<nd ref="6758717658"/>
+		<nd ref="13389986491"/>
+		<nd ref="13389986490"/>
+		<nd ref="13389986489"/>
+		<nd ref="13389986488"/>
+		<nd ref="13389986487"/>
+		<nd ref="6758717663"/>
+		<nd ref="13389986486"/>
+		<nd ref="13389986485"/>
+		<nd ref="6885235934"/>
+		<nd ref="13389986484"/>
+		<nd ref="13389986483"/>
+		<nd ref="13389986482"/>
+		<nd ref="6885235939"/>
+		<nd ref="13389986481"/>
+		<nd ref="13389986480"/>
+		<nd ref="61455161"/>
+		<nd ref="13389986479"/>
+		<nd ref="13389986478"/>
+		<nd ref="13389986477"/>
+		<nd ref="13389986476"/>
+		<nd ref="14013574788"/>
+		<nd ref="7202908155"/>
+		<nd ref="13389986475"/>
+		<nd ref="13389986474"/>
+		<nd ref="61393019"/>
+		<nd ref="13389986473"/>
+		<nd ref="8372374304"/>
+		<nd ref="13389986472"/>
+		<nd ref="13389986471"/>
+		<nd ref="13389986470"/>
+		<nd ref="13389986469"/>
+		<nd ref="8372374311"/>
+		<nd ref="13389986468"/>
+		<nd ref="13389986467"/>
+		<nd ref="10058181348"/>
+		<nd ref="13389986466"/>
+		<nd ref="13389986465"/>
+		<nd ref="13389986464"/>
+		<nd ref="13389986463"/>
+		<nd ref="10058181352"/>
+		<nd ref="13389986462"/>
+		<nd ref="61358681"/>
+		<nd ref="13389986461"/>
+		<nd ref="13389986460"/>
+		<nd ref="13389986459"/>
+		<nd ref="6771531792"/>
+		<nd ref="13389986458"/>
+		<nd ref="13389986457"/>
+		<nd ref="13389986456"/>
+		<nd ref="13389986455"/>
+		<nd ref="13389986454"/>
+		<nd ref="13389986453"/>
+		<nd ref="61552266"/>
+		<nd ref="13389986452"/>
+		<nd ref="13391813660"/>
+		<nd ref="7259775197"/>
+		<nd ref="13391813659"/>
+		<nd ref="13389986451"/>
+		<nd ref="13391813658"/>
+		<nd ref="13389986450"/>
+		<nd ref="13389986449"/>
+		<nd ref="13391813657"/>
+		<nd ref="13391813654"/>
+		<nd ref="13391813656"/>
+		<nd ref="13389986448"/>
+		<nd ref="13391813655"/>
+		<nd ref="13389986447"/>
+		<nd ref="13391813653"/>
+		<nd ref="13389986446"/>
+		<nd ref="13391813652"/>
+		<nd ref="13389986445"/>
+		<nd ref="13391813651"/>
+		<nd ref="13389986444"/>
+		<nd ref="13391813650"/>
+		<nd ref="13389986443"/>
+		<nd ref="13391813649"/>
+		<nd ref="13389986442"/>
+		<nd ref="13395748740"/>
+		<nd ref="13391813648"/>
+		<nd ref="13395748739"/>
+		<nd ref="13389986441"/>
+		<nd ref="13395748735"/>
+		<nd ref="13391813631"/>
+		<nd ref="13395748737"/>
+		<nd ref="13389986440"/>
+		<nd ref="13395748738"/>
+		<nd ref="13395748736"/>
+		<nd ref="13389986439"/>
+		<nd ref="13389986438"/>
+		<nd ref="13395748734"/>
+		<nd ref="13389986437"/>
+		<nd ref="13395748732"/>
+		<nd ref="9233592117"/>
+		<nd ref="13389986436"/>
+		<nd ref="13391813630"/>
+		<nd ref="13395748733"/>
+		<nd ref="13389986435"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="maxspeed" v="45 mph"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="25.6"/>
+	</way>
+<way id="1459976053">
+		<nd ref="13389986435"/>
+		<nd ref="13395748744"/>
+		<nd ref="8639786924"/>
+		<nd ref="13389986432"/>
+		<nd ref="13395748743"/>
+		<nd ref="13389986431"/>
+		<nd ref="13395748742"/>
+		<nd ref="13389986430"/>
+		<nd ref="14013574782"/>
+		<nd ref="61520090"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="maxspeed" v="45 mph"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|none|none"/>
+		<tag k="width" v="25.6"/>
+	</way>
+<way id="1460096229">
+		<nd ref="13391163839"/>
+		<nd ref="13389949922"/>
+		<nd ref="13389949921"/>
+		<nd ref="13389949920"/>
+		<nd ref="13389949919"/>
+		<nd ref="13389949918"/>
+		<nd ref="13389949917"/>
+		<nd ref="13389949916"/>
+		<nd ref="13389949915"/>
+		<nd ref="13389941293"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="1460174587">
+		<nd ref="13392076975"/>
+		<nd ref="13392077019"/>
+		<nd ref="13392077020"/>
+		<nd ref="61593849"/>
+		<nd ref="61593866"/>
+		<nd ref="6602288031"/>
+		<nd ref="6602288037"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="massgis:way_id" v="73"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615;massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1460182111">
+		<nd ref="4259096793"/>
+		<nd ref="13392154236"/>
+		<nd ref="13391817540"/>
+		<nd ref="13391817541"/>
+		<nd ref="61595204"/>
+		<nd ref="13392154234"/>
+		<nd ref="13392154227"/>
+		<nd ref="13392154233"/>
+		<nd ref="13392131385"/>
+		<nd ref="13392154231"/>
+		<nd ref="9212224251"/>
+		<nd ref="13392154228"/>
+		<nd ref="13392154230"/>
+		<nd ref="13391817581"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="43.9"/>
+	</way>
+<way id="1460182112">
+		<nd ref="61369042"/>
+		<nd ref="13392154240"/>
+		<nd ref="13392154246"/>
+		<nd ref="13392154239"/>
+		<nd ref="13392154245"/>
+		<nd ref="13392154238"/>
+		<nd ref="13392154244"/>
+		<nd ref="13392131382"/>
+		<nd ref="9212224232"/>
+		<nd ref="61365452"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="1460182113">
+		<nd ref="61360743"/>
+		<nd ref="13392154249"/>
+		<nd ref="13392154250"/>
+		<nd ref="61360746"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1460182565">
+		<nd ref="61359659"/>
+		<nd ref="9227501489"/>
+		<nd ref="13389950065"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="destination" v="Boston;Cambridge"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="168195"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.3"/>
+	</way>
+<way id="1460286622">
+		<nd ref="61434396"/>
+		<nd ref="61355172"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="178925"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1460853222">
+		<nd ref="63589497"/>
+		<nd ref="13398525434"/>
+		<nd ref="13398571055"/>
+		<nd ref="13389803940"/>
+		<nd ref="13398525435"/>
+		<nd ref="13389803939"/>
+		<nd ref="13389803938"/>
+		<nd ref="13389803937"/>
+		<nd ref="13389803936"/>
+		<nd ref="13389803935"/>
+		<nd ref="13389803934"/>
+		<nd ref="13389803933"/>
+		<nd ref="13389803932"/>
+		<nd ref="13389803931"/>
+		<nd ref="13389803930"/>
+		<nd ref="13389803929"/>
+		<nd ref="13389803928"/>
+		<nd ref="13389803927"/>
+		<nd ref="13389803926"/>
+		<nd ref="13389803925"/>
+		<nd ref="13389803924"/>
+		<nd ref="13389803923"/>
+		<nd ref="13389803922"/>
+		<nd ref="13389803921"/>
+		<nd ref="13389803920"/>
+		<nd ref="13389803919"/>
+		<nd ref="13389803918"/>
+		<nd ref="13389803917"/>
+		<nd ref="13389803916"/>
+		<nd ref="13389803996"/>
+		<nd ref="14188469372"/>
+		<nd ref="13389803915"/>
+		<nd ref="13389803914"/>
+		<nd ref="13389803913"/>
+		<nd ref="13389803912"/>
+		<nd ref="13389803911"/>
+		<nd ref="13389941297"/>
+		<nd ref="13389941298"/>
+		<nd ref="9210073100"/>
+		<nd ref="13389803909"/>
+		<nd ref="13389803908"/>
+		<nd ref="13389803907"/>
+		<nd ref="13389803906"/>
+		<nd ref="61582480"/>
+		<nd ref="61588921"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1460853223">
+		<nd ref="13389803962"/>
+		<nd ref="13398525428"/>
+		<nd ref="13398525429"/>
+		<nd ref="13398525427"/>
+		<nd ref="13398525430"/>
+		<nd ref="13398525426"/>
+		<nd ref="13398525431"/>
+		<nd ref="14190650120"/>
+		<nd ref="13398525425"/>
+		<nd ref="14190650121"/>
+		<nd ref="14188469387"/>
+		<nd ref="13389803998"/>
+		<nd ref="14190530557"/>
+		<nd ref="13389803943"/>
+		<nd ref="14190530558"/>
+		<nd ref="13389803997"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1460853224">
+		<nd ref="61496547"/>
+		<nd ref="13391817404"/>
+		<nd ref="13391817403"/>
+		<nd ref="13391817402"/>
+		<nd ref="13391817401"/>
+		<nd ref="13391813700"/>
+		<nd ref="13391813699"/>
+		<nd ref="9210073101"/>
+		<nd ref="13391813698"/>
+		<nd ref="13391813697"/>
+		<nd ref="13391813696"/>
+		<nd ref="61496564"/>
+		<nd ref="13391817405"/>
+		<nd ref="13391817406"/>
+		<nd ref="13391817407"/>
+		<nd ref="61496599"/>
+		<nd ref="13391817408"/>
+		<nd ref="61496594"/>
+		<nd ref="13391817409"/>
+		<nd ref="61496591"/>
+		<nd ref="13391817411"/>
+		<nd ref="13391817513"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1460853225">
+		<nd ref="13391817421"/>
+		<nd ref="13391817426"/>
+		<nd ref="14188369506"/>
+		<nd ref="63525079"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="turn:lanes" v="left|"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1460853227">
+		<nd ref="13389803997"/>
+		<nd ref="13392131378"/>
+		<nd ref="14188369507"/>
+		<nd ref="63589497"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="turn:lanes" v="left|"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1460853228">
+		<nd ref="13391817413"/>
+		<nd ref="13391817414"/>
+		<nd ref="14188369505"/>
+		<nd ref="13391817417"/>
+		<nd ref="13398525424"/>
+		<nd ref="14188369504"/>
+		<nd ref="13391817420"/>
+		<nd ref="13391817421"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+<way id="1538927542">
+		<nd ref="6602288037"/>
+		<nd ref="14013574768"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="73"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="note" v="frontage road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615;massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|"/>
+	</way>
+<way id="1559809219">
+		<nd ref="13391817513"/>
+		<nd ref="13391817410"/>
+		<nd ref="13391817412"/>
+		<nd ref="13391817413"/>
+		<tag k="alt_name" v="VFW Parkway"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:buffer" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201813"/>
+		<tag k="name" v="Veterans of Foreign Wars Parkway"/>
+		<tag k="old_ref" v="US 1"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="short_name" v="VFW Parkway"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="31.1"/>
+	</way>
+  </modify>
+</osmChange>

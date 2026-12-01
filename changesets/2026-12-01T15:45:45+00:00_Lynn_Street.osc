@@ -1,0 +1,708 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615401">
+		<nd ref="61327375"/>
+		<nd ref="61326181"/>
+		<nd ref="61320883"/>
+		<nd ref="61329233"/>
+		<nd ref="61320416"/>
+		<nd ref="61328176"/>
+		<nd ref="61320512"/>
+		<nd ref="61328346"/>
+		<nd ref="61323098"/>
+		<nd ref="61332157"/>
+		<nd ref="61322135"/>
+		<nd ref="61330448"/>
+		<nd ref="61324997"/>
+		<nd ref="61323811"/>
+		<nd ref="61333057"/>
+		<nd ref="61326418"/>
+		<nd ref="61319563"/>
+		<nd ref="61327375"/>
+		<nd ref="6604476549"/>
+		<nd ref="61319457"/>
+		<nd ref="61326954"/>
+		<nd ref="61324189"/>
+		<nd ref="10294311084"/>
+		<nd ref="61325159"/>
+		<tag k="highway" v="service"/>
+		<tag k="name" v="Lynn Street"/>
+	</way>
+<way id="8617439">
+		<nd ref="61358971"/>
+		<nd ref="61355973"/>
+		<nd ref="61359030"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="210655"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8649145">
+		<nd ref="61430666"/>
+		<nd ref="8387520476"/>
+		<nd ref="7271395623"/>
+		<nd ref="7271395626"/>
+		<nd ref="7637209644"/>
+		<nd ref="61430664"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="196992"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="8850728">
+		<nd ref="6180030960"/>
+		<nd ref="64196122"/>
+		<nd ref="64169860"/>
+		<nd ref="64161274"/>
+		<nd ref="64181837"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158394"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8879195">
+		<nd ref="64728833"/>
+		<nd ref="13738279970"/>
+		<nd ref="64716302"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="163494"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102034"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8922368">
+		<nd ref="65339437"/>
+		<nd ref="4225877647"/>
+		<nd ref="65355274"/>
+		<nd ref="5456768543"/>
+		<nd ref="65347629"/>
+		<nd ref="11088763952"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+	</way>
+<way id="8922862">
+		<nd ref="65349282"/>
+		<nd ref="8323820538"/>
+		<nd ref="8323820539"/>
+		<nd ref="65357607"/>
+		<nd ref="65350727"/>
+		<nd ref="65367749"/>
+		<nd ref="65346975"/>
+		<nd ref="1530454062"/>
+		<nd ref="65351696"/>
+		<nd ref="65345266"/>
+		<nd ref="65352101"/>
+		<nd ref="65370668"/>
+		<nd ref="65335190"/>
+		<nd ref="65359209"/>
+		<nd ref="65353836"/>
+		<nd ref="65340523"/>
+		<nd ref="65365276"/>
+		<nd ref="65346147"/>
+		<nd ref="65339705"/>
+		<nd ref="65334459"/>
+		<nd ref="65370326"/>
+		<nd ref="65339745"/>
+		<nd ref="65358790"/>
+		<nd ref="65366228"/>
+		<nd ref="65366748"/>
+		<nd ref="65370663"/>
+		<nd ref="65332304"/>
+		<nd ref="65349035"/>
+		<nd ref="65343943"/>
+		<nd ref="65361695"/>
+		<nd ref="65364143"/>
+		<nd ref="65355781"/>
+		<nd ref="65345645"/>
+		<nd ref="1530454488"/>
+		<nd ref="1530454528"/>
+		<nd ref="65346954"/>
+		<nd ref="65361086"/>
+		<nd ref="65364256"/>
+		<nd ref="65340146"/>
+		<nd ref="9815649381"/>
+		<nd ref="65338683"/>
+		<nd ref="65353539"/>
+		<nd ref="65366009"/>
+		<nd ref="9823735556"/>
+		<nd ref="65352032"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9007115">
+		<nd ref="65959589"/>
+		<nd ref="6467201815"/>
+		<nd ref="65983851"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="153936"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090651"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9080319">
+		<nd ref="67014354"/>
+		<nd ref="12000139519"/>
+		<nd ref="9654995025"/>
+		<nd ref="9654995024"/>
+		<nd ref="67004070"/>
+		<nd ref="67024812"/>
+		<nd ref="9654995023"/>
+		<nd ref="12000169980"/>
+		<nd ref="67011827"/>
+		<nd ref="67004760"/>
+		<nd ref="9654995021"/>
+		<nd ref="12000169999"/>
+		<nd ref="67023403"/>
+		<nd ref="67000102"/>
+		<nd ref="9655078343"/>
+		<nd ref="67022244"/>
+		<nd ref="9655078344"/>
+		<nd ref="9655011011"/>
+		<nd ref="9655011009"/>
+		<nd ref="67008650"/>
+		<nd ref="65349282"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157458"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9083770">
+		<nd ref="66959692"/>
+		<nd ref="67049390"/>
+		<nd ref="10888618021"/>
+		<nd ref="4512138304"/>
+		<nd ref="66949904"/>
+		<nd ref="4512138306"/>
+		<nd ref="10888618022"/>
+		<nd ref="10888618023"/>
+		<nd ref="66931708"/>
+		<nd ref="10888618024"/>
+		<nd ref="66927544"/>
+		<nd ref="66970273"/>
+		<nd ref="66952953"/>
+		<nd ref="67053683"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9136630">
+		<nd ref="67710716"/>
+		<nd ref="12036483812"/>
+		<nd ref="67669605"/>
+		<nd ref="67575815"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="180541"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9175713">
+		<nd ref="68275909"/>
+		<nd ref="3161819996"/>
+		<nd ref="68266913"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202651"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091440"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9237066">
+		<nd ref="68991424"/>
+		<nd ref="69051863"/>
+		<nd ref="69028160"/>
+		<nd ref="68920674"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159075"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9340436">
+		<nd ref="65249697"/>
+		<nd ref="70579544"/>
+		<nd ref="9482391333"/>
+		<nd ref="70541960"/>
+		<nd ref="70530523"/>
+		<nd ref="70510437"/>
+		<nd ref="70506239"/>
+		<nd ref="70556287"/>
+		<nd ref="70485854"/>
+		<nd ref="70455538"/>
+		<nd ref="9482391332"/>
+		<nd ref="70516500"/>
+		<nd ref="70482893"/>
+		<nd ref="9482391331"/>
+		<nd ref="70460962"/>
+		<nd ref="70543984"/>
+		<nd ref="70561587"/>
+		<nd ref="70583290"/>
+		<nd ref="70580427"/>
+		<nd ref="70466789"/>
+		<nd ref="70470204"/>
+		<nd ref="70569436"/>
+		<nd ref="70530630"/>
+		<nd ref="70485664"/>
+		<nd ref="70567039"/>
+		<nd ref="70566210"/>
+		<nd ref="6877928223"/>
+		<nd ref="70478101"/>
+		<nd ref="70528942"/>
+		<nd ref="7675716478"/>
+		<nd ref="70452434"/>
+		<nd ref="70571208"/>
+		<nd ref="9482391330"/>
+		<nd ref="9482391328"/>
+		<nd ref="9482391329"/>
+		<nd ref="70548211"/>
+		<nd ref="13906361378"/>
+		<nd ref="70488603"/>
+		<nd ref="70473435"/>
+		<nd ref="4775866318"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193542"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9531489">
+		<nd ref="1112551453"/>
+		<nd ref="7558329293"/>
+		<nd ref="5927088615"/>
+		<nd ref="5927088659"/>
+		<nd ref="73564575"/>
+		<nd ref="5927088607"/>
+		<nd ref="5927088647"/>
+		<nd ref="5927088646"/>
+		<nd ref="5927088634"/>
+		<nd ref="73561457"/>
+		<nd ref="9212550706"/>
+		<nd ref="13542983657"/>
+		<nd ref="9212550707"/>
+		<nd ref="65364277"/>
+		<nd ref="73587111"/>
+		<nd ref="5927090503"/>
+		<nd ref="5927090504"/>
+		<nd ref="65358050"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122333"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9589360">
+		<nd ref="74298569"/>
+		<nd ref="3874645772"/>
+		<nd ref="3874645774"/>
+		<nd ref="74299693"/>
+		<nd ref="3874645776"/>
+		<nd ref="3874645777"/>
+		<nd ref="3874645778"/>
+		<nd ref="3874645800"/>
+		<nd ref="74413811"/>
+		<nd ref="74315645"/>
+		<nd ref="74375889"/>
+		<nd ref="3874645880"/>
+		<nd ref="74360955"/>
+		<nd ref="74347053"/>
+		<nd ref="74316445"/>
+		<nd ref="74351853"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lynn Street"/>
+	</way>
+<way id="9593506">
+		<nd ref="74574152"/>
+		<nd ref="74549422"/>
+		<nd ref="1490585066"/>
+		<nd ref="1490585004"/>
+		<nd ref="74508718"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121187"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="7.9"/>
+	</way>
+<way id="9631662">
+		<nd ref="75172305"/>
+		<nd ref="75160423"/>
+		<nd ref="75176338"/>
+		<nd ref="7430345817"/>
+		<nd ref="75186962"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="198409"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093140"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="92190872">
+		<nd ref="940544792"/>
+		<nd ref="5610760386"/>
+		<nd ref="65344627"/>
+		<nd ref="65351923"/>
+		<nd ref="5674798567"/>
+		<nd ref="65365582"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157944"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="ref" v="MA 60"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="484834397">
+		<nd ref="4775866318"/>
+		<nd ref="9482391327"/>
+		<nd ref="70458529"/>
+		<nd ref="70544517"/>
+		<nd ref="70527714"/>
+		<nd ref="70485292"/>
+		<nd ref="70507822"/>
+		<nd ref="70568980"/>
+		<nd ref="70558713"/>
+		<nd ref="9482391326"/>
+		<nd ref="70536619"/>
+		<nd ref="5461925893"/>
+		<nd ref="9482391325"/>
+		<nd ref="9482391324"/>
+		<nd ref="70513046"/>
+		<nd ref="70519570"/>
+		<nd ref="5461925888"/>
+		<nd ref="9482391323"/>
+		<nd ref="5461925887"/>
+		<nd ref="9482391322"/>
+		<nd ref="5461925875"/>
+		<nd ref="9482391321"/>
+		<nd ref="70460991"/>
+		<nd ref="70539619"/>
+		<nd ref="70546467"/>
+		<nd ref="70546247"/>
+		<nd ref="70570304"/>
+		<nd ref="70504288"/>
+		<nd ref="70541136"/>
+		<nd ref="70481439"/>
+		<nd ref="70468501"/>
+		<nd ref="70564082"/>
+		<nd ref="70556127"/>
+		<nd ref="70564634"/>
+		<nd ref="70503469"/>
+		<nd ref="70559670"/>
+		<nd ref="70571263"/>
+		<nd ref="70568935"/>
+		<nd ref="70461021"/>
+		<nd ref="70522154"/>
+		<nd ref="70525499"/>
+		<nd ref="70536314"/>
+		<nd ref="70482989"/>
+		<nd ref="7013578541"/>
+		<nd ref="70495440"/>
+		<nd ref="70501027"/>
+		<nd ref="70550744"/>
+		<nd ref="5461953321"/>
+		<nd ref="70566073"/>
+		<nd ref="70569009"/>
+		<nd ref="70581756"/>
+		<nd ref="5461924118"/>
+		<nd ref="8087205593"/>
+		<nd ref="70571705"/>
+		<nd ref="5461953332"/>
+		<nd ref="70483907"/>
+		<nd ref="70498115"/>
+		<nd ref="9482391320"/>
+		<nd ref="70498500"/>
+		<nd ref="70468121"/>
+		<nd ref="70523823"/>
+		<nd ref="9482391319"/>
+		<nd ref="70566981"/>
+		<nd ref="70464538"/>
+		<nd ref="70483547"/>
+		<nd ref="70471961"/>
+		<nd ref="70496812"/>
+		<nd ref="70542125"/>
+		<nd ref="70454126"/>
+		<nd ref="9838312281"/>
+		<nd ref="70569925"/>
+		<nd ref="70567245"/>
+		<nd ref="70569465"/>
+		<nd ref="70480154"/>
+		<nd ref="70493216"/>
+		<nd ref="70557466"/>
+		<nd ref="70534903"/>
+		<nd ref="70524338"/>
+		<nd ref="70516844"/>
+		<nd ref="70579137"/>
+		<nd ref="70481423"/>
+		<nd ref="70503120"/>
+		<nd ref="70471851"/>
+		<nd ref="70577724"/>
+		<nd ref="70567212"/>
+		<nd ref="70493449"/>
+		<nd ref="70488159"/>
+		<nd ref="70582140"/>
+		<nd ref="70513147"/>
+		<nd ref="8204979271"/>
+		<nd ref="8204979272"/>
+		<nd ref="13949431229"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193542"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="535256129">
+		<nd ref="68691176"/>
+		<nd ref="4405236836"/>
+		<nd ref="4405236844"/>
+		<nd ref="68688953"/>
+		<nd ref="68687346"/>
+		<nd ref="68649777"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lynn Street"/>
+	</way>
+<way id="541862428">
+		<nd ref="1116500701"/>
+		<nd ref="73562036"/>
+		<nd ref="7558329287"/>
+		<nd ref="1112551453"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122333"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="541862434">
+		<nd ref="1116500701"/>
+		<nd ref="65343746"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122333"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="591493171">
+		<nd ref="65358050"/>
+		<nd ref="9212550704"/>
+		<nd ref="65348076"/>
+		<nd ref="9212550705"/>
+		<nd ref="5674801417"/>
+		<nd ref="65356517"/>
+		<nd ref="12775662416"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157944"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="591493172">
+		<nd ref="65343726"/>
+		<nd ref="940544792"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157944"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="ref" v="MA 60"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="670072461">
+		<nd ref="6275207536"/>
+		<nd ref="6275207535"/>
+		<nd ref="6275207534"/>
+		<nd ref="6275207533"/>
+		<nd ref="6275207532"/>
+		<nd ref="68691176"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="https://geo-massdot.opendata.arcgis.com/datasets"/>
+		<tag k="surface" v="unpaved"/>
+	</way>
+<way id="1126154114">
+		<nd ref="74573455"/>
+		<nd ref="13545235840"/>
+		<nd ref="74574152"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121187"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="7.9"/>
+	</way>
+<way id="1194690763">
+		<nd ref="11088763952"/>
+		<nd ref="65356262"/>
+		<nd ref="65368111"/>
+		<nd ref="5674798566"/>
+		<nd ref="9121251084"/>
+		<nd ref="65365582"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="turn:lanes:forward" v="|right"/>
+	</way>
+<way id="1214308470">
+		<nd ref="64210130"/>
+		<nd ref="64192399"/>
+		<nd ref="7588235953"/>
+		<nd ref="64198563"/>
+		<nd ref="6180030960"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158394"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1379876064">
+		<nd ref="12775662416"/>
+		<nd ref="12953100119"/>
+		<nd ref="5927060211"/>
+		<nd ref="65339437"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="massgis:way_id" v="157944"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="turn:lanes:forward" v="left|"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1476707506">
+		<nd ref="65352032"/>
+		<nd ref="9823735555"/>
+		<nd ref="65349072"/>
+		<nd ref="65336107"/>
+		<nd ref="65344759"/>
+		<nd ref="9823735453"/>
+		<nd ref="9823735382"/>
+		<nd ref="65343726"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1530554100">
+		<nd ref="13949431229"/>
+		<nd ref="70494885"/>
+		<nd ref="70452452"/>
+		<nd ref="70581695"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="massgis:way_id" v="193542"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lynn Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="left|through"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>

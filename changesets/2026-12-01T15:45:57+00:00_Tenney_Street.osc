@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615737">
+		<nd ref="61321000"/>
+		<nd ref="7842480198"/>
+		<nd ref="14305021480"/>
+		<nd ref="61180349"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="145109"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="8648982">
+		<nd ref="61662889"/>
+		<nd ref="61658043"/>
+		<nd ref="61666980"/>
+		<nd ref="61661030"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8649196">
+		<nd ref="61661030"/>
+		<nd ref="7229271286"/>
+		<nd ref="61666577"/>
+		<nd ref="61667175"/>
+		<nd ref="61666165"/>
+		<nd ref="9567263681"/>
+		<nd ref="61665528"/>
+		<nd ref="61661479"/>
+		<nd ref="61664866"/>
+		<nd ref="61667322"/>
+		<nd ref="61668036"/>
+		<nd ref="9567263682"/>
+		<nd ref="61666444"/>
+		<nd ref="61661234"/>
+		<nd ref="61657109"/>
+		<nd ref="61666952"/>
+		<nd ref="61667453"/>
+		<nd ref="61663343"/>
+		<nd ref="61667725"/>
+		<nd ref="61667144"/>
+		<nd ref="61664521"/>
+		<nd ref="61665829"/>
+		<nd ref="61661977"/>
+		<nd ref="7436330081"/>
+		<nd ref="61665458"/>
+		<nd ref="61667633"/>
+		<nd ref="61657862"/>
+		<nd ref="61667224"/>
+		<nd ref="61667134"/>
+		<nd ref="61666625"/>
+		<nd ref="61665746"/>
+		<nd ref="61665430"/>
+		<nd ref="61667789"/>
+		<nd ref="61659967"/>
+		<nd ref="61665304"/>
+		<nd ref="61661570"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159648"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151745"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="8649374">
+		<nd ref="61662610"/>
+		<nd ref="61667304"/>
+		<nd ref="61667401"/>
+		<nd ref="61660533"/>
+		<nd ref="61656510"/>
+		<nd ref="61662768"/>
+		<nd ref="61666203"/>
+		<nd ref="61664238"/>
+		<nd ref="61666801"/>
+		<nd ref="61667235"/>
+		<nd ref="61661234"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="131797"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151745"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8851720">
+		<nd ref="64166545"/>
+		<nd ref="9584106851"/>
+		<nd ref="5472823064"/>
+		<nd ref="64187416"/>
+		<nd ref="64175578"/>
+		<nd ref="9584106857"/>
+		<nd ref="9584106858"/>
+		<nd ref="64180824"/>
+		<nd ref="64192358"/>
+		<nd ref="7409472487"/>
+		<nd ref="64172508"/>
+		<nd ref="64212381"/>
+		<nd ref="64182232"/>
+		<nd ref="64191088"/>
+		<nd ref="64164587"/>
+		<nd ref="64169128"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147436"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8883277">
+		<nd ref="64787434"/>
+		<nd ref="64795951"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185292"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102359"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9072193">
+		<nd ref="64169128"/>
+		<nd ref="66780869"/>
+		<nd ref="66825611"/>
+		<nd ref="9584106860"/>
+		<nd ref="66829293"/>
+		<nd ref="9579565158"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="143381"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="101831300">
+		<nd ref="61661570"/>
+		<nd ref="61658794"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="lit" v="no"/>
+		<tag k="massgis:way_id" v="159648"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151745"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="101831621">
+		<nd ref="61658794"/>
+		<nd ref="61667954"/>
+		<nd ref="61667582"/>
+		<nd ref="61662087"/>
+		<nd ref="61660818"/>
+		<nd ref="61666185"/>
+		<nd ref="61666262"/>
+		<nd ref="61665871"/>
+		<nd ref="3368498848"/>
+		<nd ref="61665166"/>
+		<nd ref="61664583"/>
+		<nd ref="61658061"/>
+		<nd ref="61666074"/>
+		<nd ref="61666307"/>
+		<nd ref="2921330491"/>
+		<nd ref="61665079"/>
+		<nd ref="61667901"/>
+		<nd ref="61665655"/>
+		<nd ref="5477197351"/>
+		<nd ref="61658881"/>
+		<nd ref="5477197347"/>
+		<nd ref="5477197354"/>
+		<nd ref="5477197360"/>
+		<nd ref="61667164"/>
+		<nd ref="61663531"/>
+		<nd ref="61667969"/>
+		<nd ref="61665362"/>
+		<nd ref="61666588"/>
+		<nd ref="61667979"/>
+		<nd ref="61666138"/>
+		<nd ref="7662828224"/>
+		<nd ref="61667373"/>
+		<nd ref="61665534"/>
+		<nd ref="61666609"/>
+		<nd ref="61665425"/>
+		<nd ref="7662828217"/>
+		<nd ref="61667595"/>
+		<nd ref="61667287"/>
+		<nd ref="61662051"/>
+		<nd ref="61667765"/>
+		<nd ref="7432860243"/>
+		<nd ref="61663334"/>
+		<nd ref="61666919"/>
+		<nd ref="7432860254"/>
+		<nd ref="61668201"/>
+		<nd ref="8213479081"/>
+		<nd ref="61667576"/>
+		<nd ref="61665254"/>
+		<nd ref="7432860261"/>
+		<nd ref="61659356"/>
+		<nd ref="61665326"/>
+		<nd ref="61661252"/>
+		<nd ref="8050082193"/>
+		<nd ref="61666635"/>
+		<nd ref="61668299"/>
+		<nd ref="61665647"/>
+		<nd ref="61666026"/>
+		<nd ref="61667616"/>
+		<nd ref="61657042"/>
+		<nd ref="61666042"/>
+		<nd ref="61662728"/>
+		<nd ref="61656669"/>
+		<nd ref="61667503"/>
+		<nd ref="3086722252"/>
+		<nd ref="61665832"/>
+		<nd ref="61663475"/>
+		<nd ref="61658231"/>
+		<nd ref="61667637"/>
+		<nd ref="61657293"/>
+		<nd ref="61668209"/>
+		<nd ref="61666091"/>
+		<nd ref="8424175274"/>
+		<nd ref="8424175281"/>
+		<nd ref="61667208"/>
+		<nd ref="7205221840"/>
+		<nd ref="8424175289"/>
+		<nd ref="61667281"/>
+		<nd ref="61658415"/>
+		<nd ref="3086722587"/>
+		<nd ref="61667634"/>
+		<nd ref="3086722591"/>
+		<nd ref="61667939"/>
+		<nd ref="3086722596"/>
+		<nd ref="3086722598"/>
+		<nd ref="61667656"/>
+		<nd ref="61666602"/>
+		<nd ref="61668061"/>
+		<nd ref="3086722611"/>
+		<nd ref="61667183"/>
+		<nd ref="61668444"/>
+		<nd ref="3086722629"/>
+		<nd ref="61666944"/>
+		<nd ref="61658562"/>
+		<nd ref="9458815262"/>
+		<nd ref="61666747"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159648"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151745"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="576776682">
+		<nd ref="66812201"/>
+		<nd ref="7756796716"/>
+		<nd ref="7238013498"/>
+		<nd ref="66845422"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="143381"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1038912773">
+		<nd ref="61661030"/>
+		<nd ref="9567263680"/>
+		<nd ref="61664840"/>
+		<nd ref="61658651"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="159648"/>
+		<tag k="name" v="Tenney Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151745"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.3"/>
+	</way>
+  </modify>
+</osmChange>

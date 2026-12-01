@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="9119364">
+		<nd ref="67392421"/>
+		<nd ref="67350122"/>
+		<nd ref="67459089"/>
+		<nd ref="67514605"/>
+		<nd ref="67298358"/>
+		<nd ref="67423487"/>
+		<nd ref="67377570"/>
+		<nd ref="67359160"/>
+		<nd ref="8440881314"/>
+		<nd ref="8440881315"/>
+		<nd ref="67337588"/>
+		<nd ref="67315746"/>
+		<nd ref="8440904735"/>
+		<nd ref="67508708"/>
+		<nd ref="67358552"/>
+		<nd ref="9429414905"/>
+		<nd ref="9429483791"/>
+		<nd ref="8429612754"/>
+		<nd ref="67307897"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211335"/>
+		<tag k="name" v="Emmons Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103051"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9574420">
+		<nd ref="74040107"/>
+		<nd ref="74126641"/>
+		<nd ref="74005658"/>
+		<nd ref="10835692386"/>
+		<nd ref="74009289"/>
+		<nd ref="6557599928"/>
+		<nd ref="74041233"/>
+		<nd ref="74038904"/>
+		<nd ref="73920768"/>
+		<nd ref="74198594"/>
+		<nd ref="10835692387"/>
+		<nd ref="74123965"/>
+		<nd ref="9969086619"/>
+		<nd ref="74171772"/>
+		<nd ref="74107487"/>
+		<nd ref="12498630888"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Emmons Road"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9575372">
+		<nd ref="74121192"/>
+		<nd ref="73921248"/>
+		<nd ref="74133253"/>
+		<nd ref="74071597"/>
+		<nd ref="73936304"/>
+		<nd ref="73976950"/>
+		<nd ref="74075700"/>
+		<nd ref="74171181"/>
+		<nd ref="73934079"/>
+		<nd ref="73974794"/>
+		<nd ref="74203226"/>
+		<nd ref="73942278"/>
+		<nd ref="74141109"/>
+		<nd ref="6712141802"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Emmons Road"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9575837">
+		<nd ref="74121192"/>
+		<nd ref="74004513"/>
+		<nd ref="73982110"/>
+		<nd ref="74065545"/>
+		<nd ref="73983728"/>
+		<nd ref="74086268"/>
+		<nd ref="73968010"/>
+		<nd ref="74094374"/>
+		<nd ref="73991932"/>
+		<nd ref="74110394"/>
+		<nd ref="74239577"/>
+		<nd ref="73959529"/>
+		<nd ref="74086296"/>
+		<nd ref="73972481"/>
+		<nd ref="73989859"/>
+		<nd ref="74117246"/>
+		<nd ref="73961897"/>
+		<nd ref="74104861"/>
+		<nd ref="74136466"/>
+		<nd ref="74066666"/>
+		<nd ref="74111627"/>
+		<nd ref="74028050"/>
+		<nd ref="74045235"/>
+		<nd ref="73984836"/>
+		<nd ref="74024976"/>
+		<nd ref="74220460"/>
+		<nd ref="74014027"/>
+		<nd ref="74245766"/>
+		<nd ref="74030809"/>
+		<nd ref="73920316"/>
+		<nd ref="73973351"/>
+		<nd ref="74023553"/>
+		<nd ref="73972273"/>
+		<nd ref="73932717"/>
+		<nd ref="73962244"/>
+		<nd ref="74025288"/>
+		<nd ref="74177414"/>
+		<nd ref="74071632"/>
+		<nd ref="73921422"/>
+		<nd ref="74096108"/>
+		<nd ref="74213348"/>
+		<nd ref="74071672"/>
+		<nd ref="74016434"/>
+		<nd ref="74232745"/>
+		<nd ref="74150241"/>
+		<nd ref="74066347"/>
+		<nd ref="74248777"/>
+		<nd ref="74255026"/>
+		<nd ref="74091914"/>
+		<nd ref="74226921"/>
+		<nd ref="74044836"/>
+		<nd ref="74167376"/>
+		<nd ref="73982404"/>
+		<nd ref="73981066"/>
+		<nd ref="74056051"/>
+		<nd ref="74196012"/>
+		<nd ref="73951327"/>
+		<nd ref="74234669"/>
+		<nd ref="74222723"/>
+		<nd ref="74080886"/>
+		<nd ref="73978101"/>
+		<nd ref="74125370"/>
+		<nd ref="74074171"/>
+		<nd ref="74059339"/>
+		<nd ref="73917188"/>
+		<nd ref="74081980"/>
+		<nd ref="74068842"/>
+		<nd ref="74244165"/>
+		<nd ref="73917218"/>
+		<nd ref="74065487"/>
+		<nd ref="74130195"/>
+		<nd ref="74061703"/>
+		<nd ref="74003965"/>
+		<nd ref="74046153"/>
+		<nd ref="73928098"/>
+		<nd ref="74167134"/>
+		<nd ref="74231262"/>
+		<nd ref="74216474"/>
+		<nd ref="73917775"/>
+		<nd ref="73972340"/>
+		<nd ref="74011768"/>
+		<nd ref="74072423"/>
+		<nd ref="74250602"/>
+		<nd ref="74168925"/>
+		<nd ref="74068993"/>
+		<nd ref="74079645"/>
+		<nd ref="74154127"/>
+		<nd ref="74035965"/>
+		<nd ref="73941281"/>
+		<nd ref="74077217"/>
+		<nd ref="74211788"/>
+		<nd ref="74251875"/>
+		<nd ref="74057246"/>
+		<nd ref="73975800"/>
+		<nd ref="74062745"/>
+		<nd ref="73965322"/>
+		<nd ref="74207067"/>
+		<nd ref="73933737"/>
+		<nd ref="74222808"/>
+		<nd ref="74082554"/>
+		<nd ref="74102847"/>
+		<nd ref="73932583"/>
+		<nd ref="74031661"/>
+		<nd ref="74066305"/>
+		<nd ref="74112013"/>
+		<nd ref="74052929"/>
+		<nd ref="74011373"/>
+		<nd ref="74069145"/>
+		<nd ref="73977015"/>
+		<nd ref="74129097"/>
+		<nd ref="74207442"/>
+		<nd ref="74012203"/>
+		<nd ref="73990353"/>
+		<nd ref="74023448"/>
+		<nd ref="74205213"/>
+		<nd ref="74154220"/>
+		<nd ref="74005436"/>
+		<nd ref="73954206"/>
+		<nd ref="74223325"/>
+		<nd ref="74038920"/>
+		<nd ref="73936304"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Emmons Road"/>
+	</way>
+<way id="713944880">
+		<nd ref="6712141802"/>
+		<nd ref="6712141803"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="layer" v="1"/>
+		<tag k="maxweight" v="4000 lbs"/>
+		<tag k="name" v="Emmons Road"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="713944881">
+		<nd ref="6712141803"/>
+		<nd ref="10835692385"/>
+		<nd ref="74040107"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Emmons Road"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="1350967540">
+		<nd ref="12498630889"/>
+		<nd ref="74206065"/>
+		<nd ref="73952627"/>
+		<nd ref="73941723"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Emmons Road"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="1350967541">
+		<nd ref="12498630888"/>
+		<nd ref="74036194"/>
+		<nd ref="12498630889"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxheight" v="10'2&quot;"/>
+		<tag k="name" v="Emmons Road"/>
+		<tag k="width" v="9.1"/>
+	</way>
+  </modify>
+</osmChange>

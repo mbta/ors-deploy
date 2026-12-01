@@ -1,0 +1,706 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8605854">
+		<nd ref="61172589"/>
+		<nd ref="9499618171"/>
+		<nd ref="11717660216"/>
+		<nd ref="10219119816"/>
+		<nd ref="11717660211"/>
+		<nd ref="61172584"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="114650"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008141127"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8640811">
+		<nd ref="61366722"/>
+		<nd ref="9623972544"/>
+		<nd ref="61366578"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="180423"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="8641936">
+		<nd ref="61599535"/>
+		<nd ref="11989083985"/>
+		<nd ref="61539637"/>
+		<nd ref="61608000"/>
+		<nd ref="61633463"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="133256"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151728"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8647164">
+		<nd ref="61347487"/>
+		<nd ref="12122519361"/>
+		<nd ref="61430334"/>
+		<nd ref="7389407719"/>
+		<nd ref="61430340"/>
+		<nd ref="61430261"/>
+		<nd ref="61430326"/>
+		<nd ref="61430346"/>
+		<nd ref="61430348"/>
+		<nd ref="9509486559"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="204255"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="-1"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8767920">
+		<nd ref="62997152"/>
+		<nd ref="7132831576"/>
+		<nd ref="62968935"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109549"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085127"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8851791">
+		<nd ref="64177586"/>
+		<nd ref="64204364"/>
+		<nd ref="64219523"/>
+		<nd ref="64220053"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182526"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8858074">
+		<nd ref="64135445"/>
+		<nd ref="6216815448"/>
+		<nd ref="6219555478"/>
+		<nd ref="6219555476"/>
+		<nd ref="64128686"/>
+		<nd ref="6216815446"/>
+		<nd ref="6216815445"/>
+		<nd ref="6216815447"/>
+		<nd ref="5466202845"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175838"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8889065">
+		<nd ref="64919511"/>
+		<nd ref="64902272"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="170631"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8911186">
+		<nd ref="9918154468"/>
+		<nd ref="9918190634"/>
+		<nd ref="9918154427"/>
+		<nd ref="9918153189"/>
+		<nd ref="13545136280"/>
+		<nd ref="65212118"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8922221">
+		<nd ref="65335692"/>
+		<nd ref="939853316"/>
+		<nd ref="939853317"/>
+		<nd ref="65351026"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203607"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9039079">
+		<nd ref="66487830"/>
+		<nd ref="7884206647"/>
+		<nd ref="7884206628"/>
+		<nd ref="66425595"/>
+		<nd ref="7884206646"/>
+		<nd ref="7884206640"/>
+		<nd ref="66482331"/>
+		<nd ref="7884206639"/>
+		<nd ref="61172589"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="134203"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="yes"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="width" v="16.5"/>
+	</way>
+<way id="9044363">
+		<nd ref="66582832"/>
+		<nd ref="3905877993"/>
+		<nd ref="3905877994"/>
+		<nd ref="966448116"/>
+		<nd ref="3905877995"/>
+		<nd ref="3905877996"/>
+		<nd ref="66555818"/>
+		<nd ref="66557119"/>
+		<nd ref="3917712784"/>
+		<nd ref="3917712819"/>
+		<nd ref="66555821"/>
+		<nd ref="66581124"/>
+		<nd ref="66560289"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Albion Street"/>
+	</way>
+<way id="9046400">
+		<nd ref="66551241"/>
+		<nd ref="66566212"/>
+		<nd ref="66546133"/>
+		<nd ref="66586047"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="171361"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100635"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9071819">
+		<nd ref="66789459"/>
+		<nd ref="66839911"/>
+		<nd ref="66843149"/>
+		<nd ref="66786908"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129561"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9072442">
+		<nd ref="66786908"/>
+		<nd ref="66817058"/>
+		<nd ref="6878690199"/>
+		<nd ref="66805072"/>
+		<nd ref="66786336"/>
+		<nd ref="66878044"/>
+		<nd ref="66811778"/>
+		<nd ref="66845326"/>
+		<nd ref="66830199"/>
+		<nd ref="66828744"/>
+		<nd ref="66874657"/>
+		<nd ref="66894344"/>
+		<nd ref="66870037"/>
+		<nd ref="66862194"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129561"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9079857">
+		<nd ref="67028102"/>
+		<nd ref="9163890450"/>
+		<nd ref="9163890449"/>
+		<nd ref="9655078378"/>
+		<nd ref="9655078377"/>
+		<nd ref="67012467"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="147804"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="9101129">
+		<nd ref="67119432"/>
+		<nd ref="67159488"/>
+		<nd ref="67267956"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131238"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9110506">
+		<nd ref="67413146"/>
+		<nd ref="67416960"/>
+		<nd ref="67400093"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="125400"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091246"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9125956">
+		<nd ref="67485087"/>
+		<nd ref="67505008"/>
+		<nd ref="67503466"/>
+		<nd ref="12550003107"/>
+		<nd ref="67441622"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="194200"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091627"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.9"/>
+	</way>
+<way id="9232272">
+		<nd ref="69041917"/>
+		<nd ref="69026153"/>
+		<nd ref="69046798"/>
+		<nd ref="9908395247"/>
+		<nd ref="5461704499"/>
+		<nd ref="5461704495"/>
+		<nd ref="69017462"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9232362">
+		<nd ref="69017743"/>
+		<nd ref="69017309"/>
+		<nd ref="5517738774"/>
+		<nd ref="69045127"/>
+		<nd ref="5517738683"/>
+		<nd ref="5517738685"/>
+		<nd ref="5517738695"/>
+		<nd ref="5517738673"/>
+		<nd ref="69052116"/>
+		<nd ref="5517738672"/>
+		<nd ref="5517738694"/>
+		<nd ref="69043825"/>
+		<nd ref="5517738693"/>
+		<nd ref="69039002"/>
+		<nd ref="5517738637"/>
+		<nd ref="5517738692"/>
+		<nd ref="8229719529"/>
+		<nd ref="69037469"/>
+		<nd ref="5517738826"/>
+		<nd ref="5461716876"/>
+		<nd ref="69016696"/>
+		<nd ref="5517738870"/>
+		<nd ref="5461716880"/>
+		<nd ref="69028561"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+	</way>
+<way id="9233065">
+		<nd ref="70594494"/>
+		<nd ref="69027725"/>
+		<nd ref="69034026"/>
+		<nd ref="69038150"/>
+		<nd ref="69022997"/>
+		<nd ref="69029138"/>
+		<nd ref="9482474839"/>
+		<nd ref="69050229"/>
+		<nd ref="9482474838"/>
+		<nd ref="69053225"/>
+		<nd ref="3222287524"/>
+		<nd ref="69038059"/>
+		<nd ref="69056179"/>
+		<nd ref="5536913416"/>
+		<nd ref="5536913550"/>
+		<nd ref="9816778943"/>
+		<nd ref="69047891"/>
+		<nd ref="69043255"/>
+		<nd ref="69029854"/>
+		<nd ref="69023959"/>
+		<nd ref="5536913846"/>
+		<nd ref="9816778959"/>
+		<nd ref="9491137087"/>
+		<nd ref="69050775"/>
+		<nd ref="69056847"/>
+		<nd ref="5536801889"/>
+		<nd ref="69026936"/>
+		<nd ref="5536801890"/>
+		<nd ref="5536801891"/>
+		<nd ref="69026165"/>
+		<nd ref="5536801894"/>
+		<nd ref="69020690"/>
+		<nd ref="5536801892"/>
+		<nd ref="5536801893"/>
+		<nd ref="69022496"/>
+		<nd ref="5461704507"/>
+		<nd ref="69035572"/>
+		<nd ref="7669247439"/>
+		<nd ref="9491137086"/>
+		<nd ref="5461704520"/>
+		<nd ref="9491137085"/>
+		<nd ref="69025336"/>
+		<nd ref="9596137525"/>
+		<nd ref="69017280"/>
+		<nd ref="69037840"/>
+		<nd ref="8324483479"/>
+		<nd ref="5536802428"/>
+		<nd ref="7635464606"/>
+		<nd ref="5536802425"/>
+		<nd ref="7635464610"/>
+		<nd ref="5536802442"/>
+		<nd ref="69043650"/>
+		<nd ref="9596137524"/>
+		<nd ref="5536802453"/>
+		<nd ref="9596137523"/>
+		<nd ref="9908395246"/>
+		<nd ref="69041917"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9429120">
+		<nd ref="71945453"/>
+		<nd ref="5238704576"/>
+		<nd ref="5799456231"/>
+		<nd ref="5238707371"/>
+		<nd ref="71922038"/>
+		<nd ref="71949673"/>
+		<nd ref="1083123954"/>
+		<nd ref="71938808"/>
+		<nd ref="5238707373"/>
+		<nd ref="14307983505"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="129827"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9563099">
+		<nd ref="74049000"/>
+		<nd ref="74044658"/>
+		<nd ref="73998989"/>
+		<nd ref="74040091"/>
+		<nd ref="74061780"/>
+		<nd ref="73998583"/>
+		<nd ref="74036391"/>
+		<nd ref="73999469"/>
+		<nd ref="74042117"/>
+		<nd ref="74001482"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133621"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092838"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9594029">
+		<nd ref="74510880"/>
+		<nd ref="74552765"/>
+		<nd ref="74516391"/>
+		<nd ref="74508189"/>
+		<nd ref="74556674"/>
+		<nd ref="74539313"/>
+		<nd ref="74543859"/>
+		<nd ref="74525237"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130604"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9633082">
+		<nd ref="75135351"/>
+		<nd ref="75099192"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Albion Street"/>
+	</way>
+<way id="30006408">
+		<nd ref="330288331"/>
+		<nd ref="330289312"/>
+		<nd ref="330310904"/>
+		<nd ref="330293352"/>
+		<nd ref="330286949"/>
+		<nd ref="330323858"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="199308"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="4.3"/>
+	</way>
+<way id="31120864">
+		<nd ref="5238025945"/>
+		<nd ref="5619915643"/>
+		<nd ref="71940020"/>
+		<nd ref="5240481366"/>
+		<nd ref="5240481368"/>
+		<nd ref="71921259"/>
+		<nd ref="71925110"/>
+		<nd ref="9908552439"/>
+		<nd ref="5238025948"/>
+		<nd ref="71945453"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129827"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="31137927">
+		<nd ref="66487830"/>
+		<nd ref="7884206629"/>
+		<nd ref="12190985294"/>
+		<nd ref="7884206653"/>
+		<nd ref="66433662"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="134203"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="16.5"/>
+	</way>
+<way id="260438340">
+		<nd ref="69017462"/>
+		<nd ref="946911389"/>
+		<nd ref="12953080275"/>
+		<nd ref="941551369"/>
+		<nd ref="69028561"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="180133"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094037"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="351921688">
+		<nd ref="3577235927"/>
+		<nd ref="74652895"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="surface" v="paved"/>
+	</way>
+<way id="664512186">
+		<nd ref="5466202853"/>
+		<nd ref="14236140863"/>
+		<nd ref="14236140864"/>
+		<nd ref="5466202855"/>
+		<nd ref="9678553108"/>
+		<nd ref="6219555966"/>
+		<nd ref="64053220"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175838"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|right"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="777291319">
+		<nd ref="67267956"/>
+		<nd ref="67230904"/>
+		<nd ref="67170151"/>
+		<nd ref="67205327"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131238"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="845339487">
+		<nd ref="5466202845"/>
+		<nd ref="64309768"/>
+		<nd ref="5466202853"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175838"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="991835328">
+		<nd ref="67026327"/>
+		<nd ref="9163890455"/>
+		<nd ref="9163890454"/>
+		<nd ref="9163890448"/>
+		<nd ref="9163890451"/>
+		<nd ref="67028102"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="147804"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="1268558491">
+		<nd ref="64308878"/>
+		<nd ref="6219555477"/>
+		<nd ref="7305740925"/>
+		<nd ref="64135445"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="goods" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175838"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="1373702367">
+		<nd ref="64177143"/>
+		<nd ref="64220053"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182526"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1430424500">
+		<nd ref="71936645"/>
+		<nd ref="5238025945"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129827"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Albion Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

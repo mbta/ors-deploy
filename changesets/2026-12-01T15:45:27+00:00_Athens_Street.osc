@@ -1,0 +1,228 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8614772">
+		<nd ref="11501719764"/>
+		<nd ref="6124523700"/>
+		<nd ref="61330602"/>
+		<nd ref="61317659"/>
+		<nd ref="7629147360"/>
+		<nd ref="61323347"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="171626"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="8646642">
+		<nd ref="61343515"/>
+		<nd ref="12547843274"/>
+		<nd ref="6755820180"/>
+		<nd ref="61344405"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="141125"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="5.8"/>
+	</way>
+<way id="9013120">
+		<nd ref="66101915"/>
+		<nd ref="66152807"/>
+		<nd ref="66112382"/>
+		<nd ref="66088207"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="208284"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9055473">
+		<nd ref="66674436"/>
+		<nd ref="66693146"/>
+		<nd ref="66714672"/>
+		<nd ref="66709591"/>
+		<nd ref="66668578"/>
+		<nd ref="66660485"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="200345"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100919"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9325441">
+		<nd ref="70036845"/>
+		<nd ref="66101915"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109783"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9512468">
+		<nd ref="73208825"/>
+		<nd ref="13568733039"/>
+		<nd ref="73162904"/>
+		<nd ref="8707022490"/>
+		<nd ref="8707022494"/>
+		<nd ref="13542917614"/>
+		<nd ref="73162326"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="150991"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094650"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9603192">
+		<nd ref="74442164"/>
+		<nd ref="10577376210"/>
+		<nd ref="74675401"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="116380"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="28640389">
+		<nd ref="314784354"/>
+		<nd ref="9349340701"/>
+		<nd ref="12999415985"/>
+		<nd ref="61342708"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="141125"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="5.8"/>
+	</way>
+<way id="101446772">
+		<nd ref="61343237"/>
+		<nd ref="10835755086"/>
+		<nd ref="61515307"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="141125"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="service" v="alley"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="5.8"/>
+	</way>
+<way id="101448911">
+		<nd ref="61343237"/>
+		<nd ref="10835755085"/>
+		<nd ref="61344405"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="141125"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="5.8"/>
+	</way>
+<way id="101665818">
+		<nd ref="61343515"/>
+		<nd ref="12547843277"/>
+		<nd ref="4073730136"/>
+		<nd ref="14298266576"/>
+		<nd ref="61343513"/>
+		<nd ref="6016299150"/>
+		<nd ref="61343455"/>
+		<nd ref="12569461173"/>
+		<nd ref="4073674344"/>
+		<nd ref="946357488"/>
+		<nd ref="6016296403"/>
+		<nd ref="61344183"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="141125"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="5.8"/>
+	</way>
+<way id="637582693">
+		<nd ref="6010602334"/>
+		<nd ref="9349340700"/>
+		<nd ref="6010602332"/>
+		<nd ref="6010602326"/>
+		<nd ref="6010602329"/>
+		<nd ref="61343256"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="141125"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="5.8"/>
+	</way>
+<way id="1446729469">
+		<nd ref="61342708"/>
+		<nd ref="12115421991"/>
+		<nd ref="6010602334"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="141125"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Athens Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="5.8"/>
+	</way>
+  </modify>
+</osmChange>

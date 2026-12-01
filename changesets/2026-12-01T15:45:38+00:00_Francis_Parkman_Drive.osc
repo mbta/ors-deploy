@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8645251">
+		<nd ref="13373277357"/>
+		<nd ref="13373277545"/>
+		<nd ref="13373277485"/>
+		<nd ref="13373277546"/>
+		<nd ref="61411752"/>
+		<nd ref="3711673474"/>
+		<nd ref="4876768219"/>
+		<nd ref="61411693"/>
+		<nd ref="61411688"/>
+		<nd ref="61340886"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="destination" v="Parkman Drive"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="197037"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Francis Parkman Drive"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="right"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="93120176">
+		<nd ref="61340886"/>
+		<nd ref="4876768215"/>
+		<nd ref="4876768218"/>
+		<nd ref="4876768213"/>
+		<nd ref="61594156"/>
+		<nd ref="4876768212"/>
+		<nd ref="4876768727"/>
+		<nd ref="61594153"/>
+		<nd ref="4876768731"/>
+		<nd ref="4876768211"/>
+		<nd ref="61594166"/>
+		<nd ref="4876768729"/>
+		<nd ref="4876768214"/>
+		<nd ref="61594160"/>
+		<nd ref="61594181"/>
+		<nd ref="61594174"/>
+		<nd ref="61594198"/>
+		<nd ref="61594189"/>
+		<nd ref="61594212"/>
+		<nd ref="61594205"/>
+		<nd ref="61594227"/>
+		<nd ref="61594221"/>
+		<nd ref="61594242"/>
+		<nd ref="61594236"/>
+		<nd ref="61594249"/>
+		<nd ref="61594255"/>
+		<nd ref="61594259"/>
+		<nd ref="61594263"/>
+		<nd ref="61594269"/>
+		<nd ref="61594273"/>
+		<nd ref="61594280"/>
+		<nd ref="61594286"/>
+		<nd ref="12847930680"/>
+		<nd ref="12847930679"/>
+		<nd ref="12847930678"/>
+		<nd ref="61594295"/>
+		<nd ref="12847930677"/>
+		<nd ref="12847930675"/>
+		<nd ref="12847930676"/>
+		<nd ref="12847930674"/>
+		<nd ref="12847930683"/>
+		<nd ref="12847930604"/>
+		<nd ref="12847930673"/>
+		<nd ref="61371014"/>
+		<nd ref="12847930682"/>
+		<nd ref="12847930681"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway" v="shared_lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="197037"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Francis Parkman Drive"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="1387897696">
+		<nd ref="12847930681"/>
+		<nd ref="12847930699"/>
+		<nd ref="12847930694"/>
+		<nd ref="12847930696"/>
+		<nd ref="12847930684"/>
+		<nd ref="12847930695"/>
+		<nd ref="12847930685"/>
+		<nd ref="12847930697"/>
+		<nd ref="12847930686"/>
+		<nd ref="12847930698"/>
+		<nd ref="12847930687"/>
+		<nd ref="12847930690"/>
+		<nd ref="12847930767"/>
+		<nd ref="12847930689"/>
+		<nd ref="12847930701"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Francis Parkman Drive"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|right"/>
+	</way>
+<way id="1387897697">
+		<nd ref="12847930693"/>
+		<nd ref="61349064"/>
+		<nd ref="12847930702"/>
+		<nd ref="12847930692"/>
+		<nd ref="12847930703"/>
+		<nd ref="12847930691"/>
+		<nd ref="12847930700"/>
+		<nd ref="12847930704"/>
+		<nd ref="12847930681"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Francis Parkman Drive"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1414001649">
+		<nd ref="61340886"/>
+		<nd ref="61340888"/>
+		<nd ref="4876768726"/>
+		<nd ref="61340883"/>
+		<nd ref="4876768217"/>
+		<nd ref="3711673473"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="destination" v="Parkman Drive"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="197037"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Francis Parkman Drive"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="1458206409">
+		<nd ref="3711673473"/>
+		<nd ref="13373277483"/>
+		<nd ref="13373277481"/>
+		<nd ref="13373277484"/>
+		<nd ref="13373277482"/>
+		<nd ref="13373277325"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="destination" v="Parkman Drive"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="197037"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Francis Parkman Drive"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="1503247185">
+		<nd ref="12847930701"/>
+		<nd ref="12847930671"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Francis Parkman Drive"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|right"/>
+	</way>
+  </modify>
+</osmChange>

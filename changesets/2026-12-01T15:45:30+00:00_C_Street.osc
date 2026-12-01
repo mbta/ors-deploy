@@ -1,0 +1,696 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8634815">
+		<nd ref="61469367"/>
+		<nd ref="3144578189"/>
+		<nd ref="11982069372"/>
+		<nd ref="3144578209"/>
+		<nd ref="3144578208"/>
+		<nd ref="12984965452"/>
+		<nd ref="61470612"/>
+		<nd ref="12984965445"/>
+		<nd ref="61459594"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109515"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151626"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8640926">
+		<nd ref="61344229"/>
+		<nd ref="7610624955"/>
+		<nd ref="6755820175"/>
+		<nd ref="61344405"/>
+		<nd ref="10839583427"/>
+		<nd ref="61343247"/>
+		<nd ref="10839583429"/>
+		<nd ref="61343385"/>
+		<nd ref="10839583467"/>
+		<nd ref="61485119"/>
+		<nd ref="10839583469"/>
+		<nd ref="12919991406"/>
+		<nd ref="61343379"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="120742"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="C Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8644905">
+		<nd ref="61367463"/>
+		<nd ref="61367455"/>
+		<nd ref="13452164913"/>
+		<nd ref="13452164914"/>
+		<nd ref="3005843259"/>
+		<nd ref="3005843258"/>
+		<nd ref="12988468313"/>
+		<nd ref="61367446"/>
+		<nd ref="12988468312"/>
+		<nd ref="6755717291"/>
+		<nd ref="13236740767"/>
+		<nd ref="61343044"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134955"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="C Street"/>
+		<tag k="sidewalk:left" v="yes"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8645731">
+		<nd ref="61343379"/>
+		<nd ref="12919991405"/>
+		<nd ref="7669006614"/>
+		<nd ref="13660455775"/>
+		<nd ref="13660427184"/>
+		<nd ref="13660427161"/>
+		<nd ref="61356435"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120742"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="C Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="start_date" v="13/07/2006"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8781290">
+		<nd ref="63114780"/>
+		<nd ref="63125556"/>
+		<nd ref="63135544"/>
+		<nd ref="12510982583"/>
+		<nd ref="63079094"/>
+		<nd ref="63122180"/>
+		<nd ref="63077540"/>
+		<nd ref="9359420495"/>
+		<nd ref="63141865"/>
+		<nd ref="63088597"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147670"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085207"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8811703">
+		<nd ref="63545782"/>
+		<nd ref="10771209677"/>
+		<nd ref="63545543"/>
+		<nd ref="63532198"/>
+		<nd ref="63539532"/>
+		<nd ref="63528731"/>
+		<nd ref="63520237"/>
+		<nd ref="63541932"/>
+		<nd ref="63551222"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111105"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085243"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="8812046">
+		<nd ref="63542069"/>
+		<nd ref="63523838"/>
+		<nd ref="63526118"/>
+		<nd ref="63519913"/>
+		<nd ref="63545942"/>
+		<nd ref="63529113"/>
+		<nd ref="63545782"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111105"/>
+		<tag k="name" v="C Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085243"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8881342">
+		<nd ref="64780991"/>
+		<nd ref="64762574"/>
+		<nd ref="64772268"/>
+		<nd ref="64799967"/>
+		<nd ref="64799320"/>
+		<nd ref="64804029"/>
+		<nd ref="64784668"/>
+		<nd ref="64781103"/>
+		<nd ref="64774751"/>
+		<nd ref="64799583"/>
+		<nd ref="64791233"/>
+		<nd ref="64779579"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="143136"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100845"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8890406">
+		<nd ref="64814260"/>
+		<nd ref="64904181"/>
+		<nd ref="64820300"/>
+		<nd ref="64855689"/>
+		<nd ref="64931448"/>
+		<nd ref="64905672"/>
+		<nd ref="64829061"/>
+		<nd ref="64900776"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="197281"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8913071">
+		<nd ref="65228416"/>
+		<nd ref="1527366950"/>
+		<nd ref="5412984048"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="140371"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102326"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8922591">
+		<nd ref="65349993"/>
+		<nd ref="65360300"/>
+		<nd ref="65347645"/>
+		<nd ref="65343145"/>
+		<nd ref="65368260"/>
+		<nd ref="65333053"/>
+		<nd ref="65342721"/>
+		<nd ref="65347065"/>
+		<nd ref="65348573"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="165"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+	</way>
+<way id="9030259">
+		<nd ref="66327676"/>
+		<nd ref="66369233"/>
+		<nd ref="66354398"/>
+		<nd ref="66294789"/>
+		<nd ref="66368303"/>
+		<nd ref="66330382"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="109985"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102717"/>
+		<tag k="width" v="8.5"/>
+	</way>
+<way id="9030292">
+		<nd ref="66294652"/>
+		<nd ref="66347955"/>
+		<nd ref="66323682"/>
+		<nd ref="66289554"/>
+		<nd ref="66330382"/>
+		<nd ref="66293960"/>
+		<nd ref="66318643"/>
+		<nd ref="66306355"/>
+		<nd ref="66353287"/>
+		<nd ref="66333950"/>
+		<nd ref="66322426"/>
+		<nd ref="66295605"/>
+		<nd ref="66349837"/>
+		<nd ref="66335172"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109985"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102717"/>
+		<tag k="width" v="8.5"/>
+	</way>
+<way id="9039665">
+		<nd ref="66454550"/>
+		<nd ref="66463924"/>
+		<nd ref="66441429"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="215899"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9039666">
+		<nd ref="66418618"/>
+		<nd ref="66424993"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199095"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+	</way>
+<way id="9040413">
+		<nd ref="66424993"/>
+		<nd ref="66499199"/>
+		<nd ref="66434060"/>
+		<nd ref="66480213"/>
+		<nd ref="66455904"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199095"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9040432">
+		<nd ref="66441429"/>
+		<nd ref="66510530"/>
+		<nd ref="66505458"/>
+		<nd ref="66497894"/>
+		<nd ref="66421344"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="215899"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+	</way>
+<way id="9055840">
+		<nd ref="66695071"/>
+		<nd ref="7915507449"/>
+		<nd ref="7915507451"/>
+		<nd ref="66657761"/>
+		<nd ref="66700756"/>
+		<nd ref="66658224"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="C Street"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9058252">
+		<nd ref="66767364"/>
+		<nd ref="66763241"/>
+		<nd ref="66760330"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="215660"/>
+		<tag k="name" v="C Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091048"/>
+	</way>
+<way id="9139729">
+		<nd ref="67780927"/>
+		<nd ref="67744026"/>
+		<nd ref="67693007"/>
+		<nd ref="67674875"/>
+		<nd ref="67781395"/>
+		<nd ref="67735339"/>
+		<nd ref="67753893"/>
+		<nd ref="67785517"/>
+		<nd ref="67754479"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="intolerable"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="166904"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091716"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9168452">
+		<nd ref="67845173"/>
+		<nd ref="9225741665"/>
+		<nd ref="68055047"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="C Street"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9170892">
+		<nd ref="68055047"/>
+		<nd ref="9225741666"/>
+		<nd ref="67903401"/>
+		<nd ref="67864054"/>
+		<nd ref="68087840"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="C Street"/>
+		<tag k="surface" v="unpaved"/>
+	</way>
+<way id="9228758">
+		<nd ref="68839995"/>
+		<nd ref="68977945"/>
+		<nd ref="69007810"/>
+		<nd ref="68860489"/>
+		<nd ref="68814569"/>
+		<nd ref="68987562"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="304"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094018"/>
+	</way>
+<way id="9244153">
+		<nd ref="69106823"/>
+		<nd ref="8487956605"/>
+		<nd ref="69136345"/>
+		<nd ref="69094154"/>
+		<nd ref="69184448"/>
+		<nd ref="69178828"/>
+		<nd ref="69173922"/>
+		<nd ref="69134959"/>
+		<nd ref="69174236"/>
+		<nd ref="12693559408"/>
+		<nd ref="69151843"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107265"/>
+		<tag k="name" v="C Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091839"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9299789">
+		<nd ref="69890903"/>
+		<nd ref="69905333"/>
+		<nd ref="69863829"/>
+		<nd ref="69905927"/>
+		<nd ref="69897476"/>
+		<nd ref="69911768"/>
+		<nd ref="69892870"/>
+		<nd ref="69911735"/>
+		<nd ref="69910387"/>
+		<nd ref="69952662"/>
+		<nd ref="9048154382"/>
+		<nd ref="69869715"/>
+		<nd ref="69943599"/>
+		<nd ref="69920993"/>
+		<nd ref="9053211361"/>
+		<nd ref="13788686242"/>
+		<nd ref="9048154344"/>
+		<nd ref="69939182"/>
+		<nd ref="69877902"/>
+		<nd ref="69959018"/>
+		<nd ref="13788686244"/>
+		<nd ref="13788686245"/>
+		<nd ref="13788686249"/>
+		<nd ref="13788686246"/>
+		<nd ref="13788686247"/>
+		<nd ref="13788686248"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132045"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091953"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9350131">
+		<nd ref="70634576"/>
+		<nd ref="70674690"/>
+		<nd ref="70714468"/>
+		<nd ref="70604123"/>
+		<nd ref="70646346"/>
+		<nd ref="70679072"/>
+		<nd ref="70705738"/>
+		<nd ref="70629192"/>
+		<nd ref="70731185"/>
+		<nd ref="70614513"/>
+		<nd ref="70676381"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="114994"/>
+		<tag k="name" v="C Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9359213">
+		<nd ref="70782936"/>
+		<nd ref="70819718"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="126071"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101240"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9366311">
+		<nd ref="70847823"/>
+		<nd ref="6478690155"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="231"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092117"/>
+	</way>
+<way id="9499831">
+		<nd ref="72989038"/>
+		<nd ref="73058373"/>
+		<nd ref="72941553"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="138567"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094622"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9521942">
+		<nd ref="73418456"/>
+		<nd ref="73377495"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="C Street"/>
+	</way>
+<way id="9531329">
+		<nd ref="73557514"/>
+		<nd ref="73586899"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168730"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9588597">
+		<nd ref="74410096"/>
+		<nd ref="11954716634"/>
+		<nd ref="3858920236"/>
+		<nd ref="3858920226"/>
+		<nd ref="74409371"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="C Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9605065">
+		<nd ref="74590208"/>
+		<nd ref="6771549664"/>
+		<nd ref="74599608"/>
+		<nd ref="74673272"/>
+		<nd ref="1014828140"/>
+		<nd ref="74562282"/>
+		<nd ref="8058362807"/>
+		<nd ref="7907941697"/>
+		<nd ref="74451082"/>
+		<nd ref="6769686406"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141074"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9638442">
+		<nd ref="75236999"/>
+		<nd ref="4898420976"/>
+		<nd ref="75238594"/>
+		<nd ref="75247662"/>
+		<nd ref="4898420978"/>
+		<nd ref="4898420977"/>
+		<nd ref="75222958"/>
+		<nd ref="75230387"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="180696"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="224812616">
+		<nd ref="74606943"/>
+		<nd ref="74583080"/>
+		<nd ref="74606531"/>
+		<nd ref="74596063"/>
+		<nd ref="74594455"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="259"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093026"/>
+		<tag k="source:name" v="https://web.archive.org/web/20190328230704/http://www.salisbury-beach.org/resources/salisbury_beach_state_park_campground.gif"/>
+	</way>
+<way id="309124196">
+		<nd ref="61459594"/>
+		<nd ref="61383254"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109515"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151626"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="620586422">
+		<nd ref="63542345"/>
+		<nd ref="7940666257"/>
+		<nd ref="7940666258"/>
+		<nd ref="63542665"/>
+		<nd ref="63532848"/>
+		<nd ref="7940666267"/>
+		<nd ref="63547563"/>
+		<nd ref="7940666270"/>
+		<nd ref="7940666269"/>
+		<nd ref="7940666268"/>
+		<nd ref="7940666266"/>
+		<nd ref="63543367"/>
+		<nd ref="63542069"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111105"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085243"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="624680733">
+		<nd ref="69151843"/>
+		<nd ref="12693559406"/>
+		<nd ref="8487964328"/>
+		<nd ref="8487964334"/>
+		<nd ref="8487964333"/>
+		<nd ref="10034961637"/>
+		<nd ref="69106972"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107265"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091839"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="671694525">
+		<nd ref="6289947717"/>
+		<nd ref="6289947716"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="https://geo-massdot.opendata.arcgis.com/datasets"/>
+		<tag k="surface" v="paved"/>
+	</way>
+<way id="721646430">
+		<nd ref="6769686406"/>
+		<nd ref="6769686405"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="covered" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141074"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="721646431">
+		<nd ref="6769686405"/>
+		<nd ref="74671247"/>
+		<nd ref="74515307"/>
+		<nd ref="7912023367"/>
+		<nd ref="74733876"/>
+		<nd ref="8488059559"/>
+		<nd ref="74455687"/>
+		<tag k="access" v="private"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141074"/>
+		<tag k="name" v="C Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1481176365">
+		<nd ref="70634576"/>
+		<nd ref="13585320175"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="C Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+  </modify>
+</osmChange>

@@ -1,0 +1,1109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8641778">
+		<nd ref="61364162"/>
+		<nd ref="1818056677"/>
+		<nd ref="61518274"/>
+		<nd ref="61518273"/>
+		<nd ref="61518271"/>
+		<nd ref="8881338713"/>
+		<nd ref="61398827"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="180680"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="8650172">
+		<nd ref="61355854"/>
+		<nd ref="8881338674"/>
+		<nd ref="61364143"/>
+		<nd ref="61364141"/>
+		<nd ref="1818056668"/>
+		<nd ref="61364171"/>
+		<nd ref="61364162"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="180680"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="8851170">
+		<nd ref="64213670"/>
+		<nd ref="7079140712"/>
+		<nd ref="7079140709"/>
+		<nd ref="64161842"/>
+		<nd ref="64217466"/>
+		<nd ref="64191698"/>
+		<nd ref="64182955"/>
+		<nd ref="64188089"/>
+		<nd ref="64192689"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175356"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8859311">
+		<nd ref="64096686"/>
+		<nd ref="64141859"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166246"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8874017">
+		<nd ref="64617604"/>
+		<nd ref="64608087"/>
+		<nd ref="13449357857"/>
+		<nd ref="64611562"/>
+		<nd ref="64624545"/>
+		<nd ref="13449357650"/>
+		<nd ref="7298269019"/>
+		<nd ref="13436944159"/>
+		<nd ref="13436944160"/>
+		<nd ref="64597408"/>
+		<nd ref="13436944158"/>
+		<nd ref="13436944157"/>
+		<nd ref="64608471"/>
+		<nd ref="10006644611"/>
+		<nd ref="10006644612"/>
+		<nd ref="64572847"/>
+		<nd ref="64604983"/>
+		<nd ref="64592850"/>
+		<nd ref="64612067"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="198260"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8874430">
+		<nd ref="64602924"/>
+		<nd ref="5301026327"/>
+		<nd ref="64586201"/>
+		<nd ref="8229751984"/>
+		<nd ref="64623267"/>
+		<nd ref="13444555971"/>
+		<nd ref="13444555966"/>
+		<nd ref="64617604"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="198260"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="12.5"/>
+	</way>
+<way id="8888848">
+		<nd ref="64843265"/>
+		<nd ref="6814925127"/>
+		<nd ref="5458718941"/>
+		<nd ref="5458718938"/>
+		<nd ref="5458718931"/>
+		<nd ref="6769096988"/>
+		<nd ref="6880266460"/>
+		<nd ref="6814924798"/>
+		<nd ref="64848117"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124157"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8890345">
+		<nd ref="64843265"/>
+		<nd ref="6814925133"/>
+		<nd ref="6831848236"/>
+		<nd ref="6835478797"/>
+		<nd ref="6780002428"/>
+		<nd ref="6861478627"/>
+		<nd ref="6767317249"/>
+		<nd ref="64883861"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="124157"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="parking:condition:both" v="ticket"/>
+		<tag k="parking:condition:both:maxstay" v="2 h"/>
+		<tag k="parking:condition:both:time_interval" v="Mo-Sa 08:00-18:00"/>
+		<tag k="parking:lane:both" v="parallel"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8890380">
+		<nd ref="64923510"/>
+		<nd ref="5584746823"/>
+		<nd ref="64820501"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="115879"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8922251">
+		<nd ref="65345529"/>
+		<nd ref="5415905313"/>
+		<nd ref="9823995706"/>
+		<nd ref="65348669"/>
+		<nd ref="9823995707"/>
+		<nd ref="9823995705"/>
+		<nd ref="65366589"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+	</way>
+<way id="8942878">
+		<nd ref="65486426"/>
+		<nd ref="65474445"/>
+		<nd ref="65482487"/>
+		<nd ref="65495957"/>
+		<nd ref="65466573"/>
+		<nd ref="65498327"/>
+		<nd ref="65449180"/>
+		<nd ref="65488285"/>
+		<nd ref="65498916"/>
+		<nd ref="65443458"/>
+		<nd ref="7911370674"/>
+		<nd ref="65466394"/>
+		<nd ref="65493052"/>
+		<nd ref="65512878"/>
+		<nd ref="65492381"/>
+		<nd ref="65497723"/>
+		<nd ref="65470559"/>
+		<nd ref="5831024059"/>
+		<nd ref="65451950"/>
+		<nd ref="6774782483"/>
+		<nd ref="65509221"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204176"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090456"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8943206">
+		<nd ref="2966570273"/>
+		<nd ref="2966570276"/>
+		<nd ref="65494303"/>
+		<nd ref="65442226"/>
+		<nd ref="65521503"/>
+		<nd ref="65467448"/>
+		<tag k="access" v="customers"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="massgis:way_id" v="167"/>
+		<tag k="maxspeed" v="5 mph"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090456"/>
+	</way>
+<way id="8945688">
+		<nd ref="65437639"/>
+		<nd ref="65430089"/>
+		<nd ref="65404372"/>
+		<nd ref="65423082"/>
+		<nd ref="65441512"/>
+		<nd ref="65510825"/>
+		<nd ref="65494432"/>
+		<nd ref="65369271"/>
+		<nd ref="65492530"/>
+		<nd ref="65508677"/>
+		<nd ref="65461276"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201166"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100610"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8980539">
+		<nd ref="61779078"/>
+		<nd ref="6555065255"/>
+		<nd ref="65702114"/>
+		<nd ref="6759019097"/>
+		<nd ref="65646210"/>
+		<nd ref="65625493"/>
+		<nd ref="65687285"/>
+		<nd ref="65644270"/>
+		<nd ref="6878224169"/>
+		<nd ref="65667623"/>
+		<nd ref="65648761"/>
+		<nd ref="65706874"/>
+		<nd ref="65738282"/>
+		<nd ref="65660087"/>
+		<nd ref="65669882"/>
+		<nd ref="65722931"/>
+		<nd ref="65706305"/>
+		<nd ref="65685471"/>
+		<nd ref="65751047"/>
+		<nd ref="65644828"/>
+		<nd ref="6382232108"/>
+		<nd ref="65756139"/>
+		<nd ref="65730596"/>
+		<nd ref="65623505"/>
+		<nd ref="65760748"/>
+		<nd ref="65756501"/>
+		<nd ref="65704725"/>
+		<nd ref="65707932"/>
+		<nd ref="65679593"/>
+		<nd ref="65676443"/>
+		<nd ref="6774417765"/>
+		<nd ref="65699266"/>
+		<nd ref="65642609"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="169933"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102750"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8980573">
+		<nd ref="65642609"/>
+		<nd ref="65752687"/>
+		<nd ref="65683090"/>
+		<nd ref="65653832"/>
+		<nd ref="65655849"/>
+		<nd ref="10885455311"/>
+		<nd ref="65631893"/>
+		<nd ref="65630762"/>
+		<nd ref="65634536"/>
+		<nd ref="65751395"/>
+		<nd ref="65739741"/>
+		<nd ref="65653683"/>
+		<nd ref="65637906"/>
+		<nd ref="65756756"/>
+		<nd ref="65757888"/>
+		<nd ref="65708942"/>
+		<nd ref="65721994"/>
+		<nd ref="65741696"/>
+		<nd ref="65653777"/>
+		<nd ref="6888078297"/>
+		<nd ref="65757476"/>
+		<nd ref="65697299"/>
+		<nd ref="65623412"/>
+		<nd ref="65714124"/>
+		<nd ref="65624703"/>
+		<nd ref="65681052"/>
+		<nd ref="65661763"/>
+		<nd ref="65753418"/>
+		<nd ref="65642550"/>
+		<nd ref="65664507"/>
+		<nd ref="65693707"/>
+		<nd ref="65713876"/>
+		<nd ref="65686229"/>
+		<nd ref="65685382"/>
+		<nd ref="65670801"/>
+		<nd ref="65688952"/>
+		<nd ref="65701298"/>
+		<nd ref="65753258"/>
+		<nd ref="65714364"/>
+		<nd ref="65706667"/>
+		<nd ref="65631387"/>
+		<nd ref="65677111"/>
+		<nd ref="65693598"/>
+		<nd ref="65674644"/>
+		<nd ref="65709802"/>
+		<nd ref="65681182"/>
+		<nd ref="65689754"/>
+		<nd ref="65732911"/>
+		<nd ref="65752088"/>
+		<nd ref="65683139"/>
+		<nd ref="65692720"/>
+		<nd ref="65674579"/>
+		<nd ref="65687842"/>
+		<nd ref="65661143"/>
+		<nd ref="65672012"/>
+		<nd ref="65644435"/>
+		<nd ref="65658107"/>
+		<nd ref="65712769"/>
+		<nd ref="65708367"/>
+		<nd ref="65630936"/>
+		<nd ref="65632074"/>
+		<nd ref="65761211"/>
+		<nd ref="65692603"/>
+		<nd ref="65656021"/>
+		<nd ref="65723300"/>
+		<nd ref="65755308"/>
+		<nd ref="65638278"/>
+		<nd ref="2028427235"/>
+		<nd ref="65752904"/>
+		<nd ref="65754972"/>
+		<nd ref="65660762"/>
+		<nd ref="65741707"/>
+		<nd ref="65717316"/>
+		<nd ref="65670144"/>
+		<nd ref="65625387"/>
+		<nd ref="65715411"/>
+		<nd ref="65753426"/>
+		<nd ref="65759852"/>
+		<nd ref="65679487"/>
+		<nd ref="65715925"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="169933"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102750"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9017336">
+		<nd ref="66165219"/>
+		<nd ref="66148837"/>
+		<nd ref="66209705"/>
+		<nd ref="66210551"/>
+		<nd ref="66223863"/>
+		<nd ref="66149384"/>
+		<nd ref="66174667"/>
+		<nd ref="66184803"/>
+		<nd ref="66229316"/>
+		<nd ref="66206581"/>
+		<nd ref="66110698"/>
+		<nd ref="66116074"/>
+		<nd ref="66172957"/>
+		<nd ref="66149656"/>
+		<nd ref="66083290"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9017822">
+		<nd ref="66126991"/>
+		<nd ref="66185431"/>
+		<nd ref="66082248"/>
+		<nd ref="66216877"/>
+		<nd ref="66087289"/>
+		<nd ref="66150893"/>
+		<nd ref="66200171"/>
+		<nd ref="66104663"/>
+		<nd ref="66223018"/>
+		<nd ref="66120706"/>
+		<nd ref="66119252"/>
+		<nd ref="66093915"/>
+		<nd ref="66118086"/>
+		<nd ref="66167326"/>
+		<nd ref="66201577"/>
+		<nd ref="66154401"/>
+		<nd ref="66123368"/>
+		<nd ref="66193590"/>
+		<nd ref="66165219"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9018449">
+		<nd ref="66174189"/>
+		<nd ref="14217624072"/>
+		<nd ref="66217171"/>
+		<nd ref="66172052"/>
+		<nd ref="66219775"/>
+		<nd ref="66121312"/>
+		<nd ref="9826006877"/>
+		<nd ref="66205168"/>
+		<nd ref="66206966"/>
+		<nd ref="62284294"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9018450">
+		<nd ref="66170151"/>
+		<nd ref="14217624070"/>
+		<nd ref="66087690"/>
+		<nd ref="66085539"/>
+		<nd ref="9826006857"/>
+		<nd ref="14217624071"/>
+		<nd ref="66174189"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9038933">
+		<nd ref="66424550"/>
+		<nd ref="66458234"/>
+		<nd ref="66458991"/>
+		<nd ref="66436310"/>
+		<nd ref="66471585"/>
+		<nd ref="66475631"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="109918"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9070397">
+		<nd ref="66845006"/>
+		<nd ref="5175415550"/>
+		<nd ref="5175415551"/>
+		<nd ref="5175415549"/>
+		<nd ref="5175415552"/>
+		<nd ref="66890732"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="206215"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9082335">
+		<nd ref="66999230"/>
+		<nd ref="67025108"/>
+		<nd ref="66969762"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="174394"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="note" v="FIXME unreviewed oneway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9083305">
+		<nd ref="66954547"/>
+		<nd ref="66957213"/>
+		<nd ref="66912161"/>
+		<nd ref="67034767"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="174394"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9100631">
+		<nd ref="67153289"/>
+		<nd ref="67176668"/>
+		<nd ref="67230194"/>
+		<nd ref="67198554"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117009"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9101221">
+		<nd ref="67117642"/>
+		<nd ref="12322972542"/>
+		<nd ref="12322972540"/>
+		<nd ref="5477117000"/>
+		<nd ref="67156678"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117009"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9139811">
+		<nd ref="67706641"/>
+		<nd ref="2338847842"/>
+		<nd ref="67712722"/>
+		<nd ref="67664642"/>
+		<nd ref="67731586"/>
+		<nd ref="2338847573"/>
+		<nd ref="2338847693"/>
+		<nd ref="2338847739"/>
+		<nd ref="67775034"/>
+		<nd ref="2338847841"/>
+		<nd ref="67690003"/>
+		<nd ref="67765544"/>
+		<nd ref="2338847527"/>
+		<nd ref="67672690"/>
+		<nd ref="67771837"/>
+		<nd ref="2338847716"/>
+		<nd ref="67735466"/>
+		<nd ref="67726532"/>
+		<nd ref="67694302"/>
+		<nd ref="2338847705"/>
+		<nd ref="67667583"/>
+		<nd ref="67677602"/>
+		<nd ref="12022036328"/>
+		<nd ref="67703037"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134322"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091716"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9321973">
+		<nd ref="70291533"/>
+		<nd ref="70102051"/>
+		<nd ref="70271189"/>
+		<nd ref="70287521"/>
+		<nd ref="13551093840"/>
+		<nd ref="70215083"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="170048"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9329672">
+		<nd ref="70374178"/>
+		<nd ref="70389760"/>
+		<nd ref="70378349"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="143760"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094315"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9429626">
+		<nd ref="71931875"/>
+		<nd ref="7894619260"/>
+		<nd ref="71919612"/>
+		<nd ref="11123457012"/>
+		<nd ref="14307979993"/>
+		<nd ref="71930844"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129512"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9477067">
+		<nd ref="72043352"/>
+		<nd ref="72372119"/>
+		<nd ref="7832305745"/>
+		<nd ref="72667977"/>
+		<nd ref="72545509"/>
+		<nd ref="72137352"/>
+		<nd ref="72140053"/>
+		<nd ref="71793944"/>
+		<nd ref="72573209"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207309"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092227"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9480958">
+		<nd ref="72682390"/>
+		<nd ref="72361924"/>
+		<nd ref="72565507"/>
+		<nd ref="72122878"/>
+		<nd ref="72431524"/>
+		<nd ref="71873126"/>
+		<nd ref="72423044"/>
+		<nd ref="72267071"/>
+		<nd ref="72477434"/>
+		<nd ref="72432142"/>
+		<nd ref="72043352"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207309"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092227"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9508273">
+		<nd ref="73205074"/>
+		<nd ref="5376672759"/>
+		<nd ref="5376672765"/>
+		<nd ref="5376672772"/>
+		<nd ref="73198002"/>
+		<nd ref="5367526145"/>
+		<nd ref="5367525003"/>
+		<nd ref="5367525002"/>
+		<nd ref="73162571"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="152177"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092735"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9517255">
+		<nd ref="73267116"/>
+		<nd ref="73323034"/>
+		<nd ref="73217973"/>
+		<nd ref="73219715"/>
+		<nd ref="73235654"/>
+		<nd ref="73224950"/>
+		<nd ref="73265611"/>
+		<nd ref="73325425"/>
+		<nd ref="73275856"/>
+		<nd ref="73235992"/>
+		<nd ref="73350316"/>
+		<nd ref="73308377"/>
+		<nd ref="73257920"/>
+		<nd ref="73312430"/>
+		<nd ref="73222226"/>
+		<nd ref="73254038"/>
+		<nd ref="73276127"/>
+		<nd ref="73339134"/>
+		<nd ref="73295446"/>
+		<nd ref="73241183"/>
+		<nd ref="73261700"/>
+		<nd ref="73255511"/>
+		<nd ref="73302555"/>
+		<nd ref="73354398"/>
+		<nd ref="73289830"/>
+		<nd ref="73321394"/>
+		<nd ref="73251609"/>
+		<nd ref="73237153"/>
+		<nd ref="73285714"/>
+		<nd ref="73277182"/>
+		<nd ref="73302768"/>
+		<nd ref="73266155"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117028"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9517308">
+		<nd ref="73266155"/>
+		<nd ref="73279643"/>
+		<nd ref="7861690216"/>
+		<nd ref="73264511"/>
+		<nd ref="73238709"/>
+		<nd ref="7396644745"/>
+		<nd ref="73244363"/>
+		<nd ref="73281412"/>
+		<nd ref="73269999"/>
+		<nd ref="73234438"/>
+		<nd ref="73252756"/>
+		<nd ref="73216596"/>
+		<nd ref="73348628"/>
+		<nd ref="73225012"/>
+		<nd ref="73294586"/>
+		<nd ref="73264226"/>
+		<nd ref="73296395"/>
+		<nd ref="8370502159"/>
+		<nd ref="73308030"/>
+		<nd ref="7811991194"/>
+		<nd ref="6865700179"/>
+		<nd ref="73220023"/>
+		<nd ref="7298098261"/>
+		<nd ref="7811991195"/>
+		<nd ref="73217473"/>
+		<nd ref="73216971"/>
+		<nd ref="73262385"/>
+		<nd ref="73329151"/>
+		<nd ref="73247768"/>
+		<nd ref="73315991"/>
+		<nd ref="7896224182"/>
+		<nd ref="73222507"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117028"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9532359">
+		<nd ref="73585265"/>
+		<nd ref="73567250"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="135008"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9548016">
+		<nd ref="73750324"/>
+		<nd ref="73705445"/>
+		<nd ref="73793222"/>
+		<nd ref="73725024"/>
+		<nd ref="73670295"/>
+		<nd ref="73776827"/>
+		<nd ref="73698604"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132261"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094736"/>
+		<tag k="width" v="14.0"/>
+	</way>
+<way id="9564400">
+		<nd ref="73991384"/>
+		<nd ref="74007671"/>
+		<nd ref="73969148"/>
+		<nd ref="12499399038"/>
+		<nd ref="74034809"/>
+		<nd ref="74038975"/>
+		<nd ref="74035534"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="112945"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094800"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9589330">
+		<nd ref="74385181"/>
+		<nd ref="74313005"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132925"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094832"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="9602253">
+		<nd ref="74558348"/>
+		<nd ref="12296845124"/>
+		<nd ref="74664663"/>
+		<nd ref="74703603"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="194572"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9611572">
+		<nd ref="74754826"/>
+		<nd ref="74783978"/>
+		<nd ref="74874598"/>
+		<nd ref="74830033"/>
+		<nd ref="74883961"/>
+		<nd ref="74872917"/>
+		<nd ref="74860040"/>
+		<nd ref="74761448"/>
+		<nd ref="74730717"/>
+		<nd ref="74736972"/>
+		<nd ref="74838152"/>
+		<tag k="access" v="private"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093036"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="30005610">
+		<nd ref="330297023"/>
+		<nd ref="330295906"/>
+		<nd ref="330307327"/>
+		<nd ref="330296003"/>
+		<nd ref="330299928"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="113952"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="width" v="16.8"/>
+	</way>
+<way id="97905650">
+		<nd ref="6838171452"/>
+		<nd ref="6838171451"/>
+		<nd ref="5584746826"/>
+		<nd ref="6838171455"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="107758332">
+		<nd ref="64883030"/>
+		<nd ref="6880266461"/>
+		<nd ref="64887307"/>
+		<nd ref="64848117"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="107758375">
+		<nd ref="64907480"/>
+		<nd ref="64883030"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="motor_vehicle" v="yes"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="164851993">
+		<nd ref="69242204"/>
+		<nd ref="6789049552"/>
+		<nd ref="9246832674"/>
+		<nd ref="6789049554"/>
+		<nd ref="11965931133"/>
+		<nd ref="69248647"/>
+		<nd ref="11965931129"/>
+		<nd ref="923799218"/>
+		<nd ref="9246832724"/>
+		<nd ref="69203540"/>
+		<nd ref="9246795864"/>
+		<nd ref="69301531"/>
+		<nd ref="13398032221"/>
+		<nd ref="5458475533"/>
+		<nd ref="1764470476"/>
+		<nd ref="6789049564"/>
+		<nd ref="69279152"/>
+		<nd ref="6789049563"/>
+		<nd ref="69221105"/>
+		<nd ref="6789049553"/>
+		<nd ref="5471825551"/>
+		<nd ref="5471825550"/>
+		<nd ref="69302323"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="191344"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094125"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="267139817">
+		<nd ref="64901124"/>
+		<nd ref="64831548"/>
+		<nd ref="64882163"/>
+		<nd ref="64907480"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="282425096">
+		<nd ref="73918618"/>
+		<nd ref="3153526202"/>
+		<nd ref="3153526204"/>
+		<nd ref="3153526203"/>
+		<nd ref="3153526201"/>
+		<nd ref="73935888"/>
+		<nd ref="73853821"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094745"/>
+	</way>
+<way id="616817953">
+		<nd ref="65494536"/>
+		<nd ref="5831024058"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Hall Street"/>
+	</way>
+<way id="616817954">
+		<nd ref="65509221"/>
+		<nd ref="5831024058"/>
+		<nd ref="65445888"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204176"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090456"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="696512995">
+		<nd ref="67117642"/>
+		<nd ref="67130305"/>
+		<nd ref="67198554"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117009"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="729967503">
+		<nd ref="6838171455"/>
+		<nd ref="6838171454"/>
+		<nd ref="6838171453"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="729967504">
+		<nd ref="64901124"/>
+		<nd ref="6838171455"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1035939864">
+		<nd ref="73222507"/>
+		<nd ref="73304841"/>
+		<nd ref="73215771"/>
+		<nd ref="73247773"/>
+		<nd ref="73267942"/>
+		<nd ref="6765743517"/>
+		<nd ref="73220348"/>
+		<nd ref="73336648"/>
+		<nd ref="6884811858"/>
+		<nd ref="73228535"/>
+		<nd ref="73224390"/>
+		<nd ref="73305662"/>
+		<nd ref="9544563422"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="117028"/>
+		<tag k="name" v="Hall Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="1503449826">
+		<nd ref="13759508720"/>
+		<nd ref="13759508721"/>
+		<nd ref="9993055439"/>
+		<nd ref="9544563422"/>
+		<tag k="abandoned:highway" v="residential"/>
+		<tag k="highway" v="track"/>
+		<tag k="name" v="Hall Street"/>
+	</way>
+  </modify>
+</osmChange>

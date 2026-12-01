@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8654186">
+		<nd ref="61690923"/>
+		<nd ref="6551967189"/>
+		<nd ref="61696148"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129408"/>
+		<tag k="name" v="Brookdale Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008144750"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9123864">
+		<nd ref="67430292"/>
+		<nd ref="6910323832"/>
+		<nd ref="67496185"/>
+		<nd ref="67457497"/>
+		<nd ref="6910323835"/>
+		<nd ref="67493750"/>
+		<nd ref="67492505"/>
+		<nd ref="67436794"/>
+		<nd ref="67491916"/>
+		<nd ref="6910323833"/>
+		<nd ref="67553046"/>
+		<nd ref="6910323834"/>
+		<nd ref="6910323827"/>
+		<nd ref="67549457"/>
+		<nd ref="6910323825"/>
+		<nd ref="67544406"/>
+		<nd ref="12082481852"/>
+		<nd ref="67441893"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185968"/>
+		<tag k="name" v="Brookdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091627"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9176203">
+		<nd ref="68271133"/>
+		<nd ref="11982042797"/>
+		<nd ref="68245314"/>
+		<nd ref="68242244"/>
+		<nd ref="3144519562"/>
+		<nd ref="68227914"/>
+		<nd ref="3144519564"/>
+		<nd ref="68273699"/>
+		<nd ref="68271702"/>
+		<nd ref="68260419"/>
+		<nd ref="3144519554"/>
+		<nd ref="68256002"/>
+		<nd ref="3144519552"/>
+		<nd ref="3144519563"/>
+		<nd ref="68238697"/>
+		<nd ref="68257573"/>
+		<nd ref="3144519558"/>
+		<nd ref="68257481"/>
+		<nd ref="68265848"/>
+		<nd ref="68260829"/>
+		<nd ref="68272668"/>
+		<nd ref="68271936"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="163185"/>
+		<tag k="name" v="Brookdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091440"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9350982">
+		<nd ref="70720513"/>
+		<nd ref="5664108385"/>
+		<nd ref="5664108384"/>
+		<nd ref="70705373"/>
+		<nd ref="70604091"/>
+		<nd ref="70696175"/>
+		<nd ref="2598562498"/>
+		<nd ref="70616260"/>
+		<nd ref="13202863632"/>
+		<nd ref="70629281"/>
+		<nd ref="70703324"/>
+		<nd ref="70729080"/>
+		<nd ref="5664108383"/>
+		<nd ref="13202863630"/>
+		<nd ref="70616768"/>
+		<nd ref="70632196"/>
+		<nd ref="70707908"/>
+		<nd ref="5664108386"/>
+		<nd ref="70689545"/>
+		<nd ref="70658625"/>
+		<nd ref="70670496"/>
+		<nd ref="70641270"/>
+		<nd ref="70720513"/>
+		<nd ref="13202863628"/>
+		<nd ref="70636695"/>
+		<nd ref="70643434"/>
+		<nd ref="5664108387"/>
+		<nd ref="70735256"/>
+		<nd ref="5664108388"/>
+		<nd ref="70717885"/>
+		<nd ref="5664108389"/>
+		<nd ref="6427017003"/>
+		<nd ref="5664108390"/>
+		<nd ref="6427017002"/>
+		<nd ref="70622211"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="146069"/>
+		<tag k="name" v="Brookdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9375522">
+		<nd ref="71128857"/>
+		<nd ref="11982100913"/>
+		<nd ref="71092835"/>
+		<nd ref="71028251"/>
+		<nd ref="71055471"/>
+		<nd ref="71070010"/>
+		<nd ref="71102761"/>
+		<nd ref="71075887"/>
+		<nd ref="71137056"/>
+		<nd ref="71145216"/>
+		<nd ref="71127201"/>
+		<nd ref="71113439"/>
+		<nd ref="71041850"/>
+		<nd ref="71095724"/>
+		<nd ref="71144907"/>
+		<nd ref="71122334"/>
+		<nd ref="71127550"/>
+		<nd ref="71104555"/>
+		<nd ref="71110695"/>
+		<nd ref="71029434"/>
+		<nd ref="71114667"/>
+		<nd ref="71052073"/>
+		<nd ref="71082986"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="180407"/>
+		<tag k="name" v="Brookdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093627"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="309124833">
+		<nd ref="68271936"/>
+		<nd ref="68242589"/>
+		<nd ref="3144488532"/>
+		<nd ref="68265606"/>
+		<nd ref="3144488531"/>
+		<nd ref="68266154"/>
+		<nd ref="68248048"/>
+		<nd ref="68249849"/>
+		<nd ref="68258099"/>
+		<nd ref="3144487823"/>
+		<nd ref="68269968"/>
+		<nd ref="68245787"/>
+		<nd ref="68266580"/>
+		<nd ref="68275434"/>
+		<nd ref="68256684"/>
+		<nd ref="3144488529"/>
+		<nd ref="68222520"/>
+		<nd ref="68288774"/>
+		<nd ref="3144487826"/>
+		<nd ref="68223265"/>
+		<nd ref="68287818"/>
+		<nd ref="3144487819"/>
+		<nd ref="68254444"/>
+		<nd ref="3144487816"/>
+		<nd ref="68286877"/>
+		<nd ref="68285751"/>
+		<nd ref="3144403690"/>
+		<nd ref="68238527"/>
+		<nd ref="68273174"/>
+		<nd ref="68216371"/>
+		<nd ref="68268903"/>
+		<nd ref="68269346"/>
+		<nd ref="3144156966"/>
+		<nd ref="68254414"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="163185"/>
+		<tag k="name" v="Brookdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091440"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1241270097">
+		<nd ref="61693709"/>
+		<nd ref="3221719458"/>
+		<nd ref="3221719457"/>
+		<nd ref="3221719456"/>
+		<nd ref="3221719455"/>
+		<nd ref="3221719454"/>
+		<nd ref="61690923"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129408"/>
+		<tag k="name" v="Brookdale Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008144750"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

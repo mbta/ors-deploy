@@ -1,0 +1,1814 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8638050">
+		<nd ref="61610297"/>
+		<nd ref="61610227"/>
+		<nd ref="61610211"/>
+		<nd ref="61388965"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8639302">
+		<nd ref="61610305"/>
+		<nd ref="61610297"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8811670">
+		<nd ref="63551461"/>
+		<nd ref="10771209599"/>
+		<nd ref="63519399"/>
+		<nd ref="63537123"/>
+		<nd ref="63530793"/>
+		<nd ref="63529803"/>
+		<nd ref="63543572"/>
+		<nd ref="63544908"/>
+		<nd ref="63526521"/>
+		<nd ref="63534615"/>
+		<nd ref="63520020"/>
+		<nd ref="63524216"/>
+		<nd ref="63525005"/>
+		<nd ref="63550633"/>
+		<nd ref="63519841"/>
+		<nd ref="63534507"/>
+		<nd ref="63524125"/>
+		<nd ref="63552536"/>
+		<nd ref="63530082"/>
+		<nd ref="63526240"/>
+		<nd ref="63534756"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176188"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085243"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8831794">
+		<nd ref="63896494"/>
+		<nd ref="63838387"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="156986"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101818"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="8850814">
+		<nd ref="5436546375"/>
+		<nd ref="8211976729"/>
+		<nd ref="13569204602"/>
+		<nd ref="5436546366"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8850969">
+		<nd ref="64217924"/>
+		<nd ref="64175086"/>
+		<nd ref="64187131"/>
+		<nd ref="8658786650"/>
+		<nd ref="8658786646"/>
+		<nd ref="64201323"/>
+		<nd ref="64164108"/>
+		<nd ref="64157822"/>
+		<nd ref="64164150"/>
+		<nd ref="10858809430"/>
+		<nd ref="64194257"/>
+		<nd ref="64188730"/>
+		<nd ref="9261078917"/>
+		<nd ref="64164699"/>
+		<nd ref="64183184"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8851161">
+		<nd ref="64181099"/>
+		<nd ref="64199325"/>
+		<nd ref="64195333"/>
+		<nd ref="64171535"/>
+		<nd ref="64191674"/>
+		<nd ref="64191302"/>
+		<nd ref="64161796"/>
+		<nd ref="64220457"/>
+		<nd ref="64178822"/>
+		<nd ref="64201991"/>
+		<nd ref="64199632"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8851650">
+		<nd ref="64194997"/>
+		<nd ref="64160640"/>
+		<nd ref="64185426"/>
+		<nd ref="1930556681"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8851651">
+		<nd ref="64162857"/>
+		<nd ref="5664220546"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8851767">
+		<nd ref="64171865"/>
+		<nd ref="5664220545"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="paved"/>
+	</way>
+<way id="8851768">
+		<nd ref="64202905"/>
+		<nd ref="1930556682"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="45.7"/>
+	</way>
+<way id="8851989">
+		<nd ref="64219625"/>
+		<nd ref="9458910675"/>
+		<nd ref="9458910657"/>
+		<nd ref="64182226"/>
+		<nd ref="64203186"/>
+		<nd ref="64213300"/>
+		<nd ref="5411318702"/>
+		<nd ref="64198996"/>
+		<nd ref="64169313"/>
+		<nd ref="64178337"/>
+		<nd ref="64193075"/>
+		<nd ref="64193504"/>
+		<nd ref="64185111"/>
+		<nd ref="64205638"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8890320">
+		<nd ref="64857775"/>
+		<nd ref="64880502"/>
+		<nd ref="64851061"/>
+		<nd ref="64881109"/>
+		<nd ref="64811312"/>
+		<nd ref="1471213496"/>
+		<nd ref="64828476"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118516"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8942994">
+		<nd ref="65507167"/>
+		<nd ref="65464043"/>
+		<nd ref="65498757"/>
+		<nd ref="65468015"/>
+		<nd ref="65493909"/>
+		<nd ref="65457735"/>
+		<nd ref="5474628087"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109734"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090456"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8952444">
+		<nd ref="65537439"/>
+		<nd ref="65556016"/>
+		<nd ref="65572834"/>
+		<nd ref="65566810"/>
+		<nd ref="65573620"/>
+		<nd ref="65535893"/>
+		<nd ref="65533080"/>
+		<nd ref="65533626"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="191163"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="8997492">
+		<nd ref="65914922"/>
+		<nd ref="65777763"/>
+		<nd ref="65770989"/>
+		<nd ref="65917669"/>
+		<nd ref="65857901"/>
+		<nd ref="65880453"/>
+		<nd ref="65878947"/>
+		<nd ref="65808870"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="82"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102755"/>
+	</way>
+<way id="9070538">
+		<nd ref="66869340"/>
+		<nd ref="66862208"/>
+		<nd ref="66835132"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211254"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9126838">
+		<nd ref="67574314"/>
+		<nd ref="1132660910"/>
+		<nd ref="67536483"/>
+		<nd ref="67511293"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="144822"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091627"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9187746">
+		<nd ref="68401209"/>
+		<nd ref="68385935"/>
+		<nd ref="68389801"/>
+		<nd ref="68372699"/>
+		<nd ref="68393692"/>
+		<nd ref="68391613"/>
+		<nd ref="68380895"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107278"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100936"/>
+		<tag k="source:maxspeed" v="US:urban"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9237139">
+		<nd ref="69057588"/>
+		<nd ref="13981971749"/>
+		<nd ref="69007039"/>
+		<nd ref="68891255"/>
+		<nd ref="69018625"/>
+		<nd ref="69019455"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121129"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9271188">
+		<nd ref="69499146"/>
+		<nd ref="69547900"/>
+		<nd ref="69520838"/>
+		<nd ref="69513658"/>
+		<nd ref="14381736161"/>
+		<nd ref="69494827"/>
+		<nd ref="14381736160"/>
+		<nd ref="69546892"/>
+		<nd ref="14381736159"/>
+		<nd ref="69483549"/>
+		<nd ref="69531987"/>
+		<nd ref="9654732871"/>
+		<nd ref="9476723372"/>
+		<nd ref="69562793"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="187234"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9271932">
+		<nd ref="69473724"/>
+		<nd ref="9654732869"/>
+		<nd ref="69541047"/>
+		<nd ref="69468124"/>
+		<nd ref="69470892"/>
+		<nd ref="69503002"/>
+		<nd ref="69524966"/>
+		<nd ref="69471058"/>
+		<nd ref="14381815567"/>
+		<nd ref="69508284"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="187234"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9285602">
+		<nd ref="69746091"/>
+		<nd ref="69733216"/>
+		<nd ref="69739570"/>
+		<nd ref="69746656"/>
+		<nd ref="69730752"/>
+		<nd ref="69756087"/>
+		<nd ref="69707675"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9485813">
+		<nd ref="72848868"/>
+		<nd ref="3491495437"/>
+		<nd ref="14007727141"/>
+		<nd ref="72799022"/>
+		<nd ref="72802927"/>
+		<nd ref="72814141"/>
+		<nd ref="72822916"/>
+		<nd ref="72816978"/>
+		<nd ref="72798459"/>
+		<nd ref="72840798"/>
+		<nd ref="72798129"/>
+		<nd ref="72842018"/>
+		<nd ref="72821928"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9506463">
+		<nd ref="73110008"/>
+		<nd ref="73049925"/>
+		<nd ref="9671161667"/>
+		<nd ref="73080281"/>
+		<nd ref="9671161668"/>
+		<nd ref="9838124246"/>
+		<nd ref="73088734"/>
+		<nd ref="13890328393"/>
+		<nd ref="73134065"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196561"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9522223">
+		<nd ref="73441901"/>
+		<nd ref="5883129589"/>
+		<nd ref="5674743075"/>
+		<nd ref="5883129588"/>
+		<nd ref="73432407"/>
+		<nd ref="73413229"/>
+		<nd ref="5883129621"/>
+		<nd ref="73373651"/>
+		<nd ref="5883129618"/>
+		<nd ref="5883129619"/>
+		<nd ref="5883129616"/>
+		<nd ref="73429390"/>
+		<nd ref="5883129620"/>
+		<nd ref="5883129617"/>
+		<nd ref="73420801"/>
+		<nd ref="73429651"/>
+		<nd ref="73414338"/>
+		<nd ref="73427127"/>
+		<nd ref="73389147"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Winthrop Avenue"/>
+	</way>
+<way id="9531370">
+		<nd ref="9871358362"/>
+		<nd ref="9871350846"/>
+		<nd ref="73589995"/>
+		<nd ref="9871186552"/>
+		<nd ref="73556516"/>
+		<nd ref="73596957"/>
+		<nd ref="9871210029"/>
+		<nd ref="73577310"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9531451">
+		<nd ref="9869443274"/>
+		<nd ref="9869443271"/>
+		<nd ref="7850781306"/>
+		<nd ref="73584505"/>
+		<nd ref="9869443269"/>
+		<nd ref="9869443270"/>
+		<nd ref="73583053"/>
+		<nd ref="9869434840"/>
+		<nd ref="73575752"/>
+		<nd ref="73589979"/>
+		<nd ref="9718148410"/>
+		<nd ref="9869434839"/>
+		<nd ref="73572397"/>
+		<nd ref="73576714"/>
+		<nd ref="9869434838"/>
+		<nd ref="61340195"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="146893"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9531603">
+		<nd ref="73585410"/>
+		<nd ref="13769286831"/>
+		<nd ref="9906391303"/>
+		<nd ref="9906391302"/>
+		<nd ref="9906391301"/>
+		<nd ref="9906391300"/>
+		<nd ref="9906391298"/>
+		<nd ref="73557247"/>
+		<nd ref="9906391299"/>
+		<nd ref="12119508363"/>
+		<nd ref="9906391287"/>
+		<nd ref="9906391288"/>
+		<nd ref="9906391289"/>
+		<nd ref="9906391290"/>
+		<nd ref="73567985"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9531604">
+		<nd ref="73567985"/>
+		<nd ref="9906391285"/>
+		<nd ref="9906391291"/>
+		<nd ref="9898594760"/>
+		<nd ref="73559379"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9531681">
+		<nd ref="73567382"/>
+		<nd ref="73564880"/>
+		<nd ref="73577526"/>
+		<nd ref="73561030"/>
+		<nd ref="73563369"/>
+		<nd ref="73570807"/>
+		<nd ref="5458599697"/>
+		<nd ref="73553174"/>
+		<nd ref="73590658"/>
+		<nd ref="9925830275"/>
+		<nd ref="9925830273"/>
+		<nd ref="73580526"/>
+		<nd ref="9925830272"/>
+		<nd ref="4259302327"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="113340"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="29988434">
+		<nd ref="330120735"/>
+		<nd ref="5253337148"/>
+		<nd ref="5253337134"/>
+		<nd ref="5253337145"/>
+		<nd ref="330129462"/>
+		<nd ref="330122057"/>
+		<nd ref="5253100171"/>
+		<nd ref="5253100203"/>
+		<nd ref="5253100200"/>
+		<nd ref="5253100172"/>
+		<nd ref="5253100187"/>
+		<nd ref="330126612"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175896"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="30734641">
+		<nd ref="5436546292"/>
+		<nd ref="5436546318"/>
+		<nd ref="64182762"/>
+		<nd ref="7148320979"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="52050154">
+		<nd ref="663482845"/>
+		<nd ref="663482848"/>
+		<nd ref="663482849"/>
+		<nd ref="663482850"/>
+		<nd ref="663482851"/>
+		<nd ref="663482852"/>
+		<nd ref="663482867"/>
+		<nd ref="663482868"/>
+		<nd ref="663482869"/>
+		<nd ref="663482870"/>
+		<nd ref="663482871"/>
+		<nd ref="663482872"/>
+		<nd ref="663482873"/>
+		<nd ref="663482874"/>
+		<nd ref="663482865"/>
+		<nd ref="663482866"/>
+		<nd ref="663482822"/>
+		<nd ref="663482823"/>
+		<nd ref="663482824"/>
+		<nd ref="663482825"/>
+		<nd ref="663482826"/>
+		<nd ref="663482827"/>
+		<nd ref="663482828"/>
+		<nd ref="663482829"/>
+		<nd ref="663482830"/>
+		<nd ref="663482831"/>
+		<nd ref="663482832"/>
+		<nd ref="663482833"/>
+		<nd ref="663482834"/>
+		<nd ref="663482835"/>
+		<nd ref="663482836"/>
+		<nd ref="663482837"/>
+		<nd ref="663482817"/>
+		<nd ref="663482818"/>
+		<nd ref="663482819"/>
+		<nd ref="663482820"/>
+		<nd ref="663482821"/>
+		<nd ref="663482781"/>
+		<nd ref="663482782"/>
+		<nd ref="663482783"/>
+		<nd ref="663482784"/>
+		<nd ref="663482785"/>
+		<nd ref="663482786"/>
+		<nd ref="663482790"/>
+		<nd ref="663482791"/>
+		<nd ref="663482792"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Winthrop Avenue"/>
+	</way>
+<way id="92215852">
+		<nd ref="64173652"/>
+		<nd ref="64207247"/>
+		<nd ref="64199228"/>
+		<nd ref="5436546287"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="none|none|merge_to_left;right"/>
+		<tag k="width" v="45.7"/>
+	</way>
+<way id="92215948">
+		<nd ref="64177764"/>
+		<nd ref="64162857"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="paved"/>
+		<tag k="turn:lanes" v="none|none|merge_to_left"/>
+	</way>
+<way id="223927742">
+		<nd ref="73567985"/>
+		<nd ref="14022770854"/>
+		<nd ref="12677099787"/>
+		<nd ref="5459057416"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="261584322">
+		<nd ref="73559379"/>
+		<nd ref="9892246958"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="340630724">
+		<nd ref="66341581"/>
+		<nd ref="66368571"/>
+		<nd ref="66369093"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185624"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090853"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="11.3"/>
+	</way>
+<way id="426655416">
+		<nd ref="4259302327"/>
+		<nd ref="73559247"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="massgis:way_id" v="113340"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="turn:lanes:forward" v="right"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="541013049">
+		<nd ref="1930556682"/>
+		<nd ref="64177764"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="45.7"/>
+	</way>
+<way id="564179031">
+		<nd ref="1930556681"/>
+		<nd ref="64155950"/>
+		<nd ref="64171865"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="564179039">
+		<nd ref="5436546294"/>
+		<nd ref="12720548208"/>
+		<nd ref="5436546344"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="564179065">
+		<nd ref="558615774"/>
+		<nd ref="64219423"/>
+		<nd ref="5411318699"/>
+		<nd ref="64170562"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="none|merge_to_left"/>
+	</way>
+<way id="564179066">
+		<nd ref="64199632"/>
+		<nd ref="5723850075"/>
+		<nd ref="64191379"/>
+		<nd ref="64187929"/>
+		<nd ref="64180216"/>
+		<nd ref="64195991"/>
+		<nd ref="64157008"/>
+		<nd ref="64168439"/>
+		<nd ref="5436546539"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|none"/>
+	</way>
+<way id="564179068">
+		<nd ref="64210912"/>
+		<nd ref="64207032"/>
+		<nd ref="64185198"/>
+		<nd ref="64214938"/>
+		<nd ref="64204393"/>
+		<nd ref="64173334"/>
+		<nd ref="64211637"/>
+		<nd ref="64195401"/>
+		<nd ref="64186801"/>
+		<nd ref="64188574"/>
+		<nd ref="64165298"/>
+		<nd ref="64213094"/>
+		<nd ref="64183067"/>
+		<nd ref="64206890"/>
+		<nd ref="64187064"/>
+		<nd ref="64174088"/>
+		<nd ref="8324831756"/>
+		<nd ref="64209674"/>
+		<nd ref="64180524"/>
+		<nd ref="64203425"/>
+		<nd ref="64167586"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="564430385">
+		<nd ref="5436546539"/>
+		<nd ref="5436546538"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="570172453">
+		<nd ref="73557316"/>
+		<nd ref="4053582697"/>
+		<nd ref="73568588"/>
+		<nd ref="73583859"/>
+		<nd ref="9869443280"/>
+		<nd ref="7850781301"/>
+		<nd ref="73577936"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="591493045">
+		<nd ref="73565021"/>
+		<nd ref="9675540775"/>
+		<nd ref="9675540768"/>
+		<nd ref="73581468"/>
+		<nd ref="9675540781"/>
+		<nd ref="13545404204"/>
+		<nd ref="73560012"/>
+		<nd ref="73557696"/>
+		<nd ref="9680970114"/>
+		<nd ref="9680970113"/>
+		<nd ref="9680970112"/>
+		<nd ref="9680970111"/>
+		<nd ref="73571560"/>
+		<nd ref="73555079"/>
+		<nd ref="13545397971"/>
+		<nd ref="13545404216"/>
+		<nd ref="73567382"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="113340"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="593850480">
+		<nd ref="64169475"/>
+		<nd ref="5664220547"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="none|none|slight_right"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="593850481">
+		<nd ref="5664220545"/>
+		<nd ref="64173652"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|none|none"/>
+		<tag k="width" v="45.7"/>
+	</way>
+<way id="593850482">
+		<nd ref="5436546287"/>
+		<nd ref="64157481"/>
+		<nd ref="64192863"/>
+		<nd ref="5436546292"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="593850483">
+		<nd ref="5664220546"/>
+		<nd ref="64184944"/>
+		<nd ref="558615774"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|none|none"/>
+	</way>
+<way id="593850484">
+		<nd ref="5411318686"/>
+		<nd ref="64203077"/>
+		<nd ref="5438204672"/>
+		<nd ref="64194997"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="593850486">
+		<nd ref="5664220547"/>
+		<nd ref="64218982"/>
+		<nd ref="64202905"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="none|none|slight_right"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="593850489">
+		<nd ref="5436546344"/>
+		<nd ref="5436546419"/>
+		<nd ref="5436546339"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="593850490">
+		<nd ref="5436546339"/>
+		<nd ref="5436546292"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="593850492">
+		<nd ref="64174903"/>
+		<nd ref="64218164"/>
+		<nd ref="1705297046"/>
+		<nd ref="64193671"/>
+		<nd ref="5410561057"/>
+		<nd ref="5410561092"/>
+		<nd ref="9458910663"/>
+		<nd ref="9458910674"/>
+		<nd ref="64165720"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|none"/>
+	</way>
+<way id="593850493">
+		<nd ref="64205638"/>
+		<nd ref="64220226"/>
+		<nd ref="64210912"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="none|through;right"/>
+	</way>
+<way id="599030857">
+		<nd ref="5474628087"/>
+		<nd ref="5700370390"/>
+		<nd ref="5700370391"/>
+		<nd ref="65458949"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109734"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090456"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="599030858">
+		<nd ref="65458949"/>
+		<nd ref="5700370388"/>
+		<nd ref="5700370389"/>
+		<nd ref="5474628087"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109734"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090456"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="765356983">
+		<nd ref="7148320979"/>
+		<nd ref="64169475"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="847107004">
+		<nd ref="5436546355"/>
+		<nd ref="5436546435"/>
+		<nd ref="5436546353"/>
+		<nd ref="5436546351"/>
+		<nd ref="5436546349"/>
+		<nd ref="5436546347"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="847107008">
+		<nd ref="64183184"/>
+		<nd ref="9261078918"/>
+		<nd ref="14124331754"/>
+		<nd ref="5436546388"/>
+		<nd ref="8229796446"/>
+		<nd ref="8229796449"/>
+		<nd ref="5436546382"/>
+		<nd ref="13774556626"/>
+		<nd ref="7666586229"/>
+		<nd ref="8211976740"/>
+		<nd ref="13569204620"/>
+		<nd ref="5436546375"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="847115431">
+		<nd ref="8317657514"/>
+		<nd ref="64185998"/>
+		<nd ref="64186504"/>
+		<nd ref="8317694620"/>
+		<nd ref="64172975"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="847115432">
+		<nd ref="5436546538"/>
+		<nd ref="64199118"/>
+		<nd ref="64219158"/>
+		<nd ref="64196392"/>
+		<nd ref="64182985"/>
+		<nd ref="64168368"/>
+		<nd ref="64194864"/>
+		<nd ref="64205663"/>
+		<nd ref="64195229"/>
+		<nd ref="64184535"/>
+		<nd ref="64174903"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="847115433">
+		<nd ref="5436546366"/>
+		<nd ref="13569174900"/>
+		<nd ref="5436546355"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="918935096">
+		<nd ref="64172975"/>
+		<nd ref="64160957"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="918935097">
+		<nd ref="64160957"/>
+		<nd ref="5411318683"/>
+		<nd ref="5411318686"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="918935098">
+		<nd ref="64206328"/>
+		<nd ref="64199310"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="918935099">
+		<nd ref="64170562"/>
+		<nd ref="64211182"/>
+		<nd ref="64168090"/>
+		<nd ref="64204099"/>
+		<nd ref="64209032"/>
+		<nd ref="64206328"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1052845111">
+		<nd ref="73561531"/>
+		<nd ref="9675590610"/>
+		<nd ref="14004668697"/>
+		<nd ref="73565021"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="113340"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1076458857">
+		<nd ref="9871358361"/>
+		<nd ref="9871358362"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1175889890">
+		<nd ref="73577310"/>
+		<nd ref="2659810789"/>
+		<nd ref="9871177902"/>
+		<nd ref="9871177904"/>
+		<nd ref="9871177903"/>
+		<nd ref="73557316"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1305933625">
+		<nd ref="64199310"/>
+		<nd ref="64199646"/>
+		<nd ref="7187929607"/>
+		<nd ref="64205927"/>
+		<nd ref="64164626"/>
+		<nd ref="8324831758"/>
+		<nd ref="64188749"/>
+		<nd ref="8324831757"/>
+		<nd ref="7187929609"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1309224326">
+		<nd ref="9892246958"/>
+		<nd ref="13769286828"/>
+		<nd ref="73560760"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1348833585">
+		<nd ref="7187929609"/>
+		<nd ref="64185068"/>
+		<nd ref="64185419"/>
+		<nd ref="64161231"/>
+		<nd ref="64181099"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1348833586">
+		<nd ref="64167586"/>
+		<nd ref="64183169"/>
+		<nd ref="8317657514"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1456723475">
+		<nd ref="73582081"/>
+		<nd ref="7792406698"/>
+		<nd ref="5459108100"/>
+		<nd ref="9871358370"/>
+		<nd ref="7792406718"/>
+		<nd ref="9871358361"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1494282808">
+		<nd ref="5436546529"/>
+		<nd ref="64171807"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="1494282809">
+		<nd ref="64171807"/>
+		<nd ref="5436546294"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="1494282810">
+		<nd ref="5436546347"/>
+		<nd ref="5436546437"/>
+		<nd ref="5436546523"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="1494282811">
+		<nd ref="5436546523"/>
+		<nd ref="5436546529"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:way_id" v="121739"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="ref" v="MA 114"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="1513452666">
+		<nd ref="13827360721"/>
+		<nd ref="7792406688"/>
+		<nd ref="73582081"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1513452667">
+		<nd ref="5459057416"/>
+		<nd ref="12677099790"/>
+		<nd ref="13827360721"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="massgis:way_id" v="142013"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:backward" v="left|none"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1579955175">
+		<nd ref="69508284"/>
+		<nd ref="69557127"/>
+		<nd ref="69499146"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="187234"/>
+		<tag k="name" v="Winthrop Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>

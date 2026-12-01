@@ -1,0 +1,390 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8815019">
+		<nd ref="63571773"/>
+		<nd ref="63534940"/>
+		<nd ref="12315818876"/>
+		<nd ref="3334700952"/>
+		<nd ref="3334700947"/>
+		<nd ref="63524457"/>
+		<nd ref="63565652"/>
+		<nd ref="3335203791"/>
+		<nd ref="3335204613"/>
+		<nd ref="63525439"/>
+		<nd ref="63558939"/>
+		<nd ref="3335203790"/>
+		<nd ref="63592566"/>
+		<nd ref="11038259563"/>
+		<nd ref="3335204602"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="126024"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101959"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9126811">
+		<nd ref="67547598"/>
+		<nd ref="11967734435"/>
+		<nd ref="67441001"/>
+		<nd ref="67506424"/>
+		<nd ref="1313824036"/>
+		<nd ref="67503874"/>
+		<nd ref="67481689"/>
+		<nd ref="67581265"/>
+		<nd ref="67511106"/>
+		<nd ref="67520021"/>
+		<nd ref="67589331"/>
+		<nd ref="67437888"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133441"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091627"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9232849">
+		<nd ref="69054852"/>
+		<nd ref="12117315854"/>
+		<nd ref="12117315858"/>
+		<nd ref="12117315853"/>
+		<nd ref="12117315860"/>
+		<nd ref="12117315851"/>
+		<nd ref="7604996715"/>
+		<nd ref="69033774"/>
+		<nd ref="3126868213"/>
+		<nd ref="3126868217"/>
+		<nd ref="3126868219"/>
+		<nd ref="69039825"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="sidewalk" v="right"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9317307">
+		<nd ref="2654815746"/>
+		<nd ref="7871843498"/>
+		<nd ref="70215121"/>
+		<nd ref="2654815730"/>
+		<nd ref="2654815747"/>
+		<nd ref="2654815762"/>
+		<nd ref="70211335"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168303"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9639828">
+		<nd ref="75264950"/>
+		<nd ref="75247195"/>
+		<nd ref="75236457"/>
+		<nd ref="75272074"/>
+		<nd ref="75266487"/>
+		<nd ref="75241812"/>
+		<nd ref="75261023"/>
+		<nd ref="75237684"/>
+		<nd ref="75249832"/>
+		<nd ref="75247073"/>
+		<nd ref="75265250"/>
+		<nd ref="75243043"/>
+		<nd ref="75275001"/>
+		<nd ref="75236112"/>
+		<nd ref="75256611"/>
+		<nd ref="75263125"/>
+		<nd ref="75235310"/>
+		<nd ref="9393825866"/>
+		<nd ref="75236675"/>
+		<nd ref="75240009"/>
+		<nd ref="75247902"/>
+		<nd ref="75259493"/>
+		<nd ref="75257191"/>
+		<nd ref="75250397"/>
+		<nd ref="75235794"/>
+		<nd ref="75256666"/>
+		<nd ref="75257114"/>
+		<nd ref="75246497"/>
+		<nd ref="75260628"/>
+		<nd ref="75236039"/>
+		<nd ref="75243942"/>
+		<nd ref="75258365"/>
+		<nd ref="75267841"/>
+		<nd ref="75262521"/>
+		<nd ref="75259395"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="164590"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093202"/>
+		<tag k="surface" v="compacted"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9639834">
+		<nd ref="75259258"/>
+		<nd ref="75261790"/>
+		<nd ref="75239862"/>
+		<nd ref="75243163"/>
+		<nd ref="8366952554"/>
+		<nd ref="75249987"/>
+		<nd ref="75249876"/>
+		<nd ref="75275863"/>
+		<nd ref="75267308"/>
+		<nd ref="75269272"/>
+		<nd ref="75267112"/>
+		<nd ref="75251988"/>
+		<nd ref="75237671"/>
+		<nd ref="7793284396"/>
+		<nd ref="75271770"/>
+		<nd ref="7793284403"/>
+		<nd ref="75275503"/>
+		<nd ref="75246041"/>
+		<nd ref="75239407"/>
+		<nd ref="75267454"/>
+		<nd ref="75246191"/>
+		<nd ref="75269965"/>
+		<nd ref="75251029"/>
+		<nd ref="75238995"/>
+		<nd ref="8933453817"/>
+		<nd ref="75246678"/>
+		<nd ref="75272238"/>
+		<nd ref="75258618"/>
+		<nd ref="75263276"/>
+		<nd ref="8933453819"/>
+		<nd ref="75243563"/>
+		<nd ref="75252114"/>
+		<nd ref="75257256"/>
+		<nd ref="75248639"/>
+		<nd ref="75244786"/>
+		<nd ref="75252137"/>
+		<nd ref="75245283"/>
+		<nd ref="75265163"/>
+		<nd ref="75263505"/>
+		<nd ref="75258548"/>
+		<nd ref="75252258"/>
+		<nd ref="75247013"/>
+		<nd ref="75248499"/>
+		<nd ref="75272025"/>
+		<nd ref="75243245"/>
+		<nd ref="75258123"/>
+		<nd ref="75261549"/>
+		<nd ref="75272777"/>
+		<nd ref="8933462321"/>
+		<nd ref="75243174"/>
+		<nd ref="75241866"/>
+		<nd ref="7720450373"/>
+		<nd ref="75238194"/>
+		<nd ref="75261741"/>
+		<nd ref="75268768"/>
+		<nd ref="75269146"/>
+		<nd ref="75272962"/>
+		<nd ref="75238624"/>
+		<nd ref="75273395"/>
+		<nd ref="75250117"/>
+		<nd ref="75247723"/>
+		<nd ref="75271297"/>
+		<nd ref="75238275"/>
+		<nd ref="75254158"/>
+		<nd ref="75248644"/>
+		<nd ref="75267109"/>
+		<nd ref="75258418"/>
+		<nd ref="75239309"/>
+		<nd ref="75270692"/>
+		<nd ref="75234313"/>
+		<nd ref="75254327"/>
+		<nd ref="75262126"/>
+		<nd ref="8903630250"/>
+		<nd ref="75276061"/>
+		<nd ref="75263329"/>
+		<nd ref="75252875"/>
+		<nd ref="75256583"/>
+		<nd ref="75263090"/>
+		<nd ref="75274392"/>
+		<nd ref="3742907510"/>
+		<nd ref="8903630251"/>
+		<nd ref="8903630239"/>
+		<nd ref="75242325"/>
+		<nd ref="75257446"/>
+		<nd ref="75236023"/>
+		<nd ref="75241497"/>
+		<nd ref="2555632922"/>
+		<nd ref="2555632923"/>
+		<nd ref="75262996"/>
+		<nd ref="2555632924"/>
+		<nd ref="2555632925"/>
+		<nd ref="2555632926"/>
+		<nd ref="2555632930"/>
+		<nd ref="75253246"/>
+		<nd ref="75256262"/>
+		<nd ref="75272728"/>
+		<nd ref="2555632940"/>
+		<nd ref="2555632942"/>
+		<nd ref="75244064"/>
+		<nd ref="75269861"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="164590"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093202"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9640159">
+		<nd ref="75239036"/>
+		<nd ref="75249680"/>
+		<nd ref="75247195"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="massgis:way_id" v="267"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093202"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="326839557">
+		<nd ref="63570104"/>
+		<nd ref="11038259605"/>
+		<nd ref="12798886305"/>
+		<nd ref="3335204601"/>
+		<nd ref="3335204599"/>
+		<nd ref="63527745"/>
+		<nd ref="63558078"/>
+		<nd ref="63522025"/>
+		<nd ref="63575040"/>
+		<nd ref="3335204604"/>
+		<nd ref="14078780312"/>
+		<nd ref="12315818894"/>
+		<nd ref="63538709"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="126024"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="smoothness" v="excellent"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101959"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1102630599">
+		<nd ref="75237241"/>
+		<nd ref="75259258"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="164590"/>
+		<tag k="maxweight:signed" v="no"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093202"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="1102630600">
+		<nd ref="75259906"/>
+		<nd ref="75262908"/>
+		<nd ref="75243383"/>
+		<nd ref="75269059"/>
+		<nd ref="75240980"/>
+		<nd ref="75246613"/>
+		<nd ref="75256360"/>
+		<nd ref="75274249"/>
+		<nd ref="75246221"/>
+		<nd ref="75248525"/>
+		<nd ref="75238587"/>
+		<nd ref="75251873"/>
+		<nd ref="75248529"/>
+		<nd ref="75238251"/>
+		<nd ref="75249481"/>
+		<nd ref="75241457"/>
+		<nd ref="75248955"/>
+		<nd ref="75250934"/>
+		<nd ref="75250378"/>
+		<nd ref="75264393"/>
+		<nd ref="75237241"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="164590"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093202"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="1300382524">
+		<nd ref="75259395"/>
+		<nd ref="75249474"/>
+		<nd ref="75272144"/>
+		<nd ref="75259906"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="164590"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093202"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1382702346">
+		<nd ref="63538709"/>
+		<nd ref="12315818892"/>
+		<nd ref="14078780311"/>
+		<nd ref="63541263"/>
+		<nd ref="14078780304"/>
+		<nd ref="14078780310"/>
+		<nd ref="63534539"/>
+		<nd ref="14078780309"/>
+		<nd ref="14078780303"/>
+		<nd ref="14078780308"/>
+		<nd ref="63539181"/>
+		<nd ref="14078780307"/>
+		<nd ref="14078780302"/>
+		<nd ref="14078780306"/>
+		<nd ref="63530636"/>
+		<nd ref="14078780305"/>
+		<nd ref="14078780301"/>
+		<nd ref="14078750200"/>
+		<nd ref="63567617"/>
+		<nd ref="10824520415"/>
+		<nd ref="63535020"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="126024"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Salisbury Road"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101959"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

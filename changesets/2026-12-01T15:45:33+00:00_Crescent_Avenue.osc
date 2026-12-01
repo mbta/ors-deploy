@@ -1,0 +1,1426 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8614739">
+		<nd ref="61326251"/>
+		<nd ref="12044108784"/>
+		<nd ref="61334177"/>
+		<nd ref="61334179"/>
+		<nd ref="61334173"/>
+		<nd ref="61326069"/>
+		<nd ref="61326074"/>
+		<nd ref="61326072"/>
+		<nd ref="12044108779"/>
+		<nd ref="61326078"/>
+		<nd ref="12044108780"/>
+		<nd ref="12044108781"/>
+		<nd ref="12044108782"/>
+		<nd ref="61326255"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="49"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+	</way>
+<way id="8617148">
+		<nd ref="61360492"/>
+		<nd ref="5970674957"/>
+		<nd ref="61358794"/>
+		<nd ref="9953694049"/>
+		<nd ref="9953694050"/>
+		<nd ref="61359235"/>
+		<nd ref="9953694051"/>
+		<nd ref="13545404261"/>
+		<nd ref="61362024"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121684"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8617193">
+		<nd ref="61357428"/>
+		<nd ref="7850879614"/>
+		<nd ref="5458456787"/>
+		<nd ref="5863388785"/>
+		<nd ref="61361031"/>
+		<nd ref="61357522"/>
+		<nd ref="61359639"/>
+		<nd ref="5458456781"/>
+		<nd ref="61358723"/>
+		<nd ref="61356944"/>
+		<nd ref="4796385471"/>
+		<nd ref="61356091"/>
+		<nd ref="4796385468"/>
+		<nd ref="61358170"/>
+		<nd ref="61356365"/>
+		<nd ref="61358317"/>
+		<nd ref="7850879552"/>
+		<nd ref="61360879"/>
+		<nd ref="4796385465"/>
+		<nd ref="7850879551"/>
+		<nd ref="61358126"/>
+		<nd ref="5456884634"/>
+		<nd ref="61358180"/>
+		<nd ref="7668696905"/>
+		<nd ref="61357505"/>
+		<nd ref="7988913236"/>
+		<nd ref="665540944"/>
+		<nd ref="61359677"/>
+		<nd ref="61359681"/>
+		<nd ref="11406383946"/>
+		<nd ref="61360756"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121684"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="8617224">
+		<nd ref="61362024"/>
+		<nd ref="5970687079"/>
+		<nd ref="13545404263"/>
+		<nd ref="5970687078"/>
+		<nd ref="61362017"/>
+		<nd ref="5970687083"/>
+		<nd ref="5970687084"/>
+		<nd ref="5970687082"/>
+		<nd ref="5970687080"/>
+		<nd ref="5970690985"/>
+		<nd ref="5970690986"/>
+		<nd ref="61358012"/>
+		<nd ref="5970687081"/>
+		<nd ref="61360318"/>
+		<nd ref="5972472220"/>
+		<nd ref="61359292"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121684"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8638106">
+		<nd ref="61610278"/>
+		<nd ref="61610272"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8639599">
+		<nd ref="61395912"/>
+		<nd ref="61395889"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="foot" v="permissive"/>
+		<tag k="highway" v="service"/>
+		<tag k="horse" v="no"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8640130">
+		<nd ref="61395912"/>
+		<nd ref="61395918"/>
+		<nd ref="61395903"/>
+		<nd ref="61395907"/>
+		<nd ref="61395931"/>
+		<nd ref="61395937"/>
+		<nd ref="61395924"/>
+		<nd ref="61395926"/>
+		<nd ref="61396067"/>
+		<nd ref="61395912"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="foot" v="permissive"/>
+		<tag k="highway" v="service"/>
+		<tag k="horse" v="no"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8640367">
+		<nd ref="61522808"/>
+		<nd ref="61610281"/>
+		<nd ref="61610288"/>
+		<nd ref="61610272"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8645217">
+		<nd ref="61389024"/>
+		<nd ref="61389025"/>
+		<nd ref="61388956"/>
+		<nd ref="61388959"/>
+		<nd ref="61388965"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8647478">
+		<nd ref="61389008"/>
+		<nd ref="61389012"/>
+		<nd ref="61388995"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8647528">
+		<nd ref="61389008"/>
+		<nd ref="61389018"/>
+		<nd ref="61389024"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8650696">
+		<nd ref="61388965"/>
+		<nd ref="61522809"/>
+		<nd ref="61522811"/>
+		<nd ref="61522684"/>
+		<nd ref="61522808"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8652058">
+		<nd ref="61377269"/>
+		<nd ref="6329849339"/>
+		<nd ref="9675924201"/>
+		<nd ref="11615128766"/>
+		<nd ref="61466945"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="145895"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8860076">
+		<nd ref="64184709"/>
+		<nd ref="64186444"/>
+		<nd ref="7811604841"/>
+		<nd ref="11428239860"/>
+		<nd ref="64283158"/>
+		<nd ref="64295010"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151347"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8889365">
+		<nd ref="64919260"/>
+		<nd ref="64824727"/>
+		<nd ref="64905782"/>
+		<nd ref="64831481"/>
+		<nd ref="64912906"/>
+		<nd ref="64917726"/>
+		<nd ref="64843022"/>
+		<nd ref="64912893"/>
+		<nd ref="64926840"/>
+		<nd ref="64871931"/>
+		<nd ref="64829378"/>
+		<nd ref="64834106"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="8918176">
+		<nd ref="65293274"/>
+		<nd ref="65323160"/>
+		<nd ref="65288721"/>
+		<nd ref="65319948"/>
+		<nd ref="65320093"/>
+		<nd ref="65307480"/>
+		<nd ref="65277939"/>
+		<nd ref="65309612"/>
+		<nd ref="65323146"/>
+		<nd ref="65315090"/>
+		<nd ref="65277890"/>
+		<nd ref="65285618"/>
+		<nd ref="65324928"/>
+		<nd ref="65293707"/>
+		<nd ref="65314101"/>
+		<nd ref="65279314"/>
+		<nd ref="65321989"/>
+		<nd ref="65288142"/>
+		<nd ref="65318580"/>
+		<nd ref="65311513"/>
+		<nd ref="65306778"/>
+		<nd ref="65296877"/>
+		<nd ref="65306983"/>
+		<nd ref="65288648"/>
+		<nd ref="65292719"/>
+		<nd ref="65308752"/>
+		<nd ref="65302155"/>
+		<nd ref="65317787"/>
+		<nd ref="65309094"/>
+		<nd ref="65292342"/>
+		<nd ref="65320944"/>
+		<nd ref="65281985"/>
+		<nd ref="65301654"/>
+		<nd ref="65292868"/>
+		<nd ref="65318461"/>
+		<nd ref="65312129"/>
+		<nd ref="65298627"/>
+		<nd ref="65291135"/>
+		<nd ref="65317666"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="110255"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090418"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="8923329">
+		<nd ref="65358000"/>
+		<nd ref="65335805"/>
+		<nd ref="1608095149"/>
+		<nd ref="940951507"/>
+		<nd ref="1608095154"/>
+		<nd ref="65346505"/>
+		<nd ref="1608095169"/>
+		<nd ref="1608095170"/>
+		<nd ref="1608095174"/>
+		<nd ref="940951508"/>
+		<nd ref="1608095184"/>
+		<nd ref="65359475"/>
+		<nd ref="65333498"/>
+		<nd ref="65339619"/>
+		<nd ref="65349105"/>
+		<nd ref="65368962"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="191648"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9045411">
+		<nd ref="66568974"/>
+		<nd ref="66571118"/>
+		<nd ref="1912873567"/>
+		<nd ref="1912873569"/>
+		<nd ref="1912873571"/>
+		<nd ref="1912873572"/>
+		<nd ref="1912873574"/>
+		<nd ref="66569260"/>
+		<nd ref="1912873579"/>
+		<nd ref="1912873587"/>
+		<nd ref="1912873592"/>
+		<nd ref="1912873595"/>
+		<nd ref="66552202"/>
+		<nd ref="66569503"/>
+		<nd ref="66560739"/>
+		<nd ref="66551583"/>
+		<nd ref="66553407"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9092759">
+		<nd ref="67145741"/>
+		<nd ref="67150804"/>
+		<nd ref="67107984"/>
+		<nd ref="67127763"/>
+		<nd ref="67144824"/>
+		<nd ref="67112459"/>
+		<nd ref="67127612"/>
+		<nd ref="1598246811"/>
+		<nd ref="67142386"/>
+		<nd ref="67108664"/>
+		<nd ref="1598246775"/>
+		<nd ref="1598246774"/>
+		<nd ref="67117889"/>
+		<nd ref="1598246771"/>
+		<nd ref="1598246767"/>
+		<nd ref="1598246763"/>
+		<nd ref="1598246738"/>
+		<nd ref="67125861"/>
+		<nd ref="67143894"/>
+		<nd ref="67146570"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="184"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+	</way>
+<way id="9092826">
+		<nd ref="67105703"/>
+		<nd ref="67125961"/>
+		<nd ref="67107984"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="184"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+	</way>
+<way id="9119263">
+		<nd ref="67432505"/>
+		<nd ref="9002269044"/>
+		<nd ref="67337279"/>
+		<nd ref="9002269045"/>
+		<nd ref="67303730"/>
+		<nd ref="9002269046"/>
+		<nd ref="9002269047"/>
+		<nd ref="67351449"/>
+		<nd ref="9002269048"/>
+		<nd ref="67441582"/>
+		<nd ref="4352618487"/>
+		<nd ref="67501530"/>
+		<nd ref="9002269049"/>
+		<nd ref="4352618486"/>
+		<nd ref="67500932"/>
+		<nd ref="67450588"/>
+		<nd ref="67485164"/>
+		<nd ref="67431634"/>
+		<nd ref="67511514"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189652"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103051"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9123385">
+		<nd ref="67548115"/>
+		<nd ref="13859351622"/>
+		<nd ref="9476732446"/>
+		<nd ref="67456827"/>
+		<nd ref="67453388"/>
+		<nd ref="67566757"/>
+		<nd ref="67523446"/>
+		<nd ref="13588260480"/>
+		<nd ref="67443932"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="137881"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091627"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9124643">
+		<nd ref="67594254"/>
+		<nd ref="12657140554"/>
+		<nd ref="67482960"/>
+		<nd ref="5458396980"/>
+		<nd ref="12657140551"/>
+		<nd ref="67535574"/>
+		<nd ref="67436870"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137881"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091627"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9126608">
+		<nd ref="67436870"/>
+		<nd ref="67585281"/>
+		<nd ref="9323533919"/>
+		<nd ref="9323533920"/>
+		<nd ref="9323533921"/>
+		<nd ref="9323533922"/>
+		<nd ref="67580532"/>
+		<nd ref="9323533923"/>
+		<nd ref="9323533924"/>
+		<nd ref="67530624"/>
+		<nd ref="9323533925"/>
+		<nd ref="67471339"/>
+		<nd ref="67552212"/>
+		<nd ref="12657140592"/>
+		<nd ref="67548115"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137881"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091627"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9198446">
+		<nd ref="68551398"/>
+		<nd ref="68518113"/>
+		<nd ref="68595375"/>
+		<nd ref="68542855"/>
+		<nd ref="68462225"/>
+		<nd ref="68502446"/>
+		<nd ref="68513402"/>
+		<nd ref="68597676"/>
+		<nd ref="68569519"/>
+		<nd ref="68614138"/>
+		<nd ref="68605081"/>
+		<nd ref="68591994"/>
+		<nd ref="6572662620"/>
+		<nd ref="68534727"/>
+		<nd ref="68599516"/>
+		<nd ref="68578878"/>
+		<nd ref="68501067"/>
+		<nd ref="68548862"/>
+		<nd ref="68542755"/>
+		<nd ref="68549173"/>
+		<nd ref="68575077"/>
+		<nd ref="68587073"/>
+		<nd ref="68484280"/>
+		<nd ref="68570270"/>
+		<nd ref="68530361"/>
+		<nd ref="68594284"/>
+		<nd ref="68546506"/>
+		<nd ref="68581983"/>
+		<nd ref="68473433"/>
+		<nd ref="68475774"/>
+		<nd ref="68562969"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="138968"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091743"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9271732">
+		<nd ref="69544182"/>
+		<nd ref="9478425888"/>
+		<nd ref="9654732868"/>
+		<nd ref="69468515"/>
+		<nd ref="69514283"/>
+		<nd ref="69473724"/>
+		<nd ref="69504720"/>
+		<nd ref="69478898"/>
+		<nd ref="69482635"/>
+		<nd ref="69529999"/>
+		<nd ref="69472902"/>
+		<nd ref="69509304"/>
+		<nd ref="69520123"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173525"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9279803">
+		<nd ref="69675827"/>
+		<nd ref="69654389"/>
+		<nd ref="69667262"/>
+		<nd ref="69642431"/>
+		<nd ref="69651602"/>
+		<nd ref="69673666"/>
+		<nd ref="69677714"/>
+		<nd ref="69625555"/>
+		<nd ref="69681318"/>
+		<nd ref="13542839908"/>
+		<nd ref="69629110"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151823"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091915"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9332375">
+		<nd ref="70408037"/>
+		<nd ref="70455826"/>
+		<nd ref="70404228"/>
+		<nd ref="70422173"/>
+		<nd ref="6271631109"/>
+		<nd ref="70451442"/>
+		<nd ref="70407104"/>
+		<nd ref="70365025"/>
+		<nd ref="70397565"/>
+		<nd ref="70460370"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129471"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093525"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9332397">
+		<nd ref="70412772"/>
+		<nd ref="70404228"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="129471"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093525"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9343433">
+		<nd ref="70589517"/>
+		<nd ref="5777839924"/>
+		<nd ref="5777150471"/>
+		<nd ref="5777150465"/>
+		<nd ref="5777150466"/>
+		<nd ref="2560841637"/>
+		<nd ref="5777150467"/>
+		<nd ref="5777150468"/>
+		<nd ref="5777150469"/>
+		<nd ref="5777150470"/>
+		<nd ref="5777149132"/>
+		<nd ref="70592395"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Crescent Avenue"/>
+	</way>
+<way id="9350776">
+		<nd ref="70619447"/>
+		<nd ref="7566472746"/>
+		<nd ref="70608046"/>
+		<nd ref="11068834214"/>
+		<nd ref="70683899"/>
+		<nd ref="70630752"/>
+		<nd ref="70620706"/>
+		<nd ref="70707800"/>
+		<nd ref="70658192"/>
+		<nd ref="70634656"/>
+		<nd ref="70623394"/>
+		<nd ref="70713247"/>
+		<nd ref="70609143"/>
+		<nd ref="70715161"/>
+		<nd ref="70693683"/>
+		<nd ref="70676546"/>
+		<nd ref="7566449759"/>
+		<nd ref="70719418"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158731"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9366300">
+		<nd ref="70904744"/>
+		<nd ref="70874165"/>
+		<nd ref="70870420"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="231"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092117"/>
+	</way>
+<way id="9376825">
+		<nd ref="71101804"/>
+		<nd ref="9052253893"/>
+		<nd ref="71089890"/>
+		<nd ref="71113982"/>
+		<nd ref="71072071"/>
+		<nd ref="71093253"/>
+		<nd ref="71132536"/>
+		<nd ref="71058613"/>
+		<nd ref="71126044"/>
+		<nd ref="71128907"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="136353"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094414"/>
+		<tag k="width" v="4.3"/>
+	</way>
+<way id="9478866">
+		<nd ref="11015178407"/>
+		<nd ref="71980148"/>
+		<nd ref="72527750"/>
+		<nd ref="72510376"/>
+		<nd ref="72720349"/>
+		<nd ref="72190809"/>
+		<nd ref="72169632"/>
+		<nd ref="72170446"/>
+		<nd ref="72605784"/>
+		<nd ref="72416109"/>
+		<nd ref="71751709"/>
+		<nd ref="72023166"/>
+		<nd ref="72112993"/>
+		<nd ref="72555910"/>
+		<nd ref="72462661"/>
+		<nd ref="72021545"/>
+		<nd ref="71768933"/>
+		<nd ref="71759352"/>
+		<nd ref="72095595"/>
+		<nd ref="72750629"/>
+		<nd ref="71844245"/>
+		<nd ref="72604606"/>
+		<nd ref="71997581"/>
+		<nd ref="72688262"/>
+		<nd ref="72735042"/>
+		<nd ref="72510971"/>
+		<nd ref="72743434"/>
+		<nd ref="71783546"/>
+		<nd ref="71945929"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129262"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092227"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9479314">
+		<nd ref="72416173"/>
+		<nd ref="72491791"/>
+		<nd ref="72584543"/>
+		<nd ref="71747426"/>
+		<nd ref="72716246"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="239"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092227"/>
+	</way>
+<way id="9486484">
+		<nd ref="72827051"/>
+		<nd ref="9659614273"/>
+		<nd ref="72830192"/>
+		<nd ref="72850634"/>
+		<nd ref="72836114"/>
+		<nd ref="72795458"/>
+		<nd ref="72812435"/>
+		<nd ref="72820667"/>
+		<nd ref="7296700680"/>
+		<nd ref="7296755587"/>
+		<nd ref="72855809"/>
+		<nd ref="3491495441"/>
+		<nd ref="72821949"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9531412">
+		<nd ref="73560304"/>
+		<nd ref="2564495583"/>
+		<nd ref="7850376396"/>
+		<nd ref="2564495584"/>
+		<nd ref="73593034"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="massgis:way_id" v="132286"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9531490">
+		<nd ref="73577347"/>
+		<nd ref="73577289"/>
+		<nd ref="73583778"/>
+		<nd ref="73560937"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="169909"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9532071">
+		<nd ref="73567679"/>
+		<nd ref="73574642"/>
+		<nd ref="9871180458"/>
+		<nd ref="9871180459"/>
+		<nd ref="9871180460"/>
+		<nd ref="73566267"/>
+		<nd ref="12950232803"/>
+		<nd ref="73577347"/>
+		<nd ref="73561415"/>
+		<nd ref="73585517"/>
+		<nd ref="9871187069"/>
+		<nd ref="9871187070"/>
+		<nd ref="9871187071"/>
+		<nd ref="9871187072"/>
+		<nd ref="9871187073"/>
+		<nd ref="9871187074"/>
+		<nd ref="73560268"/>
+		<nd ref="9871187075"/>
+		<nd ref="9871187076"/>
+		<nd ref="73594732"/>
+		<nd ref="73557233"/>
+		<nd ref="73589905"/>
+		<nd ref="9871187077"/>
+		<nd ref="9871187078"/>
+		<nd ref="73560304"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132286"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9532365">
+		<nd ref="73577310"/>
+		<nd ref="9871210019"/>
+		<nd ref="9871210017"/>
+		<nd ref="9871020816"/>
+		<nd ref="9871210018"/>
+		<nd ref="9871020815"/>
+		<nd ref="73596263"/>
+		<nd ref="12477203288"/>
+		<nd ref="73567679"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107889"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9616556">
+		<nd ref="74942446"/>
+		<nd ref="74935656"/>
+		<nd ref="7571968144"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="262"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+	</way>
+<way id="9616871">
+		<nd ref="74924861"/>
+		<nd ref="74916830"/>
+		<nd ref="74946085"/>
+		<nd ref="74924875"/>
+		<nd ref="74934647"/>
+		<nd ref="74910927"/>
+		<nd ref="74939336"/>
+		<nd ref="74960377"/>
+		<nd ref="74936826"/>
+		<nd ref="5921498907"/>
+		<nd ref="5921498924"/>
+		<nd ref="74912562"/>
+		<nd ref="74928602"/>
+		<nd ref="74955368"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132224"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9625938">
+		<nd ref="75132159"/>
+		<nd ref="75116180"/>
+		<nd ref="75118479"/>
+		<nd ref="75050692"/>
+		<nd ref="75096993"/>
+		<nd ref="75035597"/>
+		<nd ref="75128054"/>
+		<nd ref="75131570"/>
+		<nd ref="75120944"/>
+		<nd ref="75099179"/>
+		<nd ref="75042700"/>
+		<nd ref="75110651"/>
+		<nd ref="75130576"/>
+		<nd ref="75110979"/>
+		<nd ref="75104791"/>
+		<nd ref="75114731"/>
+		<nd ref="75109699"/>
+		<nd ref="75124767"/>
+		<nd ref="75050909"/>
+		<nd ref="75129135"/>
+		<nd ref="75101713"/>
+		<nd ref="75127886"/>
+		<nd ref="75094680"/>
+		<nd ref="75103199"/>
+		<nd ref="75044648"/>
+		<nd ref="75055730"/>
+		<nd ref="75104178"/>
+		<nd ref="75113119"/>
+		<nd ref="75116765"/>
+		<nd ref="75117069"/>
+		<nd ref="75090967"/>
+		<nd ref="75114554"/>
+		<nd ref="75125495"/>
+		<nd ref="75127604"/>
+		<nd ref="75086714"/>
+		<nd ref="75126418"/>
+		<nd ref="75086095"/>
+		<nd ref="75088397"/>
+		<nd ref="75084885"/>
+		<nd ref="75127440"/>
+		<nd ref="75071271"/>
+		<nd ref="75101738"/>
+		<nd ref="75127258"/>
+		<nd ref="75093665"/>
+		<nd ref="75091635"/>
+		<nd ref="75076868"/>
+		<nd ref="75130461"/>
+		<nd ref="75113342"/>
+		<nd ref="75057530"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="149886"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="note" v="FIXME unreviewed oneway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093126"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="29988294">
+		<nd ref="330126592"/>
+		<nd ref="5120792782"/>
+		<nd ref="5120792785"/>
+		<nd ref="5120792798"/>
+		<nd ref="5120792800"/>
+		<nd ref="330134218"/>
+		<nd ref="330125203"/>
+		<nd ref="330134356"/>
+		<nd ref="5120792784"/>
+		<nd ref="5120792791"/>
+		<nd ref="330118580"/>
+		<nd ref="330130483"/>
+		<nd ref="5120792787"/>
+		<nd ref="330119806"/>
+		<nd ref="330131588"/>
+		<nd ref="330121073"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204632"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="146540287">
+		<nd ref="1598246537"/>
+		<nd ref="1598246527"/>
+		<nd ref="1598246519"/>
+		<nd ref="1598246494"/>
+		<nd ref="1598246486"/>
+		<tag k="highway" v="service"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="Bing"/>
+	</way>
+<way id="274475986">
+		<nd ref="61466945"/>
+		<nd ref="2256586589"/>
+		<nd ref="61467076"/>
+		<nd ref="61467059"/>
+		<nd ref="61339280"/>
+		<nd ref="61339278"/>
+		<nd ref="61339277"/>
+		<nd ref="61339290"/>
+		<nd ref="61339288"/>
+		<nd ref="2256586588"/>
+		<nd ref="6870821675"/>
+		<nd ref="61339286"/>
+		<nd ref="61339284"/>
+		<nd ref="61339299"/>
+		<nd ref="61339301"/>
+		<nd ref="2256586576"/>
+		<nd ref="61339305"/>
+		<nd ref="61347352"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="145895"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="370064508">
+		<nd ref="67017512"/>
+		<nd ref="67020619"/>
+		<nd ref="67030916"/>
+		<nd ref="67030913"/>
+		<nd ref="67011580"/>
+		<nd ref="67002120"/>
+		<nd ref="67024317"/>
+		<nd ref="67021412"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="foot" v="permissive"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="93"/>
+		<tag k="motor_vehicle" v="yes"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+	</way>
+<way id="561910716">
+		<nd ref="61359292"/>
+		<nd ref="5458466557"/>
+		<nd ref="61355999"/>
+		<nd ref="5972472234"/>
+		<nd ref="5972472219"/>
+		<nd ref="5972472239"/>
+		<nd ref="5972472231"/>
+		<nd ref="61355900"/>
+		<nd ref="5972472215"/>
+		<nd ref="5972472236"/>
+		<nd ref="5972472222"/>
+		<nd ref="5972472221"/>
+		<nd ref="61360775"/>
+		<nd ref="5972472235"/>
+		<nd ref="5972472216"/>
+		<nd ref="5458472581"/>
+		<nd ref="5972472228"/>
+		<nd ref="61359866"/>
+		<nd ref="7568355881"/>
+		<nd ref="61361320"/>
+		<nd ref="5458472577"/>
+		<nd ref="61358824"/>
+		<nd ref="5458472584"/>
+		<nd ref="5458472596"/>
+		<nd ref="5458473550"/>
+		<nd ref="61362051"/>
+		<nd ref="5458472592"/>
+		<nd ref="5458472588"/>
+		<nd ref="5458472587"/>
+		<nd ref="61356655"/>
+		<nd ref="5458473554"/>
+		<nd ref="5458472606"/>
+		<nd ref="61360778"/>
+		<nd ref="61358049"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:left" v="shared_lane"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121684"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="579171339">
+		<nd ref="73567679"/>
+		<nd ref="9871180454"/>
+		<nd ref="9871180457"/>
+		<nd ref="9871180456"/>
+		<nd ref="9871180455"/>
+		<nd ref="73569010"/>
+		<nd ref="9871174080"/>
+		<nd ref="9871137032"/>
+		<nd ref="9871137031"/>
+		<nd ref="9871137030"/>
+		<nd ref="73561813"/>
+		<nd ref="9871137029"/>
+		<nd ref="9871137028"/>
+		<nd ref="12477203289"/>
+		<nd ref="73553561"/>
+		<nd ref="9871137027"/>
+		<nd ref="9871137026"/>
+		<nd ref="9871137025"/>
+		<nd ref="9871137023"/>
+		<nd ref="9871137024"/>
+		<nd ref="12477203290"/>
+		<nd ref="73570092"/>
+		<nd ref="7680514608"/>
+		<nd ref="12477203291"/>
+		<nd ref="73590466"/>
+		<nd ref="9871135657"/>
+		<nd ref="9871135659"/>
+		<nd ref="9871135656"/>
+		<nd ref="9871135655"/>
+		<nd ref="73584636"/>
+		<nd ref="9871135654"/>
+		<nd ref="9871135653"/>
+		<nd ref="9871135652"/>
+		<nd ref="9871135651"/>
+		<nd ref="73568727"/>
+		<nd ref="9871154919"/>
+		<nd ref="9871154918"/>
+		<nd ref="9871154917"/>
+		<nd ref="9871013316"/>
+		<nd ref="73589932"/>
+		<nd ref="9871013315"/>
+		<nd ref="9871125077"/>
+		<nd ref="9871125076"/>
+		<nd ref="9871125075"/>
+		<nd ref="73558174"/>
+		<nd ref="9869443279"/>
+		<nd ref="7850781307"/>
+		<nd ref="9869443272"/>
+		<nd ref="9869443273"/>
+		<nd ref="9869443274"/>
+		<nd ref="9869443275"/>
+		<nd ref="73577936"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132286"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="692487988">
+		<nd ref="66954679"/>
+		<nd ref="6501134244"/>
+		<nd ref="6501134245"/>
+		<nd ref="6501134246"/>
+		<nd ref="6501134247"/>
+		<nd ref="6501134248"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Crescent Avenue"/>
+	</way>
+<way id="806970238">
+		<nd ref="71074183"/>
+		<nd ref="71064261"/>
+		<nd ref="71068850"/>
+		<nd ref="71140264"/>
+		<nd ref="71098091"/>
+		<nd ref="71063994"/>
+		<nd ref="71119122"/>
+		<nd ref="71120405"/>
+		<nd ref="71102810"/>
+		<nd ref="71133807"/>
+		<nd ref="71075041"/>
+		<nd ref="71088312"/>
+		<nd ref="71142023"/>
+		<nd ref="71091204"/>
+		<nd ref="71064589"/>
+		<nd ref="71084847"/>
+		<nd ref="71053856"/>
+		<nd ref="71100315"/>
+		<nd ref="71144031"/>
+		<nd ref="71127600"/>
+		<nd ref="71049798"/>
+		<nd ref="71049596"/>
+		<nd ref="71101804"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="136353"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094414"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="4.3"/>
+	</way>
+<way id="809886840">
+		<nd ref="7571968143"/>
+		<nd ref="74924861"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="262"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+	</way>
+<way id="1076440317">
+		<nd ref="73560937"/>
+		<nd ref="9871177901"/>
+		<nd ref="9871210021"/>
+		<nd ref="9871210022"/>
+		<nd ref="12950232799"/>
+		<nd ref="73577310"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="169909"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+	</way>
+<way id="1076440318">
+		<nd ref="9871210029"/>
+		<nd ref="9871210028"/>
+		<nd ref="9871210020"/>
+		<nd ref="9871210027"/>
+		<nd ref="9871210026"/>
+		<nd ref="9871210025"/>
+		<nd ref="9871210024"/>
+		<nd ref="9871210023"/>
+		<nd ref="73560937"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="169909"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+	</way>
+<way id="1231942863">
+		<nd ref="67007193"/>
+		<nd ref="67021412"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="foot" v="permissive"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="93"/>
+		<tag k="motor_vehicle" v="yes"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+	</way>
+<way id="1231942864">
+		<nd ref="67014965"/>
+		<nd ref="67007327"/>
+		<nd ref="67023135"/>
+		<nd ref="67009166"/>
+		<nd ref="66999703"/>
+		<nd ref="67007193"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="foot" v="permissive"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="93"/>
+		<tag k="motor_vehicle" v="yes"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+	</way>
+<way id="1232249792">
+		<nd ref="66569144"/>
+		<nd ref="66558759"/>
+		<nd ref="66556077"/>
+		<nd ref="66569440"/>
+		<nd ref="66579072"/>
+		<nd ref="66580081"/>
+		<nd ref="66576598"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="178"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091015"/>
+	</way>
+<way id="1232815095">
+		<nd ref="67146570"/>
+		<nd ref="67130216"/>
+		<nd ref="67107755"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="184"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+	</way>
+<way id="1232815096">
+		<nd ref="67105094"/>
+		<nd ref="67106862"/>
+		<nd ref="67146570"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="184"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+	</way>
+<way id="1232815097">
+		<nd ref="67151091"/>
+		<nd ref="67143582"/>
+		<nd ref="67107755"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="184"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+	</way>
+<way id="1232815129">
+		<nd ref="67104207"/>
+		<nd ref="1598246625"/>
+		<nd ref="67109534"/>
+		<nd ref="67105356"/>
+		<nd ref="67151091"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="184"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+	</way>
+<way id="1232815130">
+		<nd ref="67143381"/>
+		<nd ref="1598246614"/>
+		<nd ref="67119451"/>
+		<nd ref="67146700"/>
+		<nd ref="67115077"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="184"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+	</way>
+<way id="1232815131">
+		<nd ref="67115077"/>
+		<nd ref="1598246617"/>
+		<nd ref="67125336"/>
+		<nd ref="1598246628"/>
+		<nd ref="67104207"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="184"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+	</way>
+<way id="1232815132">
+		<nd ref="67143381"/>
+		<nd ref="1598246610"/>
+		<nd ref="1598246585"/>
+		<nd ref="1598246574"/>
+		<nd ref="1598246537"/>
+		<tag k="highway" v="service"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="Bing"/>
+	</way>
+<way id="1234453282">
+		<nd ref="61326199"/>
+		<nd ref="61326243"/>
+		<nd ref="61326245"/>
+		<nd ref="12044108796"/>
+		<nd ref="12044108795"/>
+		<nd ref="61326249"/>
+		<nd ref="61326247"/>
+		<nd ref="61326251"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="highway" v="path"/>
+		<tag k="massgis:way_id" v="49"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+	</way>
+<way id="1247887333">
+		<nd ref="72817738"/>
+		<nd ref="72803185"/>
+		<nd ref="72847682"/>
+		<nd ref="72824782"/>
+		<nd ref="11603186037"/>
+		<nd ref="72849667"/>
+		<nd ref="72825839"/>
+		<nd ref="72797449"/>
+		<nd ref="72829173"/>
+		<nd ref="72796459"/>
+		<nd ref="72799269"/>
+		<tag k="highway" v="service"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1476409718">
+		<nd ref="61358049"/>
+		<nd ref="5458473556"/>
+		<nd ref="7679407886"/>
+		<nd ref="61362066"/>
+		<nd ref="7679407898"/>
+		<nd ref="5458473561"/>
+		<nd ref="7851201636"/>
+		<nd ref="61357428"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:left" v="shared_lane"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121684"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1476434276">
+		<nd ref="73560304"/>
+		<nd ref="7850376393"/>
+		<nd ref="73557458"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132286"/>
+		<tag k="name" v="Crescent Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>

@@ -1,0 +1,2163 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615210">
+		<nd ref="61325975"/>
+		<nd ref="61325353"/>
+		<nd ref="61326310"/>
+		<nd ref="61319497"/>
+		<nd ref="61330607"/>
+		<nd ref="61324068"/>
+		<nd ref="61325574"/>
+		<nd ref="61333346"/>
+		<nd ref="61321822"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158221"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008144156"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8616604">
+		<nd ref="61338455"/>
+		<nd ref="13542402683"/>
+		<nd ref="74267911"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178963"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008160221"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8634937">
+		<nd ref="61405526"/>
+		<nd ref="11575073491"/>
+		<nd ref="61388409"/>
+		<nd ref="61441243"/>
+		<nd ref="61458933"/>
+		<nd ref="61402373"/>
+		<nd ref="61405364"/>
+		<nd ref="11575067785"/>
+		<nd ref="11575067786"/>
+		<nd ref="11575067787"/>
+		<nd ref="61460967"/>
+		<nd ref="11575073495"/>
+		<nd ref="11575073493"/>
+		<nd ref="12920074466"/>
+		<nd ref="11575067784"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196223"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151626"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8645320">
+		<nd ref="61456160"/>
+		<nd ref="7747803184"/>
+		<nd ref="6868062283"/>
+		<nd ref="61521654"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="166899"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="8.5"/>
+	</way>
+<way id="8645751">
+		<nd ref="61347868"/>
+		<nd ref="4957879574"/>
+		<nd ref="10012505573"/>
+		<nd ref="4957879580"/>
+		<nd ref="7803591048"/>
+		<nd ref="61347981"/>
+		<nd ref="4073799306"/>
+		<nd ref="61347974"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137008"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8647813">
+		<nd ref="61560051"/>
+		<nd ref="902922291"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="127375"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8649227">
+		<nd ref="61663053"/>
+		<nd ref="61665405"/>
+		<nd ref="61667013"/>
+		<nd ref="61658785"/>
+		<nd ref="61668275"/>
+		<nd ref="61666278"/>
+		<nd ref="61663075"/>
+		<nd ref="61667320"/>
+		<nd ref="61661026"/>
+		<nd ref="61665435"/>
+		<nd ref="61665525"/>
+		<nd ref="61668415"/>
+		<nd ref="61667062"/>
+		<nd ref="61661605"/>
+		<nd ref="61660870"/>
+		<nd ref="61665971"/>
+		<nd ref="61665252"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119674"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151745"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8655642">
+		<nd ref="61720226"/>
+		<nd ref="61721105"/>
+		<nd ref="61728600"/>
+		<nd ref="61724215"/>
+		<nd ref="61720518"/>
+		<nd ref="7298946102"/>
+		<nd ref="7298946107"/>
+		<nd ref="61724677"/>
+		<nd ref="61724592"/>
+		<nd ref="8113351702"/>
+		<nd ref="61726027"/>
+		<nd ref="61722014"/>
+		<nd ref="61720324"/>
+		<nd ref="9078749417"/>
+		<nd ref="61723176"/>
+		<nd ref="61720886"/>
+		<nd ref="61726175"/>
+		<nd ref="61719599"/>
+		<nd ref="7739115021"/>
+		<nd ref="61724884"/>
+		<nd ref="7739115009"/>
+		<nd ref="61720281"/>
+		<nd ref="6971095591"/>
+		<nd ref="61721544"/>
+		<nd ref="61720753"/>
+		<nd ref="8531248383"/>
+		<nd ref="61726638"/>
+		<nd ref="61720798"/>
+		<nd ref="61724559"/>
+		<nd ref="61721707"/>
+		<nd ref="61722365"/>
+		<nd ref="61721290"/>
+		<nd ref="6948310566"/>
+		<nd ref="61723030"/>
+		<nd ref="61720537"/>
+		<nd ref="7559106258"/>
+		<nd ref="61726396"/>
+		<nd ref="9052233159"/>
+		<nd ref="61720481"/>
+		<nd ref="61726358"/>
+		<nd ref="61726231"/>
+		<nd ref="61720426"/>
+		<nd ref="61721713"/>
+		<nd ref="61725590"/>
+		<nd ref="61725587"/>
+		<nd ref="61723007"/>
+		<nd ref="61722194"/>
+		<nd ref="7300275223"/>
+		<nd ref="61727089"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186272"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8655653">
+		<nd ref="61720226"/>
+		<nd ref="61720087"/>
+		<nd ref="61721979"/>
+		<nd ref="61722027"/>
+		<nd ref="8530949720"/>
+		<nd ref="7635398773"/>
+		<nd ref="7144930546"/>
+		<nd ref="61720259"/>
+		<nd ref="61726539"/>
+		<nd ref="61723737"/>
+		<nd ref="61726909"/>
+		<nd ref="7183708610"/>
+		<nd ref="61725792"/>
+		<nd ref="61721327"/>
+		<nd ref="61721174"/>
+		<nd ref="61727495"/>
+		<nd ref="61720100"/>
+		<nd ref="61722727"/>
+		<nd ref="61720113"/>
+		<nd ref="7035281901"/>
+		<nd ref="61725005"/>
+		<nd ref="61722039"/>
+		<nd ref="61726371"/>
+		<nd ref="61724807"/>
+		<nd ref="61727257"/>
+		<nd ref="61726695"/>
+		<nd ref="7079113400"/>
+		<nd ref="61722062"/>
+		<nd ref="61728347"/>
+		<nd ref="61727249"/>
+		<nd ref="61722394"/>
+		<nd ref="61721856"/>
+		<nd ref="61729137"/>
+		<nd ref="61728438"/>
+		<nd ref="7222229197"/>
+		<nd ref="9085348555"/>
+		<nd ref="61727118"/>
+		<nd ref="61720777"/>
+		<nd ref="61719630"/>
+		<nd ref="9053508168"/>
+		<nd ref="61723915"/>
+		<nd ref="61720466"/>
+		<nd ref="61721622"/>
+		<nd ref="61727439"/>
+		<nd ref="7260032471"/>
+		<nd ref="7028570232"/>
+		<nd ref="61721089"/>
+		<nd ref="7028570251"/>
+		<nd ref="7113976205"/>
+		<nd ref="61720318"/>
+		<nd ref="8448913059"/>
+		<nd ref="61727474"/>
+		<nd ref="61724690"/>
+		<nd ref="7145118872"/>
+		<nd ref="9047952312"/>
+		<nd ref="61721586"/>
+		<nd ref="9047952311"/>
+		<nd ref="9047952302"/>
+		<nd ref="7181500694"/>
+		<nd ref="61719759"/>
+		<nd ref="61726273"/>
+		<nd ref="61721843"/>
+		<nd ref="61720129"/>
+		<nd ref="61728794"/>
+		<nd ref="61724845"/>
+		<nd ref="61724696"/>
+		<nd ref="8531133383"/>
+		<nd ref="61727530"/>
+		<nd ref="9087840401"/>
+		<nd ref="61724516"/>
+		<nd ref="61727490"/>
+		<nd ref="61722704"/>
+		<nd ref="61722903"/>
+		<nd ref="61725958"/>
+		<nd ref="61724761"/>
+		<nd ref="61723573"/>
+		<nd ref="61726180"/>
+		<nd ref="9050651895"/>
+		<nd ref="9050651885"/>
+		<nd ref="61728302"/>
+		<nd ref="61720068"/>
+		<nd ref="61721621"/>
+		<nd ref="9050651869"/>
+		<nd ref="61726158"/>
+		<nd ref="61721853"/>
+		<nd ref="61725905"/>
+		<nd ref="61719975"/>
+		<nd ref="61729116"/>
+		<nd ref="61726452"/>
+		<nd ref="61726434"/>
+		<nd ref="61722598"/>
+		<nd ref="61728848"/>
+		<nd ref="61719868"/>
+		<nd ref="61728338"/>
+		<nd ref="61719773"/>
+		<nd ref="61728546"/>
+		<nd ref="7054153239"/>
+		<nd ref="61727255"/>
+		<nd ref="7054153242"/>
+		<nd ref="7054153247"/>
+		<nd ref="61721123"/>
+		<nd ref="61723006"/>
+		<nd ref="61728032"/>
+		<nd ref="61719831"/>
+		<nd ref="61725309"/>
+		<nd ref="7190322947"/>
+		<nd ref="61721094"/>
+		<nd ref="9079331884"/>
+		<nd ref="61728776"/>
+		<nd ref="61720377"/>
+		<nd ref="61724418"/>
+		<nd ref="61727455"/>
+		<nd ref="61720524"/>
+		<nd ref="61727486"/>
+		<nd ref="61728738"/>
+		<nd ref="61723814"/>
+		<nd ref="61725972"/>
+		<nd ref="7185944654"/>
+		<nd ref="7168113883"/>
+		<nd ref="61719886"/>
+		<nd ref="61727484"/>
+		<nd ref="61725625"/>
+		<nd ref="61726933"/>
+		<nd ref="61723409"/>
+		<nd ref="9079331882"/>
+		<nd ref="7144582151"/>
+		<nd ref="9079331886"/>
+		<nd ref="61727913"/>
+		<nd ref="61724873"/>
+		<nd ref="61728459"/>
+		<nd ref="61723820"/>
+		<nd ref="8530995937"/>
+		<nd ref="61728400"/>
+		<nd ref="8530995947"/>
+		<nd ref="61723546"/>
+		<nd ref="61726017"/>
+		<nd ref="61727370"/>
+		<nd ref="61725808"/>
+		<nd ref="61721628"/>
+		<nd ref="61722036"/>
+		<nd ref="61720718"/>
+		<nd ref="61727893"/>
+		<nd ref="7168108788"/>
+		<nd ref="61728469"/>
+		<nd ref="7192364663"/>
+		<nd ref="61728421"/>
+		<nd ref="61722449"/>
+		<nd ref="61723840"/>
+		<nd ref="61722006"/>
+		<nd ref="61722136"/>
+		<nd ref="61729152"/>
+		<nd ref="61726307"/>
+		<nd ref="9055591601"/>
+		<nd ref="7168108805"/>
+		<nd ref="61719679"/>
+		<nd ref="61722169"/>
+		<nd ref="61719590"/>
+		<nd ref="61722627"/>
+		<nd ref="61722028"/>
+		<nd ref="61727374"/>
+		<nd ref="61728905"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186272"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8658663">
+		<nd ref="61775942"/>
+		<nd ref="61771177"/>
+		<nd ref="2025943022"/>
+		<nd ref="61772938"/>
+		<nd ref="11810600362"/>
+		<nd ref="61769809"/>
+		<nd ref="61778106"/>
+		<nd ref="2025943024"/>
+		<nd ref="11800686651"/>
+		<nd ref="61777858"/>
+		<nd ref="61767241"/>
+		<nd ref="11800686652"/>
+		<nd ref="2025943025"/>
+		<nd ref="2025943026"/>
+		<nd ref="61783853"/>
+		<nd ref="61783083"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151906"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="8696294">
+		<nd ref="62125382"/>
+		<nd ref="62160765"/>
+		<nd ref="62140069"/>
+		<nd ref="62127312"/>
+		<nd ref="62121085"/>
+		<nd ref="62159501"/>
+		<nd ref="2457169653"/>
+		<nd ref="2457169654"/>
+		<nd ref="2457169655"/>
+		<nd ref="62125562"/>
+		<nd ref="62126328"/>
+		<nd ref="62163973"/>
+		<nd ref="62145209"/>
+		<nd ref="62142533"/>
+		<nd ref="62139018"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Taylor Street"/>
+	</way>
+<way id="8742670">
+		<nd ref="62657254"/>
+		<nd ref="7419158461"/>
+		<nd ref="7419158462"/>
+		<nd ref="62661380"/>
+		<nd ref="62682505"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="198723"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085049"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8768622">
+		<nd ref="62990663"/>
+		<nd ref="13569020619"/>
+		<nd ref="63016333"/>
+		<nd ref="63000607"/>
+		<nd ref="63001323"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="117637"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085127"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8877819">
+		<nd ref="64701435"/>
+		<nd ref="64687154"/>
+		<nd ref="64693437"/>
+		<nd ref="64687757"/>
+		<nd ref="14331052886"/>
+		<nd ref="64687304"/>
+		<nd ref="5472498247"/>
+		<nd ref="64694899"/>
+		<nd ref="64702891"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8877822">
+		<nd ref="64688212"/>
+		<nd ref="64698634"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8878006">
+		<nd ref="64708590"/>
+		<nd ref="64703818"/>
+		<nd ref="2129736832"/>
+		<nd ref="64692669"/>
+		<nd ref="5413105373"/>
+		<nd ref="64693934"/>
+		<nd ref="64698830"/>
+		<nd ref="6877965432"/>
+		<nd ref="64705352"/>
+		<nd ref="64700926"/>
+		<nd ref="64707777"/>
+		<nd ref="64692629"/>
+		<nd ref="64692012"/>
+		<nd ref="64705106"/>
+		<nd ref="64701948"/>
+		<nd ref="64702232"/>
+		<nd ref="64704735"/>
+		<nd ref="64687507"/>
+		<nd ref="64685157"/>
+		<nd ref="7568941343"/>
+		<nd ref="64695908"/>
+		<nd ref="8212468055"/>
+		<nd ref="6877965433"/>
+		<nd ref="64710524"/>
+		<nd ref="64684971"/>
+		<nd ref="6765698463"/>
+		<nd ref="64700933"/>
+		<nd ref="64704812"/>
+		<nd ref="7260048184"/>
+		<nd ref="7260065292"/>
+		<nd ref="64706545"/>
+		<nd ref="7536716309"/>
+		<nd ref="64705482"/>
+		<nd ref="64704887"/>
+		<nd ref="64697314"/>
+		<nd ref="64685975"/>
+		<nd ref="64701649"/>
+		<nd ref="12053707655"/>
+		<nd ref="64703693"/>
+		<nd ref="64696710"/>
+		<nd ref="64696484"/>
+		<nd ref="7908644146"/>
+		<nd ref="7908644153"/>
+		<nd ref="64686599"/>
+		<nd ref="3293916098"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8878097">
+		<nd ref="64698634"/>
+		<nd ref="64686939"/>
+		<nd ref="64694588"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8878120">
+		<nd ref="64706746"/>
+		<nd ref="64697211"/>
+		<nd ref="64708364"/>
+		<nd ref="64699885"/>
+		<nd ref="7210757288"/>
+		<nd ref="6756649539"/>
+		<nd ref="64687096"/>
+		<nd ref="64701738"/>
+		<nd ref="64706142"/>
+		<nd ref="6756649543"/>
+		<nd ref="64687483"/>
+		<nd ref="64688119"/>
+		<nd ref="6756649551"/>
+		<nd ref="64700121"/>
+		<nd ref="64697205"/>
+		<nd ref="8213449405"/>
+		<nd ref="64695120"/>
+		<nd ref="64710871"/>
+		<nd ref="64709167"/>
+		<nd ref="64693972"/>
+		<nd ref="64688444"/>
+		<nd ref="64688961"/>
+		<nd ref="64701134"/>
+		<nd ref="64698558"/>
+		<nd ref="64695612"/>
+		<nd ref="64685095"/>
+		<nd ref="5472498244"/>
+		<nd ref="64691838"/>
+		<nd ref="64697522"/>
+		<nd ref="64701435"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8878325">
+		<nd ref="64687824"/>
+		<nd ref="64697717"/>
+		<nd ref="5413105299"/>
+		<nd ref="64708610"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8881466">
+		<nd ref="64790322"/>
+		<nd ref="5640057561"/>
+		<nd ref="5640057562"/>
+		<nd ref="64780050"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="184075"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100845"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8884427">
+		<nd ref="64812087"/>
+		<nd ref="64802369"/>
+		<nd ref="64773160"/>
+		<nd ref="64745828"/>
+		<nd ref="64737526"/>
+		<nd ref="64780340"/>
+		<nd ref="64795632"/>
+		<nd ref="64753759"/>
+		<nd ref="64807581"/>
+		<nd ref="64803056"/>
+		<nd ref="64751634"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117960"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102359"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8922449">
+		<nd ref="65362842"/>
+		<nd ref="65369959"/>
+		<nd ref="65360121"/>
+		<nd ref="65337556"/>
+		<nd ref="65338114"/>
+		<nd ref="65334272"/>
+		<nd ref="67002675"/>
+		<nd ref="65346473"/>
+		<nd ref="65362311"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175528"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8988288">
+		<nd ref="65699281"/>
+		<nd ref="65704545"/>
+		<nd ref="8810873401"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="168454"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102548"/>
+		<tag k="surface" v="compacted"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8996578">
+		<nd ref="65914140"/>
+		<nd ref="10649551422"/>
+		<nd ref="65894701"/>
+		<nd ref="65774565"/>
+		<nd ref="65833149"/>
+		<nd ref="65772117"/>
+		<nd ref="65851990"/>
+		<nd ref="65881588"/>
+		<nd ref="65900369"/>
+		<nd ref="65793811"/>
+		<nd ref="65857166"/>
+		<nd ref="65867699"/>
+		<nd ref="8503657492"/>
+		<nd ref="65916969"/>
+		<nd ref="65861796"/>
+		<nd ref="65857844"/>
+		<nd ref="65827153"/>
+		<nd ref="65912705"/>
+		<nd ref="65799335"/>
+		<nd ref="65790704"/>
+		<nd ref="65883213"/>
+		<nd ref="65901125"/>
+		<nd ref="65870796"/>
+		<nd ref="65792846"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122689"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102755"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9005900">
+		<nd ref="66073770"/>
+		<nd ref="11404293505"/>
+		<nd ref="11404293524"/>
+		<nd ref="11404293523"/>
+		<nd ref="65959047"/>
+		<nd ref="11404293536"/>
+		<nd ref="66071181"/>
+		<nd ref="11404293539"/>
+		<nd ref="11404293538"/>
+		<nd ref="65939142"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="179264"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102630"/>
+		<tag k="width" v="4.6"/>
+	</way>
+<way id="9013276">
+		<nd ref="66093823"/>
+		<nd ref="66123170"/>
+		<nd ref="66156650"/>
+		<nd ref="66151465"/>
+		<nd ref="66106077"/>
+		<nd ref="66160101"/>
+		<nd ref="66151981"/>
+		<nd ref="66125916"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151854"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9013278">
+		<nd ref="66131080"/>
+		<nd ref="66093823"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151854"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9037877">
+		<nd ref="66480956"/>
+		<nd ref="12554611678"/>
+		<nd ref="66447549"/>
+		<nd ref="66428452"/>
+		<nd ref="12554611677"/>
+		<nd ref="66447540"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="140938"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9044671">
+		<nd ref="66559795"/>
+		<nd ref="3907385093"/>
+		<nd ref="66575613"/>
+		<nd ref="3907385096"/>
+		<nd ref="66573916"/>
+		<nd ref="66554552"/>
+		<nd ref="66576487"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Taylor Street"/>
+	</way>
+<way id="9057888">
+		<nd ref="66697494"/>
+		<nd ref="66767423"/>
+		<nd ref="11999160454"/>
+		<nd ref="66708819"/>
+		<nd ref="11999160453"/>
+		<nd ref="8002183701"/>
+		<nd ref="66616884"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196827"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100647"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9070451">
+		<nd ref="66858388"/>
+		<nd ref="66820658"/>
+		<nd ref="66824928"/>
+		<nd ref="66833426"/>
+		<nd ref="66796850"/>
+		<nd ref="66795422"/>
+		<nd ref="66807978"/>
+		<nd ref="66783634"/>
+		<nd ref="66789507"/>
+		<nd ref="66818553"/>
+		<nd ref="66892328"/>
+		<nd ref="66781066"/>
+		<nd ref="66870828"/>
+		<nd ref="66854300"/>
+		<nd ref="66888403"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183539"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+	</way>
+<way id="9080837">
+		<nd ref="67029287"/>
+		<nd ref="67019372"/>
+		<nd ref="67015257"/>
+		<nd ref="65362842"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="197552"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9100691">
+		<nd ref="67175448"/>
+		<nd ref="67184002"/>
+		<nd ref="11806153160"/>
+		<nd ref="11806081848"/>
+		<nd ref="11806081849"/>
+		<nd ref="67177508"/>
+		<nd ref="11806081847"/>
+		<nd ref="11806081846"/>
+		<nd ref="11806081845"/>
+		<nd ref="67217718"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="205884"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091212"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9184823">
+		<nd ref="68314443"/>
+		<nd ref="3883015622"/>
+		<nd ref="68327646"/>
+		<nd ref="68306127"/>
+		<nd ref="3883015620"/>
+		<nd ref="68348486"/>
+		<nd ref="3883015623"/>
+		<nd ref="3883015609"/>
+		<nd ref="68309164"/>
+		<nd ref="68323505"/>
+		<nd ref="68355425"/>
+		<nd ref="3882998292"/>
+		<nd ref="3882998283"/>
+		<nd ref="3882998295"/>
+		<nd ref="3882998268"/>
+		<nd ref="68357419"/>
+		<nd ref="68354951"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207218"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091501"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="9184909">
+		<nd ref="2695672100"/>
+		<nd ref="8711267916"/>
+		<nd ref="8711267915"/>
+		<nd ref="8711286817"/>
+		<nd ref="2695672099"/>
+		<nd ref="8711286818"/>
+		<nd ref="68343839"/>
+		<nd ref="11590176870"/>
+		<nd ref="11590176873"/>
+		<nd ref="11590176872"/>
+		<nd ref="11590176871"/>
+		<nd ref="11590176874"/>
+		<nd ref="68314989"/>
+		<nd ref="8711286820"/>
+		<nd ref="8711286819"/>
+		<nd ref="8711286821"/>
+		<nd ref="8711286827"/>
+		<nd ref="8711286822"/>
+		<nd ref="8711286823"/>
+		<nd ref="8711286828"/>
+		<nd ref="8490405357"/>
+		<nd ref="8711286824"/>
+		<nd ref="8711286830"/>
+		<nd ref="8490405358"/>
+		<nd ref="8711286829"/>
+		<nd ref="8711286826"/>
+		<nd ref="68313473"/>
+		<nd ref="68351819"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="207218"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091501"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9199142">
+		<nd ref="68596077"/>
+		<nd ref="68472408"/>
+		<nd ref="68593330"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="163937"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091743"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9224779">
+		<nd ref="68889400"/>
+		<nd ref="68842145"/>
+		<nd ref="68871270"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="196180"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091810"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9236147">
+		<nd ref="68902250"/>
+		<nd ref="68975281"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118401"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9236549">
+		<nd ref="69007961"/>
+		<nd ref="14316170352"/>
+		<nd ref="68902250"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="118401"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="3.0"/>
+	</way>
+<way id="9252127">
+		<nd ref="69215871"/>
+		<nd ref="9848759947"/>
+		<nd ref="13264188344"/>
+		<nd ref="69276147"/>
+		<nd ref="13264188346"/>
+		<nd ref="9848759948"/>
+		<nd ref="11965931141"/>
+		<nd ref="69255875"/>
+		<nd ref="12077893272"/>
+		<nd ref="6789384535"/>
+		<nd ref="6789049551"/>
+		<nd ref="9246795863"/>
+		<nd ref="69301531"/>
+		<nd ref="9246795865"/>
+		<nd ref="8620744620"/>
+		<nd ref="5458475531"/>
+		<nd ref="8620704313"/>
+		<nd ref="13398032218"/>
+		<nd ref="8620704304"/>
+		<nd ref="8620704306"/>
+		<nd ref="6789380486"/>
+		<nd ref="69300208"/>
+		<nd ref="6789340084"/>
+		<nd ref="9848759949"/>
+		<nd ref="11587146726"/>
+		<nd ref="69238432"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="111533"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094125"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9317325">
+		<nd ref="70253002"/>
+		<nd ref="12543045835"/>
+		<nd ref="6997542074"/>
+		<nd ref="6997542066"/>
+		<nd ref="12543045841"/>
+		<nd ref="12543045877"/>
+		<nd ref="6993876799"/>
+		<nd ref="12543045836"/>
+		<nd ref="2642846946"/>
+		<nd ref="70242701"/>
+		<nd ref="70209597"/>
+		<nd ref="12543045848"/>
+		<nd ref="12543045849"/>
+		<nd ref="2403004252"/>
+		<nd ref="12543045850"/>
+		<nd ref="12543045851"/>
+		<nd ref="12543045879"/>
+		<nd ref="70224248"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="149998"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9321535">
+		<nd ref="70115787"/>
+		<nd ref="70110696"/>
+		<nd ref="70054357"/>
+		<nd ref="70025287"/>
+		<nd ref="70050951"/>
+		<nd ref="70179012"/>
+		<nd ref="69994007"/>
+		<nd ref="70277435"/>
+		<nd ref="70111843"/>
+		<nd ref="70082050"/>
+		<nd ref="70018174"/>
+		<nd ref="7146091843"/>
+		<nd ref="70197368"/>
+		<nd ref="70122766"/>
+		<nd ref="69965299"/>
+		<nd ref="70311048"/>
+		<nd ref="70293249"/>
+		<nd ref="7146091836"/>
+		<nd ref="9048099891"/>
+		<nd ref="70092431"/>
+		<nd ref="70256022"/>
+		<nd ref="9070628664"/>
+		<nd ref="70025272"/>
+		<nd ref="69953733"/>
+		<nd ref="70259629"/>
+		<nd ref="70281859"/>
+		<nd ref="2806838732"/>
+		<nd ref="69994932"/>
+		<nd ref="70072345"/>
+		<nd ref="70286816"/>
+		<nd ref="70183227"/>
+		<nd ref="70225481"/>
+		<nd ref="70048914"/>
+		<nd ref="70196618"/>
+		<nd ref="69956133"/>
+		<nd ref="70298632"/>
+		<nd ref="9050764924"/>
+		<nd ref="70216210"/>
+		<nd ref="70203416"/>
+		<nd ref="70142612"/>
+		<nd ref="70300503"/>
+		<nd ref="70310098"/>
+		<nd ref="70209518"/>
+		<nd ref="70273238"/>
+		<nd ref="70097746"/>
+		<nd ref="70208813"/>
+		<nd ref="9076513743"/>
+		<nd ref="70106312"/>
+		<nd ref="70110930"/>
+		<nd ref="9076513746"/>
+		<nd ref="70260284"/>
+		<nd ref="70286223"/>
+		<nd ref="70153994"/>
+		<nd ref="8320895385"/>
+		<nd ref="70117641"/>
+		<nd ref="70064856"/>
+		<nd ref="69956668"/>
+		<nd ref="69981924"/>
+		<nd ref="70142601"/>
+		<nd ref="70015871"/>
+		<nd ref="69997520"/>
+		<nd ref="8320564261"/>
+		<nd ref="13886796737"/>
+		<nd ref="70042805"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166191"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9323447">
+		<nd ref="70198170"/>
+		<nd ref="70109194"/>
+		<nd ref="13148065592"/>
+		<nd ref="70164712"/>
+		<nd ref="10293493756"/>
+		<nd ref="70034724"/>
+		<nd ref="70302577"/>
+		<nd ref="70118017"/>
+		<nd ref="69998421"/>
+		<nd ref="7079827239"/>
+		<nd ref="70186341"/>
+		<nd ref="70093945"/>
+		<nd ref="7079827238"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="166191"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="3.4"/>
+	</way>
+<way id="9341685">
+		<nd ref="70470455"/>
+		<nd ref="70475120"/>
+		<nd ref="7440185057"/>
+		<nd ref="70563708"/>
+		<nd ref="7440185047"/>
+		<nd ref="5461916462"/>
+		<nd ref="70558628"/>
+		<nd ref="70473865"/>
+		<nd ref="70562174"/>
+		<nd ref="5461916465"/>
+		<nd ref="70529169"/>
+		<nd ref="70481472"/>
+		<nd ref="70560470"/>
+		<nd ref="70568070"/>
+		<nd ref="70495051"/>
+		<nd ref="70498800"/>
+		<nd ref="70559686"/>
+		<nd ref="70544615"/>
+		<nd ref="70581325"/>
+		<nd ref="70582258"/>
+		<nd ref="70568390"/>
+		<nd ref="70540217"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196900"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9367158">
+		<nd ref="70859313"/>
+		<nd ref="70909246"/>
+		<nd ref="70964777"/>
+		<nd ref="70949477"/>
+		<nd ref="70901212"/>
+		<nd ref="70861847"/>
+		<nd ref="70958600"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="201531"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092117"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9367276">
+		<nd ref="65792846"/>
+		<nd ref="6774240565"/>
+		<nd ref="70882269"/>
+		<nd ref="70886311"/>
+		<nd ref="8707090825"/>
+		<nd ref="70887233"/>
+		<nd ref="70863610"/>
+		<nd ref="70844144"/>
+		<nd ref="70879526"/>
+		<nd ref="70896963"/>
+		<nd ref="70919005"/>
+		<nd ref="5479425691"/>
+		<nd ref="70897086"/>
+		<nd ref="70900906"/>
+		<nd ref="70862885"/>
+		<nd ref="70866514"/>
+		<nd ref="70902907"/>
+		<nd ref="70961271"/>
+		<nd ref="70881022"/>
+		<nd ref="70963350"/>
+		<nd ref="70849877"/>
+		<nd ref="70869482"/>
+		<nd ref="70889805"/>
+		<nd ref="70958600"/>
+		<nd ref="70866430"/>
+		<nd ref="70968684"/>
+		<nd ref="70859100"/>
+		<nd ref="70914519"/>
+		<nd ref="70929790"/>
+		<nd ref="70873931"/>
+		<nd ref="70892966"/>
+		<nd ref="70881080"/>
+		<nd ref="70948988"/>
+		<nd ref="6773973824"/>
+		<nd ref="70872354"/>
+		<nd ref="70954836"/>
+		<nd ref="70897864"/>
+		<nd ref="70920073"/>
+		<nd ref="70856736"/>
+		<nd ref="70923877"/>
+		<nd ref="70962908"/>
+		<nd ref="70898175"/>
+		<nd ref="70880524"/>
+		<nd ref="70919802"/>
+		<nd ref="70877769"/>
+		<nd ref="70943534"/>
+		<nd ref="70952982"/>
+		<nd ref="70843594"/>
+		<nd ref="70966052"/>
+		<nd ref="70947107"/>
+		<nd ref="70939753"/>
+		<nd ref="70846067"/>
+		<nd ref="10649551420"/>
+		<nd ref="70937484"/>
+		<nd ref="10649551421"/>
+		<nd ref="70956467"/>
+		<nd ref="70970980"/>
+		<nd ref="70937231"/>
+		<nd ref="70923821"/>
+		<nd ref="70889775"/>
+		<nd ref="70860599"/>
+		<nd ref="70914661"/>
+		<nd ref="70926156"/>
+		<nd ref="70908771"/>
+		<nd ref="70963743"/>
+		<nd ref="70941031"/>
+		<nd ref="70956103"/>
+		<nd ref="70963981"/>
+		<nd ref="70864798"/>
+		<nd ref="70916301"/>
+		<nd ref="70878094"/>
+		<nd ref="70933893"/>
+		<nd ref="70951236"/>
+		<nd ref="8212953952"/>
+		<nd ref="70879334"/>
+		<nd ref="70856277"/>
+		<nd ref="70937594"/>
+		<nd ref="8212953962"/>
+		<nd ref="70891215"/>
+		<nd ref="70840777"/>
+		<nd ref="70867017"/>
+		<nd ref="70950821"/>
+		<nd ref="70856389"/>
+		<nd ref="70943338"/>
+		<nd ref="70893898"/>
+		<nd ref="70893908"/>
+		<nd ref="70928644"/>
+		<nd ref="70902051"/>
+		<nd ref="70890901"/>
+		<nd ref="70845943"/>
+		<nd ref="70948456"/>
+		<nd ref="70959476"/>
+		<nd ref="70861541"/>
+		<nd ref="70950842"/>
+		<nd ref="70861999"/>
+		<nd ref="70899988"/>
+		<nd ref="70899405"/>
+		<nd ref="6756031957"/>
+		<nd ref="70872180"/>
+		<nd ref="70869359"/>
+		<nd ref="70913337"/>
+		<nd ref="70869821"/>
+		<nd ref="70931127"/>
+		<nd ref="70941859"/>
+		<nd ref="70872507"/>
+		<nd ref="70864679"/>
+		<nd ref="70910361"/>
+		<nd ref="70870482"/>
+		<nd ref="70964666"/>
+		<nd ref="70874999"/>
+		<nd ref="70855541"/>
+		<nd ref="6907970597"/>
+		<nd ref="70887263"/>
+		<nd ref="70929632"/>
+		<nd ref="70908670"/>
+		<nd ref="70881833"/>
+		<nd ref="70929745"/>
+		<nd ref="70858792"/>
+		<nd ref="8251125290"/>
+		<nd ref="70943319"/>
+		<nd ref="9078538654"/>
+		<nd ref="70854293"/>
+		<nd ref="6866423297"/>
+		<nd ref="70869083"/>
+		<nd ref="70919870"/>
+		<nd ref="70862410"/>
+		<nd ref="70950497"/>
+		<nd ref="70869283"/>
+		<nd ref="70857170"/>
+		<nd ref="70880946"/>
+		<nd ref="70901977"/>
+		<nd ref="70860501"/>
+		<nd ref="70839877"/>
+		<nd ref="70858808"/>
+		<nd ref="70959306"/>
+		<nd ref="6757076666"/>
+		<nd ref="70872980"/>
+		<nd ref="70964671"/>
+		<nd ref="70941348"/>
+		<nd ref="7078953716"/>
+		<nd ref="70845102"/>
+		<nd ref="70928454"/>
+		<nd ref="70927680"/>
+		<nd ref="70879072"/>
+		<nd ref="70851023"/>
+		<nd ref="70904194"/>
+		<nd ref="70850738"/>
+		<nd ref="70930751"/>
+		<nd ref="70904274"/>
+		<nd ref="70913979"/>
+		<nd ref="70945749"/>
+		<nd ref="70846229"/>
+		<nd ref="70914061"/>
+		<nd ref="70910666"/>
+		<nd ref="70934021"/>
+		<nd ref="70967850"/>
+		<nd ref="70889797"/>
+		<nd ref="70866255"/>
+		<nd ref="70889460"/>
+		<nd ref="7279709581"/>
+		<nd ref="70885589"/>
+		<nd ref="70943608"/>
+		<nd ref="70847197"/>
+		<nd ref="70952839"/>
+		<nd ref="70930285"/>
+		<nd ref="8226039773"/>
+		<nd ref="70883902"/>
+		<nd ref="70972380"/>
+		<nd ref="70962947"/>
+		<nd ref="70954284"/>
+		<nd ref="70867106"/>
+		<nd ref="6291799390"/>
+		<nd ref="70851956"/>
+		<nd ref="70889786"/>
+		<nd ref="70841419"/>
+		<nd ref="70900397"/>
+		<nd ref="70846246"/>
+		<nd ref="70869587"/>
+		<nd ref="70942059"/>
+		<nd ref="70911038"/>
+		<nd ref="70856820"/>
+		<nd ref="70925737"/>
+		<nd ref="70970211"/>
+		<nd ref="70848873"/>
+		<nd ref="70935194"/>
+		<nd ref="70948885"/>
+		<nd ref="70877876"/>
+		<nd ref="65882879"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201531"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092117"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9408492">
+		<nd ref="71588369"/>
+		<nd ref="71560478"/>
+		<nd ref="71585569"/>
+		<nd ref="71446494"/>
+		<nd ref="71466501"/>
+		<nd ref="10301118771"/>
+		<nd ref="71508080"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132231"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9429221">
+		<nd ref="71918004"/>
+		<nd ref="7893970192"/>
+		<nd ref="7893970099"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="181194"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9442006">
+		<nd ref="71997414"/>
+		<nd ref="11304963493"/>
+		<nd ref="71970877"/>
+		<nd ref="72037283"/>
+		<nd ref="72030733"/>
+		<nd ref="71970779"/>
+		<nd ref="8321170270"/>
+		<nd ref="72050590"/>
+		<nd ref="72002334"/>
+		<nd ref="72070474"/>
+		<nd ref="72099053"/>
+		<nd ref="72081546"/>
+		<nd ref="72006288"/>
+		<nd ref="72012013"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="135470"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093322"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9506548">
+		<nd ref="73048722"/>
+		<nd ref="13890328397"/>
+		<nd ref="5459357120"/>
+		<nd ref="13890328415"/>
+		<nd ref="73044910"/>
+		<nd ref="13890328413"/>
+		<nd ref="9657149164"/>
+		<nd ref="73042375"/>
+		<nd ref="9657149165"/>
+		<nd ref="10084998567"/>
+		<nd ref="73065404"/>
+		<nd ref="10084998568"/>
+		<nd ref="73087398"/>
+		<nd ref="73120023"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134418"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9603612">
+		<nd ref="74654884"/>
+		<nd ref="6091060986"/>
+		<nd ref="74571020"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="174375"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9603677">
+		<nd ref="74676152"/>
+		<nd ref="12417309623"/>
+		<nd ref="74670900"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173182"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9616452">
+		<nd ref="74930202"/>
+		<nd ref="3222490008"/>
+		<nd ref="7152810268"/>
+		<nd ref="7152810261"/>
+		<nd ref="74918541"/>
+		<nd ref="3222490013"/>
+		<nd ref="13545063586"/>
+		<nd ref="74917730"/>
+		<nd ref="13545063583"/>
+		<nd ref="74915871"/>
+		<nd ref="74935738"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141845"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="29988129">
+		<nd ref="330118601"/>
+		<nd ref="5120623974"/>
+		<nd ref="5120623967"/>
+		<nd ref="330127753"/>
+		<nd ref="330119482"/>
+		<nd ref="5120623972"/>
+		<nd ref="330132256"/>
+		<nd ref="5120623970"/>
+		<nd ref="5120623968"/>
+		<nd ref="5120623971"/>
+		<nd ref="330121704"/>
+		<nd ref="5120623969"/>
+		<nd ref="330131350"/>
+		<nd ref="330129607"/>
+		<nd ref="5120558282"/>
+		<nd ref="5120558283"/>
+		<nd ref="6936277043"/>
+		<nd ref="5120441780"/>
+		<nd ref="330122764"/>
+		<nd ref="330132188"/>
+		<nd ref="330122023"/>
+		<nd ref="330131479"/>
+		<nd ref="330125920"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="197088"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="30006757">
+		<nd ref="330321807"/>
+		<nd ref="330322236"/>
+		<nd ref="5226820867"/>
+		<nd ref="330307063"/>
+		<nd ref="2581973328"/>
+		<nd ref="2581973330"/>
+		<nd ref="330294936"/>
+		<nd ref="2581973327"/>
+		<nd ref="2581973325"/>
+		<nd ref="330307342"/>
+		<nd ref="330310336"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="128;206528"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="54640356">
+		<nd ref="687818489"/>
+		<nd ref="687818485"/>
+		<nd ref="687818486"/>
+		<nd ref="687818487"/>
+		<nd ref="687818490"/>
+		<nd ref="687818491"/>
+		<nd ref="687818492"/>
+		<nd ref="687818493"/>
+		<nd ref="687818494"/>
+		<nd ref="687818506"/>
+		<nd ref="687818507"/>
+		<nd ref="687818508"/>
+		<nd ref="5562943022"/>
+		<nd ref="687818509"/>
+		<nd ref="687818510"/>
+		<nd ref="687818527"/>
+		<nd ref="687818528"/>
+		<nd ref="687818529"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+	</way>
+<way id="76811425">
+		<nd ref="13264188347"/>
+		<nd ref="13264188350"/>
+		<nd ref="9848759946"/>
+		<nd ref="69215871"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111533"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094125"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="93291732">
+		<nd ref="64692081"/>
+		<nd ref="64700956"/>
+		<nd ref="10204483019"/>
+		<nd ref="64685140"/>
+		<nd ref="64684828"/>
+		<nd ref="64686694"/>
+		<nd ref="64704863"/>
+		<nd ref="64691849"/>
+		<nd ref="5472498251"/>
+		<nd ref="64697300"/>
+		<nd ref="64687824"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="93291738">
+		<nd ref="64702891"/>
+		<nd ref="64692081"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="lit" v="no"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="121175884">
+		<nd ref="62990663"/>
+		<nd ref="13569020614"/>
+		<nd ref="62959910"/>
+		<nd ref="63017146"/>
+		<nd ref="62957776"/>
+		<nd ref="62948226"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117637"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085127"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="182697326">
+		<nd ref="64708610"/>
+		<nd ref="64689720"/>
+		<nd ref="64695890"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="215347355">
+		<nd ref="902922291"/>
+		<nd ref="2248638806"/>
+		<nd ref="9873434512"/>
+		<nd ref="2248638807"/>
+		<nd ref="2248638808"/>
+		<nd ref="61560038"/>
+		<nd ref="61350912"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="127375"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="322623252">
+		<nd ref="3293916098"/>
+		<nd ref="3293916097"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="322623255">
+		<nd ref="64710495"/>
+		<nd ref="7908644161"/>
+		<nd ref="5477558992"/>
+		<nd ref="7199835851"/>
+		<nd ref="64689460"/>
+		<nd ref="7622766199"/>
+		<nd ref="64709981"/>
+		<nd ref="9555201207"/>
+		<nd ref="12050110829"/>
+		<nd ref="64708802"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="442675750">
+		<nd ref="66126486"/>
+		<nd ref="66151965"/>
+		<nd ref="66139676"/>
+		<nd ref="66131573"/>
+		<nd ref="5780409113"/>
+		<nd ref="5780409114"/>
+		<nd ref="66103560"/>
+		<nd ref="5780409115"/>
+		<nd ref="66156616"/>
+		<nd ref="66125916"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151854"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="541020408">
+		<nd ref="64695890"/>
+		<nd ref="64688212"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="544734289">
+		<nd ref="64694588"/>
+		<nd ref="64709898"/>
+		<nd ref="64701140"/>
+		<nd ref="5413105378"/>
+		<nd ref="64698778"/>
+		<nd ref="5413105377"/>
+		<nd ref="64705122"/>
+		<nd ref="2402028440"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="544734290">
+		<nd ref="2402028440"/>
+		<nd ref="2402028443"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="544734291">
+		<nd ref="2402028443"/>
+		<nd ref="5413105376"/>
+		<nd ref="5413105375"/>
+		<nd ref="64697869"/>
+		<nd ref="64708590"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="607485681">
+		<nd ref="5757175465"/>
+		<nd ref="5757175466"/>
+		<nd ref="5757175467"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Taylor Street"/>
+	</way>
+<way id="610324709">
+		<nd ref="66125916"/>
+		<nd ref="66145327"/>
+		<nd ref="66104840"/>
+		<nd ref="66153650"/>
+		<nd ref="9050315942"/>
+		<nd ref="66114872"/>
+		<nd ref="66093823"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151854"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="626087614">
+		<nd ref="65362311"/>
+		<nd ref="65352208"/>
+		<nd ref="9655221174"/>
+		<nd ref="9655078355"/>
+		<nd ref="12000170040"/>
+		<nd ref="65351882"/>
+		<nd ref="12000151229"/>
+		<nd ref="65352357"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175528"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="662092234">
+		<nd ref="70001727"/>
+		<nd ref="2806838594"/>
+		<nd ref="70312912"/>
+		<nd ref="70093302"/>
+		<nd ref="70226329"/>
+		<nd ref="70178597"/>
+		<nd ref="70175908"/>
+		<nd ref="9085916386"/>
+		<nd ref="2806838581"/>
+		<nd ref="13149684653"/>
+		<nd ref="70114223"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166191"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="3.4"/>
+	</way>
+<way id="904640984">
+		<nd ref="61722994"/>
+		<nd ref="61725806"/>
+		<nd ref="61724545"/>
+		<nd ref="61725570"/>
+		<nd ref="61726703"/>
+		<nd ref="61724750"/>
+		<nd ref="61726924"/>
+		<nd ref="7666468429"/>
+		<nd ref="61724890"/>
+		<nd ref="61728026"/>
+		<nd ref="61725039"/>
+		<nd ref="61723831"/>
+		<nd ref="61725445"/>
+		<nd ref="61723563"/>
+		<nd ref="61726333"/>
+		<nd ref="61722765"/>
+		<nd ref="61729053"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186272"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="904640985">
+		<nd ref="61728905"/>
+		<nd ref="61726139"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="186272"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="951920203">
+		<nd ref="8810873402"/>
+		<nd ref="9230935643"/>
+		<nd ref="9230935644"/>
+		<nd ref="9230935645"/>
+		<nd ref="65729860"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="168454"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102548"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="965274518">
+		<nd ref="5477136959"/>
+		<nd ref="5477136960"/>
+		<nd ref="5477136961"/>
+		<nd ref="5477136962"/>
+		<nd ref="5477136963"/>
+		<nd ref="5477136964"/>
+		<nd ref="67169807"/>
+		<nd ref="5477136959"/>
+		<nd ref="5477136970"/>
+		<nd ref="8929488903"/>
+		<nd ref="5477136966"/>
+		<nd ref="5477136967"/>
+		<nd ref="13670623337"/>
+		<nd ref="67229628"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157627"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="996363353">
+		<nd ref="7079827238"/>
+		<nd ref="70213199"/>
+		<nd ref="70165906"/>
+		<nd ref="70034905"/>
+		<nd ref="2806838532"/>
+		<nd ref="70263453"/>
+		<nd ref="69975594"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166191"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|through;right"/>
+		<tag k="width" v="3.4"/>
+	</way>
+<way id="1037259044">
+		<nd ref="70114223"/>
+		<nd ref="2806838573"/>
+		<nd ref="8531936178"/>
+		<nd ref="8531936182"/>
+		<nd ref="70198170"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="166191"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="3.4"/>
+	</way>
+<way id="1245097482">
+		<nd ref="61474228"/>
+		<nd ref="12920074469"/>
+		<nd ref="61456143"/>
+		<nd ref="61439777"/>
+		<nd ref="11574856134"/>
+		<nd ref="11574856135"/>
+		<nd ref="11574856136"/>
+		<nd ref="11574856137"/>
+		<nd ref="61441067"/>
+		<nd ref="61405526"/>
+		<nd ref="11574855016"/>
+		<nd ref="11574855015"/>
+		<nd ref="11574855014"/>
+		<nd ref="11574855013"/>
+		<nd ref="11574855012"/>
+		<nd ref="11574855011"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196223"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151626"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="1274755898">
+		<nd ref="61726139"/>
+		<nd ref="61722994"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186272"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1427440065">
+		<nd ref="7893970099"/>
+		<nd ref="71919239"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="181194"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1442696923">
+		<nd ref="3293916097"/>
+		<nd ref="2727204059"/>
+		<nd ref="7908644154"/>
+		<nd ref="64710495"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157400"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1479088040">
+		<nd ref="70001727"/>
+		<nd ref="70017595"/>
+		<nd ref="2806838598"/>
+		<nd ref="70206355"/>
+		<nd ref="70249705"/>
+		<nd ref="70024589"/>
+		<nd ref="9075760632"/>
+		<nd ref="70230872"/>
+		<nd ref="70046404"/>
+		<nd ref="70081310"/>
+		<nd ref="70244974"/>
+		<nd ref="70092855"/>
+		<nd ref="70218722"/>
+		<nd ref="70259202"/>
+		<nd ref="70195415"/>
+		<nd ref="70006369"/>
+		<nd ref="70006418"/>
+		<nd ref="70126446"/>
+		<nd ref="69981799"/>
+		<nd ref="70142802"/>
+		<nd ref="69985121"/>
+		<nd ref="70170771"/>
+		<nd ref="70038450"/>
+		<nd ref="70213027"/>
+		<nd ref="2806838714"/>
+		<nd ref="70115787"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166191"/>
+		<tag k="name" v="Taylor Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>

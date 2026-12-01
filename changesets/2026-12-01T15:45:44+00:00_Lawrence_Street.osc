@@ -1,0 +1,2464 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8614618">
+		<nd ref="61327028"/>
+		<nd ref="7890165254"/>
+		<nd ref="621117407"/>
+		<nd ref="7890165236"/>
+		<nd ref="61326985"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="176260"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="yes"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8617245">
+		<nd ref="61358211"/>
+		<nd ref="5970674961"/>
+		<nd ref="5970675487"/>
+		<nd ref="5970674951"/>
+		<nd ref="61357019"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203269"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8632721">
+		<nd ref="61380706"/>
+		<nd ref="3140675942"/>
+		<nd ref="3140675935"/>
+		<nd ref="11982069483"/>
+		<nd ref="3140675940"/>
+		<nd ref="61446634"/>
+		<nd ref="5466465185"/>
+		<nd ref="13851298205"/>
+		<nd ref="8697332513"/>
+		<nd ref="12984965320"/>
+		<nd ref="11445057949"/>
+		<nd ref="12984963574"/>
+		<nd ref="12224040244"/>
+		<nd ref="3140682733"/>
+		<nd ref="5466200913"/>
+		<nd ref="12984963563"/>
+		<nd ref="61416405"/>
+		<nd ref="12984963533"/>
+		<nd ref="4538238219"/>
+		<nd ref="5466200899"/>
+		<nd ref="5466200898"/>
+		<nd ref="5466200902"/>
+		<nd ref="4538238218"/>
+		<nd ref="7911476356"/>
+		<nd ref="61451979"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="112871"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151626"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8642365">
+		<nd ref="61549765"/>
+		<nd ref="61552346"/>
+		<nd ref="61554651"/>
+		<nd ref="61556300"/>
+		<nd ref="12981494394"/>
+		<nd ref="12981494392"/>
+		<nd ref="61597152"/>
+		<nd ref="12981494408"/>
+		<nd ref="61604980"/>
+		<nd ref="61605530"/>
+		<nd ref="61548615"/>
+		<nd ref="61541531"/>
+		<nd ref="61577265"/>
+		<nd ref="61539207"/>
+		<nd ref="61577221"/>
+		<nd ref="12981494413"/>
+		<nd ref="12981494415"/>
+		<nd ref="61605206"/>
+		<nd ref="12981494420"/>
+		<nd ref="61588879"/>
+		<nd ref="61613960"/>
+		<nd ref="61539810"/>
+		<nd ref="61618918"/>
+		<nd ref="12981494428"/>
+		<nd ref="61606911"/>
+		<nd ref="61628358"/>
+		<nd ref="61612910"/>
+		<nd ref="61560925"/>
+		<nd ref="12981494431"/>
+		<nd ref="61591098"/>
+		<nd ref="61632474"/>
+		<nd ref="61546662"/>
+		<nd ref="61603445"/>
+		<nd ref="61582927"/>
+		<nd ref="61571177"/>
+		<nd ref="12981494434"/>
+		<nd ref="12981494436"/>
+		<nd ref="61640781"/>
+		<nd ref="61623833"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="188877"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151728"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8646171">
+		<nd ref="61479246"/>
+		<nd ref="4878982233"/>
+		<nd ref="7893078585"/>
+		<tag k="access" v="yes"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="146210"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="motor_vehicle" v="yes"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:left" v="yes"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="8.5"/>
+	</way>
+<way id="8650580">
+		<nd ref="61568772"/>
+		<nd ref="7862026793"/>
+		<nd ref="61345987"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="156162"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="8650856">
+		<nd ref="61556613"/>
+		<nd ref="12549682617"/>
+		<nd ref="12549682619"/>
+		<nd ref="12549682618"/>
+		<nd ref="12549682620"/>
+		<nd ref="61378011"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="153737"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8651094">
+		<nd ref="61346654"/>
+		<nd ref="7865829801"/>
+		<nd ref="61346711"/>
+		<nd ref="7865829748"/>
+		<nd ref="61346875"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="182465"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="8651106">
+		<nd ref="61556613"/>
+		<nd ref="61593235"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8671925">
+		<nd ref="61840483"/>
+		<nd ref="12105252078"/>
+		<nd ref="13125158257"/>
+		<nd ref="13125158259"/>
+		<nd ref="13125158261"/>
+		<nd ref="13125158264"/>
+		<nd ref="61856129"/>
+		<nd ref="13125158266"/>
+		<nd ref="13125158268"/>
+		<nd ref="61831127"/>
+		<nd ref="13125158273"/>
+		<nd ref="13125158275"/>
+		<nd ref="13125158277"/>
+		<nd ref="12105252048"/>
+		<nd ref="61830097"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="194302"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100821"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8850909">
+		<nd ref="4847925909"/>
+		<nd ref="4847925910"/>
+		<nd ref="4847925908"/>
+		<nd ref="64161340"/>
+		<nd ref="64190889"/>
+		<nd ref="10847731035"/>
+		<nd ref="64169093"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8851861">
+		<nd ref="64155760"/>
+		<nd ref="2861079664"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8858628">
+		<nd ref="64135324"/>
+		<nd ref="8624917454"/>
+		<nd ref="11664035053"/>
+		<nd ref="11664035052"/>
+		<nd ref="8706597615"/>
+		<nd ref="64228328"/>
+		<nd ref="9902846294"/>
+		<nd ref="13603989345"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159053"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8873788">
+		<nd ref="64622574"/>
+		<nd ref="64622464"/>
+		<nd ref="64617312"/>
+		<nd ref="64614657"/>
+		<nd ref="64603397"/>
+		<nd ref="64622392"/>
+		<nd ref="64624380"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186856"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="9.5"/>
+	</way>
+<way id="8874302">
+		<nd ref="5981524719"/>
+		<nd ref="64615691"/>
+		<nd ref="64622225"/>
+		<nd ref="64613335"/>
+		<nd ref="64594905"/>
+		<nd ref="64625383"/>
+		<nd ref="64623501"/>
+		<nd ref="64595958"/>
+		<nd ref="5723881395"/>
+		<nd ref="12052080530"/>
+		<nd ref="64625757"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186856"/>
+		<tag k="maxheight" v="10'6&quot;"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="9.5"/>
+	</way>
+<way id="8878008">
+		<nd ref="64694695"/>
+		<nd ref="64693768"/>
+		<nd ref="64691872"/>
+		<nd ref="64706793"/>
+		<nd ref="64693290"/>
+		<nd ref="64691589"/>
+		<nd ref="5477604443"/>
+		<nd ref="5477604446"/>
+		<nd ref="64701811"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="197894"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="8878300">
+		<nd ref="64695361"/>
+		<nd ref="64686925"/>
+		<nd ref="64691872"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="197894"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="8878986">
+		<nd ref="64717957"/>
+		<nd ref="64727998"/>
+		<nd ref="64708735"/>
+		<nd ref="64705160"/>
+		<nd ref="64713991"/>
+		<nd ref="64727129"/>
+		<nd ref="64722127"/>
+		<nd ref="64729263"/>
+		<nd ref="64704840"/>
+		<nd ref="64724383"/>
+		<nd ref="64717259"/>
+		<nd ref="6880681556"/>
+		<nd ref="64710979"/>
+		<nd ref="64703471"/>
+		<nd ref="13585589680"/>
+		<nd ref="64703373"/>
+		<nd ref="13585589690"/>
+		<nd ref="64728879"/>
+		<nd ref="64712542"/>
+		<nd ref="64704116"/>
+		<nd ref="64714008"/>
+		<nd ref="64728122"/>
+		<nd ref="64711130"/>
+		<nd ref="10085988760"/>
+		<nd ref="13608393934"/>
+		<nd ref="64707358"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="161193"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102034"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8889803">
+		<nd ref="64826215"/>
+		<nd ref="64895171"/>
+		<nd ref="12738298499"/>
+		<nd ref="64831673"/>
+		<nd ref="64874870"/>
+		<nd ref="64873150"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8890047">
+		<nd ref="64872279"/>
+		<nd ref="6854269623"/>
+		<nd ref="12522386645"/>
+		<nd ref="13252297977"/>
+		<nd ref="64906277"/>
+		<nd ref="13252297974"/>
+		<nd ref="13252297978"/>
+		<nd ref="13252297981"/>
+		<nd ref="64883931"/>
+		<nd ref="8212907295"/>
+		<nd ref="64892486"/>
+		<nd ref="64850356"/>
+		<nd ref="64927226"/>
+		<nd ref="64843043"/>
+		<nd ref="64854686"/>
+		<nd ref="64896986"/>
+		<nd ref="64904040"/>
+		<nd ref="64838706"/>
+		<nd ref="64817442"/>
+		<nd ref="64844225"/>
+		<nd ref="64895727"/>
+		<nd ref="8212907290"/>
+		<nd ref="13252319202"/>
+		<nd ref="13252319209"/>
+		<nd ref="64812447"/>
+		<nd ref="64894777"/>
+		<nd ref="13551448539"/>
+		<nd ref="64826215"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8890225">
+		<nd ref="64813077"/>
+		<nd ref="1477425531"/>
+		<nd ref="64843393"/>
+		<nd ref="5584601935"/>
+		<nd ref="6755724854"/>
+		<nd ref="64865459"/>
+		<nd ref="64917039"/>
+		<nd ref="64899872"/>
+		<nd ref="64908156"/>
+		<nd ref="64930353"/>
+		<nd ref="64845434"/>
+		<nd ref="64844120"/>
+		<nd ref="64810591"/>
+		<nd ref="64839747"/>
+		<nd ref="64877184"/>
+		<nd ref="64862517"/>
+		<nd ref="64893312"/>
+		<nd ref="64913516"/>
+		<nd ref="64886742"/>
+		<nd ref="5458852879"/>
+		<nd ref="64824450"/>
+		<nd ref="64930276"/>
+		<nd ref="64873815"/>
+		<nd ref="1237902737"/>
+		<nd ref="64855199"/>
+		<nd ref="64816316"/>
+		<nd ref="64856971"/>
+		<nd ref="64860813"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8890949">
+		<nd ref="64839475"/>
+		<nd ref="64925709"/>
+		<nd ref="64879730"/>
+		<nd ref="64889983"/>
+		<nd ref="64885695"/>
+		<nd ref="64813303"/>
+		<nd ref="64930205"/>
+		<nd ref="64871657"/>
+		<nd ref="64870862"/>
+		<nd ref="64845750"/>
+		<nd ref="64890168"/>
+		<nd ref="64923026"/>
+		<nd ref="64882053"/>
+		<nd ref="64918957"/>
+		<nd ref="64912985"/>
+		<nd ref="1474297227"/>
+		<nd ref="7589674091"/>
+		<nd ref="64902963"/>
+		<nd ref="64810362"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="8891181">
+		<nd ref="64810362"/>
+		<nd ref="64865641"/>
+		<nd ref="6755840431"/>
+		<nd ref="64872718"/>
+		<nd ref="64862694"/>
+		<nd ref="64864953"/>
+		<nd ref="64901082"/>
+		<nd ref="6755840437"/>
+		<nd ref="64868915"/>
+		<nd ref="64913774"/>
+		<nd ref="64856056"/>
+		<nd ref="8211923689"/>
+		<nd ref="64859719"/>
+		<nd ref="8211923694"/>
+		<nd ref="64849135"/>
+		<nd ref="64825117"/>
+		<nd ref="64925303"/>
+		<nd ref="64883648"/>
+		<nd ref="64814739"/>
+		<nd ref="64870804"/>
+		<nd ref="64883360"/>
+		<nd ref="64898789"/>
+		<nd ref="64822889"/>
+		<nd ref="64923822"/>
+		<nd ref="64848935"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="8895188">
+		<nd ref="64993391"/>
+		<nd ref="5622931219"/>
+		<nd ref="5622931220"/>
+		<nd ref="64993001"/>
+		<nd ref="64990695"/>
+		<nd ref="5284356048"/>
+		<nd ref="5284356049"/>
+		<nd ref="5284356041"/>
+		<nd ref="5284356044"/>
+		<nd ref="5284356046"/>
+		<nd ref="13346633800"/>
+		<nd ref="65000711"/>
+		<nd ref="13346633797"/>
+		<nd ref="5284356052"/>
+		<nd ref="5284356054"/>
+		<nd ref="5284356056"/>
+		<nd ref="5284356058"/>
+		<nd ref="5284356060"/>
+		<nd ref="7297909368"/>
+		<nd ref="5284356062"/>
+		<nd ref="7297909367"/>
+		<nd ref="5284356063"/>
+		<nd ref="64996933"/>
+		<nd ref="5284356070"/>
+		<nd ref="5284356073"/>
+		<nd ref="5284356068"/>
+		<nd ref="64989009"/>
+		<nd ref="5284356075"/>
+		<nd ref="5284356077"/>
+		<nd ref="5622931221"/>
+		<nd ref="64993533"/>
+		<nd ref="64975175"/>
+		<nd ref="65006956"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166370"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102447"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8897739">
+		<nd ref="65011772"/>
+		<nd ref="65039048"/>
+		<nd ref="64979968"/>
+		<nd ref="65002590"/>
+		<nd ref="64972448"/>
+		<nd ref="65012243"/>
+		<nd ref="65001443"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="146086"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090228"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8923051">
+		<nd ref="65353110"/>
+		<nd ref="9085271608"/>
+		<nd ref="9823995708"/>
+		<nd ref="65360839"/>
+		<nd ref="65366589"/>
+		<nd ref="65344015"/>
+		<nd ref="65342055"/>
+		<nd ref="65370220"/>
+		<nd ref="13543051469"/>
+		<nd ref="65341683"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="width" v="8.7"/>
+	</way>
+<way id="8923054">
+		<nd ref="65361230"/>
+		<nd ref="65370144"/>
+		<nd ref="9823995634"/>
+		<nd ref="65368359"/>
+		<nd ref="9823995636"/>
+		<nd ref="9823995642"/>
+		<nd ref="9823995635"/>
+		<nd ref="9823995643"/>
+		<nd ref="65346662"/>
+		<nd ref="65365935"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lawrence Street"/>
+	</way>
+<way id="8955350">
+		<nd ref="65525325"/>
+		<nd ref="9571944630"/>
+		<nd ref="10000804026"/>
+		<nd ref="10000803915"/>
+		<nd ref="65546047"/>
+		<nd ref="65513755"/>
+		<nd ref="65564416"/>
+		<nd ref="65560824"/>
+		<nd ref="65576815"/>
+		<nd ref="9571944629"/>
+		<nd ref="65535133"/>
+		<nd ref="65529992"/>
+		<nd ref="65577716"/>
+		<nd ref="65524340"/>
+		<nd ref="65576279"/>
+		<nd ref="65521316"/>
+		<nd ref="65533168"/>
+		<nd ref="65582224"/>
+		<nd ref="9571944628"/>
+		<nd ref="9571944626"/>
+		<nd ref="9571944627"/>
+		<nd ref="10000803771"/>
+		<nd ref="65545915"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="192836"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9038655">
+		<nd ref="66432343"/>
+		<nd ref="66458329"/>
+		<nd ref="66433722"/>
+		<nd ref="66475491"/>
+		<nd ref="66424122"/>
+		<nd ref="66432557"/>
+		<nd ref="66470003"/>
+		<nd ref="66448016"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="121616"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9070703">
+		<nd ref="66814345"/>
+		<nd ref="4815985492"/>
+		<nd ref="4815985490"/>
+		<nd ref="10866175914"/>
+		<nd ref="66868056"/>
+		<nd ref="8024391296"/>
+		<nd ref="10866175910"/>
+		<nd ref="66872323"/>
+		<nd ref="66865165"/>
+		<nd ref="10866175909"/>
+		<nd ref="66792670"/>
+		<nd ref="66828795"/>
+		<nd ref="66812201"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121413"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9071576">
+		<nd ref="66812201"/>
+		<nd ref="66875631"/>
+		<nd ref="10866175908"/>
+		<nd ref="66873872"/>
+		<nd ref="14213274655"/>
+		<nd ref="66891428"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121413"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9071579">
+		<nd ref="66798706"/>
+		<nd ref="66844705"/>
+		<nd ref="13568709064"/>
+		<nd ref="66812130"/>
+		<nd ref="5472642263"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121413"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9080224">
+		<nd ref="67014716"/>
+		<nd ref="9848091021"/>
+		<nd ref="9848091020"/>
+		<nd ref="9848091023"/>
+		<nd ref="9848091019"/>
+		<nd ref="9848091018"/>
+		<nd ref="9848091004"/>
+		<nd ref="9848091003"/>
+		<nd ref="67005322"/>
+		<nd ref="9848090918"/>
+		<nd ref="9848091002"/>
+		<nd ref="67002052"/>
+		<nd ref="9846521733"/>
+		<nd ref="67021729"/>
+		<nd ref="9845612370"/>
+		<nd ref="9845612371"/>
+		<nd ref="9845585854"/>
+		<nd ref="9845612548"/>
+		<nd ref="9845612791"/>
+		<nd ref="9845612547"/>
+		<nd ref="67014591"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lawrence Street"/>
+	</way>
+<way id="9084105">
+		<nd ref="67010867"/>
+		<nd ref="66964654"/>
+		<nd ref="66994967"/>
+		<nd ref="66910184"/>
+		<nd ref="66966354"/>
+		<nd ref="66989341"/>
+		<nd ref="66940493"/>
+		<nd ref="66960037"/>
+		<nd ref="66955388"/>
+		<nd ref="66911268"/>
+		<nd ref="66914451"/>
+		<nd ref="66939158"/>
+		<nd ref="66952953"/>
+		<nd ref="67021171"/>
+		<nd ref="67013527"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="177741"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9099666">
+		<nd ref="5853978532"/>
+		<nd ref="67185751"/>
+		<nd ref="67236828"/>
+		<nd ref="67129354"/>
+		<nd ref="67146449"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125671"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9100807">
+		<nd ref="67146449"/>
+		<nd ref="67247773"/>
+		<nd ref="67186265"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125671"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9101921">
+		<nd ref="67243549"/>
+		<nd ref="11806517166"/>
+		<nd ref="11806517165"/>
+		<nd ref="11806517164"/>
+		<nd ref="11806517163"/>
+		<nd ref="11806517162"/>
+		<nd ref="11806517161"/>
+		<nd ref="11806517160"/>
+		<nd ref="11806517159"/>
+		<nd ref="67164117"/>
+		<nd ref="67268389"/>
+		<nd ref="11806517158"/>
+		<nd ref="11806517157"/>
+		<nd ref="67172452"/>
+		<nd ref="67273084"/>
+		<nd ref="67192975"/>
+		<nd ref="67244501"/>
+		<nd ref="67188668"/>
+		<nd ref="11806517156"/>
+		<nd ref="67227220"/>
+		<nd ref="11806517153"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="110560"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091212"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9117457">
+		<nd ref="67303407"/>
+		<nd ref="9686581483"/>
+		<nd ref="67443787"/>
+		<nd ref="9686612059"/>
+		<nd ref="9686581482"/>
+		<nd ref="67463040"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="200386"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103051"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9129662">
+		<nd ref="61494098"/>
+		<nd ref="6880842964"/>
+		<nd ref="67623995"/>
+		<nd ref="67630357"/>
+		<nd ref="67641348"/>
+		<nd ref="67658326"/>
+		<nd ref="67643300"/>
+		<nd ref="67641868"/>
+		<nd ref="67624927"/>
+		<nd ref="67658461"/>
+		<nd ref="67647960"/>
+		<nd ref="67649848"/>
+		<nd ref="7712674383"/>
+		<nd ref="7712674384"/>
+		<nd ref="67632409"/>
+		<nd ref="7712694885"/>
+		<nd ref="67631573"/>
+		<nd ref="67655788"/>
+		<nd ref="7440710812"/>
+		<nd ref="7911429146"/>
+		<nd ref="67652988"/>
+		<nd ref="7183679844"/>
+		<nd ref="67637100"/>
+		<nd ref="67656145"/>
+		<nd ref="67632374"/>
+		<nd ref="67636516"/>
+		<nd ref="67637557"/>
+		<nd ref="67644083"/>
+		<nd ref="7712647932"/>
+		<nd ref="67644534"/>
+		<nd ref="7712647931"/>
+		<nd ref="7712647930"/>
+		<nd ref="67634180"/>
+		<nd ref="7712647929"/>
+		<nd ref="67635463"/>
+		<nd ref="7712647933"/>
+		<nd ref="7712647934"/>
+		<nd ref="67643424"/>
+		<nd ref="7712647935"/>
+		<nd ref="67634260"/>
+		<nd ref="7712647936"/>
+		<nd ref="7712647937"/>
+		<nd ref="7712647938"/>
+		<nd ref="67658714"/>
+		<nd ref="7712647943"/>
+		<nd ref="7712647944"/>
+		<nd ref="7712647945"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207269"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091711"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9136429">
+		<nd ref="4304812034"/>
+		<nd ref="3224312134"/>
+		<nd ref="3224312136"/>
+		<nd ref="3224312138"/>
+		<nd ref="3224312140"/>
+		<nd ref="67667705"/>
+		<nd ref="67670580"/>
+		<nd ref="67615458"/>
+		<nd ref="67728845"/>
+		<nd ref="67616416"/>
+		<nd ref="67699851"/>
+		<nd ref="67713764"/>
+		<nd ref="67732942"/>
+		<nd ref="67640845"/>
+		<nd ref="67581332"/>
+		<nd ref="67626236"/>
+		<nd ref="12063771007"/>
+		<nd ref="67697388"/>
+		<nd ref="9584099305"/>
+		<nd ref="12063770995"/>
+		<nd ref="67598963"/>
+		<nd ref="12063770978"/>
+		<nd ref="9584099306"/>
+		<nd ref="67583707"/>
+		<nd ref="12063922323"/>
+		<nd ref="67676522"/>
+		<nd ref="67558193"/>
+		<nd ref="67626254"/>
+		<nd ref="13419999465"/>
+		<nd ref="12039859924"/>
+		<nd ref="67672188"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124332"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9220734">
+		<nd ref="68794957"/>
+		<nd ref="68793691"/>
+		<nd ref="68843737"/>
+		<nd ref="68846643"/>
+		<nd ref="68816329"/>
+		<nd ref="68813471"/>
+		<nd ref="68851124"/>
+		<nd ref="68799919"/>
+		<nd ref="68851898"/>
+		<nd ref="68815868"/>
+		<nd ref="68849075"/>
+		<nd ref="68854081"/>
+		<nd ref="68842729"/>
+		<nd ref="68848259"/>
+		<nd ref="68803130"/>
+		<nd ref="68817282"/>
+		<nd ref="68866526"/>
+		<nd ref="68864833"/>
+		<nd ref="68826697"/>
+		<nd ref="68867693"/>
+		<nd ref="68866072"/>
+		<nd ref="68808393"/>
+		<nd ref="68819990"/>
+		<nd ref="68835374"/>
+		<nd ref="68841888"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="114405"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093703"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9232361">
+		<nd ref="69057811"/>
+		<nd ref="9272897492"/>
+		<nd ref="12014409191"/>
+		<nd ref="69030496"/>
+		<nd ref="12014399058"/>
+		<nd ref="9272897493"/>
+		<nd ref="69027554"/>
+		<nd ref="7416981105"/>
+		<nd ref="7416981104"/>
+		<nd ref="12014399009"/>
+		<nd ref="69056653"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9233530">
+		<nd ref="69054245"/>
+		<nd ref="68960882"/>
+		<nd ref="68993766"/>
+		<nd ref="6771633147"/>
+		<nd ref="68996630"/>
+		<nd ref="6771633148"/>
+		<nd ref="68981275"/>
+		<nd ref="69051801"/>
+		<nd ref="69033238"/>
+		<nd ref="68995239"/>
+		<nd ref="69005212"/>
+		<nd ref="8620672554"/>
+		<nd ref="68976940"/>
+		<nd ref="69031011"/>
+		<nd ref="6628657692"/>
+		<nd ref="13903443921"/>
+		<nd ref="68998782"/>
+		<nd ref="69044552"/>
+		<nd ref="6755568988"/>
+		<nd ref="69035110"/>
+		<nd ref="69039707"/>
+		<nd ref="68965715"/>
+		<nd ref="69059983"/>
+		<nd ref="68973872"/>
+		<nd ref="68965570"/>
+		<nd ref="69026876"/>
+		<nd ref="68976255"/>
+		<nd ref="6869541551"/>
+		<nd ref="6869541540"/>
+		<nd ref="6755569021"/>
+		<nd ref="69039950"/>
+		<nd ref="69049350"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107582"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091829"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9236047">
+		<nd ref="69055911"/>
+		<nd ref="68924525"/>
+		<nd ref="14339955444"/>
+		<nd ref="68890943"/>
+		<nd ref="14339955434"/>
+		<nd ref="69026639"/>
+		<nd ref="69005311"/>
+		<nd ref="14339952259"/>
+		<nd ref="68949716"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="167137"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9252256">
+		<nd ref="69229603"/>
+		<nd ref="12106958023"/>
+		<nd ref="69262440"/>
+		<nd ref="12106958024"/>
+		<nd ref="1774320844"/>
+		<nd ref="12106958025"/>
+		<nd ref="69256842"/>
+		<nd ref="11634522793"/>
+		<nd ref="69297270"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147087"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094125"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9272262">
+		<nd ref="69482955"/>
+		<nd ref="69528493"/>
+		<nd ref="69556192"/>
+		<nd ref="69509898"/>
+		<nd ref="69498088"/>
+		<nd ref="69547787"/>
+		<nd ref="69549531"/>
+		<nd ref="69480826"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="205081"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9317312">
+		<nd ref="70224976"/>
+		<nd ref="7896610148"/>
+		<nd ref="70247380"/>
+		<nd ref="70217356"/>
+		<nd ref="7866980688"/>
+		<nd ref="70220240"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173361"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9327931">
+		<nd ref="70371706"/>
+		<nd ref="70356058"/>
+		<nd ref="70335925"/>
+		<nd ref="70313910"/>
+		<nd ref="70374729"/>
+		<nd ref="70339243"/>
+		<nd ref="70383867"/>
+		<nd ref="70329907"/>
+		<nd ref="70392949"/>
+		<nd ref="70310178"/>
+		<nd ref="70360183"/>
+		<nd ref="70385592"/>
+		<nd ref="70358062"/>
+		<nd ref="70339152"/>
+		<nd ref="70380942"/>
+		<nd ref="70376151"/>
+		<nd ref="70329374"/>
+		<nd ref="70390000"/>
+		<nd ref="70309592"/>
+		<nd ref="70332614"/>
+		<nd ref="70304760"/>
+		<nd ref="70347651"/>
+		<nd ref="70319667"/>
+		<nd ref="70369494"/>
+		<nd ref="70300328"/>
+		<nd ref="70377417"/>
+		<nd ref="70297851"/>
+		<nd ref="70344863"/>
+		<nd ref="70347510"/>
+		<nd ref="70304869"/>
+		<nd ref="70379353"/>
+		<nd ref="7180870012"/>
+		<nd ref="7180870007"/>
+		<nd ref="70383098"/>
+		<nd ref="7144679330"/>
+		<nd ref="9055919615"/>
+		<nd ref="8320498999"/>
+		<nd ref="70379719"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="152998"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092036"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9330943">
+		<nd ref="70410926"/>
+		<nd ref="70425895"/>
+		<nd ref="5620226035"/>
+		<nd ref="70439299"/>
+		<nd ref="5620226034"/>
+		<nd ref="70407756"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="190772"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092047"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9357973">
+		<nd ref="70785627"/>
+		<nd ref="70799604"/>
+		<nd ref="70789136"/>
+		<nd ref="70763619"/>
+		<nd ref="70822489"/>
+		<nd ref="70776674"/>
+		<nd ref="70720388"/>
+		<nd ref="70820184"/>
+		<nd ref="70759072"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="9364268">
+		<nd ref="70884598"/>
+		<nd ref="70949779"/>
+		<nd ref="70943346"/>
+		<nd ref="70883145"/>
+		<nd ref="70939258"/>
+		<nd ref="70906273"/>
+		<nd ref="70922446"/>
+		<nd ref="70915503"/>
+		<nd ref="70892471"/>
+		<nd ref="70892310"/>
+		<nd ref="70948522"/>
+		<nd ref="70902238"/>
+		<nd ref="70898673"/>
+		<nd ref="70933165"/>
+		<nd ref="70921610"/>
+		<nd ref="70930802"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121529"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094403"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9376120">
+		<nd ref="71116685"/>
+		<nd ref="6790881461"/>
+		<nd ref="6790881457"/>
+		<nd ref="6790881459"/>
+		<nd ref="6790881458"/>
+		<nd ref="6790881467"/>
+		<nd ref="6790881460"/>
+		<nd ref="6790881466"/>
+		<nd ref="71121626"/>
+		<nd ref="6790881465"/>
+		<nd ref="6790881468"/>
+		<nd ref="6790881464"/>
+		<nd ref="6790881462"/>
+		<nd ref="6790881469"/>
+		<nd ref="6790881463"/>
+		<nd ref="6790881471"/>
+		<nd ref="6790881472"/>
+		<nd ref="6790881470"/>
+		<nd ref="6790881473"/>
+		<nd ref="71136424"/>
+		<nd ref="6790881478"/>
+		<nd ref="6790881476"/>
+		<nd ref="6790881479"/>
+		<nd ref="6881304139"/>
+		<nd ref="6790881475"/>
+		<nd ref="6790881480"/>
+		<nd ref="6790881477"/>
+		<nd ref="6790881481"/>
+		<nd ref="6790881474"/>
+		<nd ref="6790881482"/>
+		<nd ref="71029607"/>
+		<nd ref="71032171"/>
+		<nd ref="71097828"/>
+		<nd ref="71010577"/>
+		<nd ref="70999395"/>
+		<nd ref="71016016"/>
+		<nd ref="71074754"/>
+		<nd ref="6790881484"/>
+		<nd ref="6790881483"/>
+		<nd ref="6790881485"/>
+		<nd ref="71059225"/>
+		<nd ref="8737048929"/>
+		<nd ref="6790881487"/>
+		<nd ref="6790881486"/>
+		<nd ref="71061207"/>
+		<nd ref="71005926"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132024"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092129"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9377071">
+		<nd ref="41818012"/>
+		<nd ref="70996941"/>
+		<nd ref="70993743"/>
+		<nd ref="71083958"/>
+		<nd ref="71038325"/>
+		<nd ref="71094069"/>
+		<nd ref="71141838"/>
+		<nd ref="71078940"/>
+		<nd ref="71069619"/>
+		<nd ref="71117232"/>
+		<nd ref="71095605"/>
+		<nd ref="6774318320"/>
+		<nd ref="6790881488"/>
+		<nd ref="71112101"/>
+		<nd ref="6790881489"/>
+		<nd ref="71096019"/>
+		<nd ref="8659889241"/>
+		<nd ref="71123706"/>
+		<nd ref="70993375"/>
+		<nd ref="71059054"/>
+		<nd ref="6881304142"/>
+		<nd ref="71088533"/>
+		<nd ref="71116685"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9415653">
+		<nd ref="71690345"/>
+		<nd ref="12308486877"/>
+		<nd ref="12421812158"/>
+		<nd ref="12308486875"/>
+		<nd ref="71664406"/>
+		<nd ref="12308486867"/>
+		<nd ref="12308486871"/>
+		<nd ref="71545250"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="126421"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9504987">
+		<nd ref="73090279"/>
+		<nd ref="73104065"/>
+		<nd ref="73043592"/>
+		<nd ref="73117622"/>
+		<nd ref="7492383283"/>
+		<nd ref="73051746"/>
+		<nd ref="73099356"/>
+		<nd ref="73096272"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="209044"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9505954">
+		<nd ref="73090279"/>
+		<nd ref="73096092"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="209044"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9556128">
+		<nd ref="73935632"/>
+		<nd ref="73914351"/>
+		<nd ref="3190162733"/>
+		<nd ref="3190162735"/>
+		<nd ref="3190162736"/>
+		<nd ref="73861139"/>
+		<nd ref="73914671"/>
+		<nd ref="73868153"/>
+		<nd ref="3200212884"/>
+		<nd ref="73935826"/>
+		<nd ref="73878645"/>
+		<nd ref="73877981"/>
+		<nd ref="73861841"/>
+		<nd ref="73930801"/>
+		<nd ref="73857113"/>
+		<nd ref="3190162748"/>
+		<nd ref="73903277"/>
+		<nd ref="3190162749"/>
+		<nd ref="73860991"/>
+		<nd ref="73915407"/>
+		<nd ref="73867056"/>
+		<nd ref="3158444741"/>
+		<nd ref="3158444742"/>
+		<nd ref="3158444743"/>
+		<nd ref="73852052"/>
+		<nd ref="73897839"/>
+		<nd ref="73882588"/>
+		<nd ref="3158444752"/>
+		<nd ref="3158444756"/>
+		<nd ref="3158444760"/>
+		<nd ref="73905043"/>
+		<nd ref="3158444961"/>
+		<nd ref="3158444962"/>
+		<nd ref="3158444963"/>
+		<nd ref="73871309"/>
+		<nd ref="73885003"/>
+		<nd ref="73873922"/>
+		<nd ref="73926861"/>
+		<nd ref="73888772"/>
+		<nd ref="3158444999"/>
+		<nd ref="73866085"/>
+		<nd ref="3158445005"/>
+		<nd ref="73888194"/>
+		<nd ref="3158445011"/>
+		<nd ref="3158445014"/>
+		<nd ref="73904441"/>
+		<nd ref="73855589"/>
+		<nd ref="73936228"/>
+		<nd ref="73946479"/>
+		<nd ref="73891471"/>
+		<nd ref="73910623"/>
+		<nd ref="73874359"/>
+		<nd ref="73852674"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129022"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094745"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9568347">
+		<nd ref="74140696"/>
+		<nd ref="74114015"/>
+		<nd ref="74155334"/>
+		<nd ref="74137391"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207851"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:left" v="yes"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094808"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9588646">
+		<nd ref="74365226"/>
+		<nd ref="74398461"/>
+		<nd ref="74343530"/>
+		<nd ref="14003589526"/>
+		<nd ref="74377380"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9588699">
+		<nd ref="74305858"/>
+		<nd ref="13568806109"/>
+		<nd ref="74365226"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9593945">
+		<nd ref="74552350"/>
+		<nd ref="13545678178"/>
+		<nd ref="74569880"/>
+		<nd ref="74561350"/>
+		<nd ref="74571717"/>
+		<nd ref="74550261"/>
+		<nd ref="74529095"/>
+		<nd ref="74572654"/>
+		<nd ref="74515225"/>
+		<nd ref="74572834"/>
+		<nd ref="74559606"/>
+		<nd ref="74568824"/>
+		<nd ref="74564868"/>
+		<nd ref="74507053"/>
+		<nd ref="74562093"/>
+		<nd ref="74545983"/>
+		<nd ref="74518377"/>
+		<nd ref="74565751"/>
+		<nd ref="74509664"/>
+		<nd ref="74551046"/>
+		<nd ref="74562201"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141055"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9599390">
+		<nd ref="74653733"/>
+		<nd ref="74620727"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="163314"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101153"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9605231">
+		<nd ref="74488143"/>
+		<nd ref="74469885"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182116"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="19375627">
+		<nd ref="201457913"/>
+		<nd ref="201457916"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="30006201">
+		<nd ref="330297000"/>
+		<nd ref="9512466064"/>
+		<nd ref="330309613"/>
+		<nd ref="330299162"/>
+		<nd ref="330325757"/>
+		<nd ref="330309828"/>
+		<nd ref="330312097"/>
+		<nd ref="330321359"/>
+		<nd ref="330308880"/>
+		<nd ref="330302494"/>
+		<nd ref="330305104"/>
+		<nd ref="330292086"/>
+		<nd ref="330310217"/>
+		<nd ref="330316880"/>
+		<nd ref="330297468"/>
+		<nd ref="330312436"/>
+		<nd ref="330299097"/>
+		<nd ref="330294439"/>
+		<nd ref="330294231"/>
+		<nd ref="330309297"/>
+		<nd ref="330316492"/>
+		<nd ref="330315886"/>
+		<nd ref="330317517"/>
+		<nd ref="330292116"/>
+		<nd ref="330321743"/>
+		<nd ref="330319646"/>
+		<nd ref="330319638"/>
+		<nd ref="330296371"/>
+		<nd ref="13545935040"/>
+		<nd ref="330308377"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119254"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="107759242">
+		<nd ref="64930657"/>
+		<nd ref="64835231"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="107759247">
+		<nd ref="64890857"/>
+		<nd ref="64813077"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="107759255">
+		<nd ref="64860813"/>
+		<nd ref="64861304"/>
+		<nd ref="64826850"/>
+		<nd ref="64873737"/>
+		<nd ref="64882472"/>
+		<nd ref="64931202"/>
+		<nd ref="64912864"/>
+		<nd ref="9619514180"/>
+		<nd ref="64909899"/>
+		<nd ref="64819900"/>
+		<nd ref="64812942"/>
+		<nd ref="64824674"/>
+		<nd ref="64930657"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="107759256">
+		<nd ref="64873150"/>
+		<nd ref="9625269737"/>
+		<nd ref="64927601"/>
+		<nd ref="8021341385"/>
+		<nd ref="1477412329"/>
+		<nd ref="9619514179"/>
+		<nd ref="64890857"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="165924709">
+		<nd ref="69297270"/>
+		<nd ref="13128033671"/>
+		<nd ref="69262719"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147087"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094125"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="282172516">
+		<nd ref="2861079664"/>
+		<nd ref="64176994"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="282172517">
+		<nd ref="64176994"/>
+		<nd ref="7605523928"/>
+		<nd ref="7605523932"/>
+		<nd ref="5530999091"/>
+		<nd ref="64167321"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="282172518">
+		<nd ref="64167321"/>
+		<nd ref="8214909303"/>
+		<nd ref="64172593"/>
+		<nd ref="8415019778"/>
+		<nd ref="64219886"/>
+		<nd ref="5675096306"/>
+		<nd ref="4773207913"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="484571764">
+		<nd ref="4773207913"/>
+		<nd ref="4773207914"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="484571765">
+		<nd ref="4773207914"/>
+		<nd ref="5675102389"/>
+		<nd ref="64172434"/>
+		<nd ref="64157524"/>
+		<nd ref="64201118"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="492820663">
+		<nd ref="64174020"/>
+		<nd ref="13551393845"/>
+		<nd ref="64160549"/>
+		<nd ref="7800386728"/>
+		<nd ref="64209967"/>
+		<nd ref="64165809"/>
+		<nd ref="64175206"/>
+		<nd ref="64182380"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="570955004">
+		<nd ref="64210460"/>
+		<nd ref="64210269"/>
+		<nd ref="64218961"/>
+		<nd ref="5898758671"/>
+		<nd ref="64196815"/>
+		<nd ref="7986807064"/>
+		<nd ref="5898758674"/>
+		<nd ref="64190995"/>
+		<nd ref="64184993"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="570955009">
+		<nd ref="64201118"/>
+		<nd ref="64189962"/>
+		<nd ref="64210460"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="580412293">
+		<nd ref="66442699"/>
+		<nd ref="66444524"/>
+		<nd ref="66432343"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121616"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="671884845">
+		<nd ref="670871484"/>
+		<nd ref="6291754229"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="https://geo-massdot.opendata.arcgis.com/datasets"/>
+		<tag k="surface" v="paved"/>
+	</way>
+<way id="724085822">
+		<nd ref="71005926"/>
+		<nd ref="71151139"/>
+		<nd ref="71083675"/>
+		<nd ref="71089616"/>
+		<nd ref="71064277"/>
+		<nd ref="71135698"/>
+		<nd ref="71073611"/>
+		<nd ref="71128740"/>
+		<nd ref="71070622"/>
+		<nd ref="70995420"/>
+		<nd ref="71104445"/>
+		<nd ref="71088914"/>
+		<nd ref="71067388"/>
+		<nd ref="71107185"/>
+		<nd ref="71074075"/>
+		<nd ref="71151342"/>
+		<nd ref="71063732"/>
+		<nd ref="71073875"/>
+		<nd ref="71007173"/>
+		<nd ref="71072939"/>
+		<nd ref="71025800"/>
+		<nd ref="71123416"/>
+		<nd ref="71074331"/>
+		<nd ref="71139920"/>
+		<nd ref="71033941"/>
+		<nd ref="71136253"/>
+		<nd ref="71119149"/>
+		<nd ref="71106775"/>
+		<nd ref="70996229"/>
+		<nd ref="71119069"/>
+		<nd ref="71025449"/>
+		<nd ref="71076054"/>
+		<nd ref="71072441"/>
+		<nd ref="71009824"/>
+		<nd ref="71149990"/>
+		<nd ref="71142855"/>
+		<nd ref="71003833"/>
+		<nd ref="70998129"/>
+		<nd ref="71028041"/>
+		<nd ref="71111381"/>
+		<nd ref="71093351"/>
+		<nd ref="70991929"/>
+		<nd ref="71026855"/>
+		<nd ref="71036568"/>
+		<nd ref="6768603734"/>
+		<nd ref="71146146"/>
+		<nd ref="71039354"/>
+		<nd ref="70990347"/>
+		<nd ref="71039235"/>
+		<nd ref="71038609"/>
+		<nd ref="71075138"/>
+		<nd ref="71031186"/>
+		<nd ref="71099874"/>
+		<nd ref="70985829"/>
+		<nd ref="70992777"/>
+		<nd ref="71121833"/>
+		<nd ref="71133588"/>
+		<nd ref="71009558"/>
+		<nd ref="71031198"/>
+		<nd ref="71023313"/>
+		<nd ref="71025860"/>
+		<nd ref="71112960"/>
+		<nd ref="71061668"/>
+		<nd ref="71143614"/>
+		<nd ref="71023707"/>
+		<nd ref="7168298651"/>
+		<nd ref="71069293"/>
+		<nd ref="71080363"/>
+		<nd ref="71123682"/>
+		<nd ref="8212729624"/>
+		<nd ref="71051766"/>
+		<nd ref="71073019"/>
+		<nd ref="71073902"/>
+		<nd ref="6871203345"/>
+		<nd ref="71069947"/>
+		<nd ref="71060634"/>
+		<nd ref="8212729619"/>
+		<nd ref="70998465"/>
+		<nd ref="70997301"/>
+		<nd ref="71012260"/>
+		<nd ref="71072577"/>
+		<nd ref="71103389"/>
+		<nd ref="7465987460"/>
+		<nd ref="6774378202"/>
+		<nd ref="71102313"/>
+		<nd ref="71027789"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="766879085">
+		<nd ref="65341683"/>
+		<nd ref="65361947"/>
+		<nd ref="13543051455"/>
+		<nd ref="65350212"/>
+		<nd ref="65366216"/>
+		<nd ref="65334698"/>
+		<nd ref="65368731"/>
+		<nd ref="65360930"/>
+		<nd ref="13542983660"/>
+		<nd ref="5927088658"/>
+		<nd ref="5927088642"/>
+		<nd ref="65364277"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118615"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="797148575">
+		<nd ref="7455251930"/>
+		<nd ref="61602620"/>
+		<nd ref="11788072416"/>
+		<nd ref="61556111"/>
+		<nd ref="61574651"/>
+		<nd ref="61619240"/>
+		<nd ref="61606879"/>
+		<nd ref="61601091"/>
+		<nd ref="12981494173"/>
+		<nd ref="61583728"/>
+		<nd ref="61624721"/>
+		<nd ref="61572308"/>
+		<nd ref="12981494274"/>
+		<nd ref="61563888"/>
+		<nd ref="61553060"/>
+		<nd ref="8594181760"/>
+		<nd ref="12981494282"/>
+		<nd ref="61622147"/>
+		<nd ref="61560458"/>
+		<nd ref="12981494318"/>
+		<nd ref="61586984"/>
+		<nd ref="61638686"/>
+		<nd ref="12981494295"/>
+		<nd ref="61564488"/>
+		<nd ref="61595454"/>
+		<nd ref="12981494293"/>
+		<nd ref="61639469"/>
+		<nd ref="12981494321"/>
+		<nd ref="61590099"/>
+		<nd ref="61637496"/>
+		<nd ref="61580394"/>
+		<nd ref="12981494332"/>
+		<nd ref="61545006"/>
+		<nd ref="12981494335"/>
+		<nd ref="61610653"/>
+		<nd ref="61613526"/>
+		<nd ref="61565446"/>
+		<nd ref="12981494338"/>
+		<nd ref="61581975"/>
+		<nd ref="61636708"/>
+		<nd ref="12981494340"/>
+		<nd ref="61634577"/>
+		<nd ref="61566166"/>
+		<nd ref="61544923"/>
+		<nd ref="12981494369"/>
+		<nd ref="61632156"/>
+		<nd ref="61539478"/>
+		<nd ref="12981494372"/>
+		<nd ref="61635019"/>
+		<nd ref="12981494374"/>
+		<nd ref="61606903"/>
+		<nd ref="61607330"/>
+		<nd ref="12981494383"/>
+		<nd ref="12981494385"/>
+		<nd ref="61575060"/>
+		<nd ref="61633249"/>
+		<nd ref="61596941"/>
+		<nd ref="61615693"/>
+		<nd ref="61580220"/>
+		<nd ref="61544201"/>
+		<nd ref="12981494391"/>
+		<nd ref="61589111"/>
+		<nd ref="61549765"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="188877"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151728"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="843955129">
+		<nd ref="66841939"/>
+		<nd ref="5472663672"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121413"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="843955131">
+		<nd ref="5472642259"/>
+		<nd ref="66855659"/>
+		<nd ref="5472642782"/>
+		<nd ref="66869704"/>
+		<nd ref="2813793984"/>
+		<nd ref="66832110"/>
+		<nd ref="66878314"/>
+		<nd ref="66868483"/>
+		<nd ref="5472642277"/>
+		<nd ref="66846834"/>
+		<nd ref="5472663921"/>
+		<nd ref="66832088"/>
+		<nd ref="10866175915"/>
+		<nd ref="5472663702"/>
+		<nd ref="66869814"/>
+		<nd ref="66890961"/>
+		<nd ref="66783158"/>
+		<nd ref="66856904"/>
+		<nd ref="7984248836"/>
+		<nd ref="66867435"/>
+		<nd ref="66826676"/>
+		<nd ref="66856954"/>
+		<nd ref="66805722"/>
+		<nd ref="66835281"/>
+		<nd ref="10866175911"/>
+		<nd ref="66814345"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121413"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="843955132">
+		<nd ref="5472663672"/>
+		<nd ref="66867301"/>
+		<nd ref="13568699256"/>
+		<nd ref="5472642259"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121413"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="845310879">
+		<nd ref="64058985"/>
+		<nd ref="8437176346"/>
+		<nd ref="8387435680"/>
+		<nd ref="64158810"/>
+		<nd ref="64227957"/>
+		<nd ref="64170827"/>
+		<nd ref="64221593"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159053"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="846013419">
+		<nd ref="7893078585"/>
+		<nd ref="4878982234"/>
+		<nd ref="61342167"/>
+		<nd ref="7684214799"/>
+		<nd ref="7684214849"/>
+		<nd ref="61342164"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="146210"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="8.5"/>
+	</way>
+<way id="847086994">
+		<nd ref="64210529"/>
+		<nd ref="64213915"/>
+		<nd ref="64156730"/>
+		<nd ref="4734398429"/>
+		<nd ref="5464428345"/>
+		<nd ref="64212990"/>
+		<nd ref="64155760"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="847088728">
+		<nd ref="64194739"/>
+		<nd ref="64180877"/>
+		<nd ref="64189157"/>
+		<nd ref="13551393851"/>
+		<nd ref="64171423"/>
+		<nd ref="5472861686"/>
+		<nd ref="5472861689"/>
+		<nd ref="64195392"/>
+		<nd ref="64200033"/>
+		<nd ref="64191304"/>
+		<nd ref="64164098"/>
+		<nd ref="64216301"/>
+		<nd ref="13551393842"/>
+		<nd ref="64174020"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="847401217">
+		<nd ref="64199822"/>
+		<nd ref="64208576"/>
+		<nd ref="64196212"/>
+		<nd ref="64170149"/>
+		<nd ref="64197426"/>
+		<nd ref="64175659"/>
+		<nd ref="64210529"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="847410451">
+		<nd ref="64184993"/>
+		<nd ref="64195045"/>
+		<nd ref="64202686"/>
+		<nd ref="64189342"/>
+		<nd ref="64194739"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="921076214">
+		<nd ref="7712647945"/>
+		<nd ref="7712647946"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="207269"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091711"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="921076215">
+		<nd ref="7712647946"/>
+		<nd ref="67638753"/>
+		<nd ref="7712647947"/>
+		<nd ref="67631553"/>
+		<nd ref="67641885"/>
+		<nd ref="7712647948"/>
+		<nd ref="67642333"/>
+		<nd ref="67645708"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207269"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091711"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="1173591373">
+		<nd ref="64624380"/>
+		<nd ref="64592379"/>
+		<nd ref="64595799"/>
+		<nd ref="64624928"/>
+		<nd ref="10904513215"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186856"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="9.5"/>
+	</way>
+<way id="1173591374">
+		<nd ref="10904513215"/>
+		<nd ref="10904513216"/>
+		<nd ref="5981524719"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186856"/>
+		<tag k="maxheight" v="10'6&quot;"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="9.5"/>
+	</way>
+<way id="1269172310">
+		<nd ref="61558622"/>
+		<nd ref="7455251930"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="188877"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151728"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="1414106417">
+		<nd ref="64835231"/>
+		<nd ref="64810671"/>
+		<nd ref="64819720"/>
+		<nd ref="64916141"/>
+		<nd ref="64828911"/>
+		<nd ref="64814102"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="1414106418">
+		<nd ref="64814102"/>
+		<nd ref="64839475"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199504"/>
+		<tag k="maxheight" v="12'4&quot;"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="1476837337">
+		<nd ref="330308377"/>
+		<nd ref="13545935044"/>
+		<nd ref="330310037"/>
+		<nd ref="7645263238"/>
+		<nd ref="330327330"/>
+		<nd ref="330320381"/>
+		<nd ref="330309158"/>
+		<nd ref="330307476"/>
+		<nd ref="330321220"/>
+		<nd ref="5531019445"/>
+		<nd ref="330321045"/>
+		<nd ref="13395879999"/>
+		<nd ref="330302773"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119254"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="1477394186">
+		<nd ref="66891428"/>
+		<nd ref="66798956"/>
+		<nd ref="66890878"/>
+		<nd ref="64182380"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121413"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="1479477820">
+		<nd ref="64169093"/>
+		<nd ref="5464422705"/>
+		<nd ref="4856455297"/>
+		<nd ref="64183505"/>
+		<nd ref="64199822"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202401"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="1483591702">
+		<nd ref="13603989346"/>
+		<nd ref="7852302481"/>
+		<nd ref="64058985"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159053"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1483591703">
+		<nd ref="13603989345"/>
+		<nd ref="13603989346"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159053"/>
+		<tag k="maxheight" v="13'4&quot;"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1547195628">
+		<nd ref="74137391"/>
+		<nd ref="14070948381"/>
+		<nd ref="74127122"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207851"/>
+		<tag k="name" v="Lawrence Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094808"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+  </modify>
+</osmChange>

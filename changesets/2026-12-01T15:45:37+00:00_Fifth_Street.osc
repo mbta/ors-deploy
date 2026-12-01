@@ -1,0 +1,1122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8614708">
+		<nd ref="61325623"/>
+		<nd ref="7631668675"/>
+		<nd ref="9918123851"/>
+		<nd ref="7631668669"/>
+		<nd ref="61325614"/>
+		<nd ref="7631668872"/>
+		<nd ref="7631668868"/>
+		<nd ref="61326926"/>
+		<tag k="alt_name" v="5th Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="192238"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="name:wam" v="napanatashe taꝏmâôk"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="8614896">
+		<nd ref="61327354"/>
+		<nd ref="7628787121"/>
+		<nd ref="5458861497"/>
+		<nd ref="7628787124"/>
+		<nd ref="61326583"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="192238"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="name:wam" v="napanatashe taꝏmâôk"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="8615712">
+		<nd ref="61327022"/>
+		<nd ref="11678318611"/>
+		<nd ref="1548276597"/>
+		<nd ref="61327024"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168583"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="block"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="8617093">
+		<nd ref="8613831827"/>
+		<nd ref="8613831829"/>
+		<nd ref="8613831826"/>
+		<nd ref="8613831825"/>
+		<nd ref="8613831824"/>
+		<nd ref="8613831823"/>
+		<nd ref="8613831822"/>
+		<nd ref="5848930589"/>
+		<nd ref="8613831828"/>
+		<nd ref="61362186"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202221"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="sidewalk" v="left"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="8617169">
+		<nd ref="61356839"/>
+		<nd ref="13545255570"/>
+		<nd ref="13545425495"/>
+		<nd ref="61360007"/>
+		<nd ref="13545255582"/>
+		<nd ref="61359197"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="144562"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8637610">
+		<nd ref="61406132"/>
+		<nd ref="7868723383"/>
+		<nd ref="9511598062"/>
+		<nd ref="5211367127"/>
+		<nd ref="1907783659"/>
+		<nd ref="7868723361"/>
+		<nd ref="61428173"/>
+		<nd ref="61428167"/>
+		<nd ref="61428162"/>
+		<nd ref="7868723350"/>
+		<nd ref="61364808"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="213852"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8641870">
+		<nd ref="61542977"/>
+		<nd ref="61549191"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118748"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151728"/>
+		<tag k="width" v="16.8"/>
+	</way>
+<way id="8811864">
+		<nd ref="63549577"/>
+		<nd ref="63518690"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157726"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085243"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="8821228">
+		<nd ref="63645576"/>
+		<nd ref="63694140"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203008"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085255"/>
+		<tag k="width" v="8.5"/>
+	</way>
+<way id="8874249">
+		<nd ref="64615099"/>
+		<nd ref="5002150833"/>
+		<nd ref="5002128243"/>
+		<nd ref="5002205689"/>
+		<nd ref="5002205685"/>
+		<nd ref="5002205691"/>
+		<nd ref="5002205687"/>
+		<nd ref="5002224012"/>
+		<nd ref="5002205698"/>
+		<nd ref="64612335"/>
+		<nd ref="5002205702"/>
+		<nd ref="5002205704"/>
+		<nd ref="5002205706"/>
+		<nd ref="5002224019"/>
+		<nd ref="5002224127"/>
+		<nd ref="5002224124"/>
+		<nd ref="5002224129"/>
+		<nd ref="5000831537"/>
+		<nd ref="64580003"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137812"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="8878134">
+		<nd ref="64686855"/>
+		<nd ref="5612553349"/>
+		<nd ref="5612553354"/>
+		<nd ref="64700862"/>
+		<nd ref="5612553353"/>
+		<nd ref="64701866"/>
+		<nd ref="5612553352"/>
+		<nd ref="64702162"/>
+		<nd ref="5612553351"/>
+		<nd ref="64702644"/>
+		<nd ref="5612553350"/>
+		<nd ref="64711048"/>
+		<nd ref="5612553355"/>
+		<nd ref="64685801"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="158"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+	</way>
+<way id="8891304">
+		<nd ref="64828836"/>
+		<nd ref="64888129"/>
+		<nd ref="64865811"/>
+		<nd ref="64872329"/>
+		<nd ref="64814501"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="171189"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8988987">
+		<nd ref="65711530"/>
+		<nd ref="65603485"/>
+		<nd ref="65813005"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131201"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102548"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9013111">
+		<nd ref="66097543"/>
+		<nd ref="66163618"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109355"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9013271">
+		<nd ref="66140513"/>
+		<nd ref="66135432"/>
+		<nd ref="66117343"/>
+		<nd ref="66136085"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109355"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9029917">
+		<nd ref="66350510"/>
+		<nd ref="66369277"/>
+		<nd ref="66350986"/>
+		<nd ref="66367870"/>
+		<nd ref="66366011"/>
+		<nd ref="66371954"/>
+		<nd ref="66358403"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107107"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090853"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9038658">
+		<nd ref="66465407"/>
+		<nd ref="11629153548"/>
+		<nd ref="8586059249"/>
+		<nd ref="8586059250"/>
+		<nd ref="8586059251"/>
+		<nd ref="8586059252"/>
+		<nd ref="66457683"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="129230"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="9039606">
+		<nd ref="66424689"/>
+		<nd ref="66479494"/>
+		<nd ref="66444914"/>
+		<nd ref="66445415"/>
+		<nd ref="66491748"/>
+		<nd ref="66457857"/>
+		<nd ref="66427827"/>
+		<nd ref="66461708"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="159212"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="9046353">
+		<nd ref="66570525"/>
+		<nd ref="66581678"/>
+		<nd ref="66579909"/>
+		<nd ref="66531920"/>
+		<nd ref="66524302"/>
+		<nd ref="66574305"/>
+		<nd ref="66544646"/>
+		<nd ref="66524387"/>
+		<nd ref="66564065"/>
+		<nd ref="66573824"/>
+		<nd ref="66564532"/>
+		<nd ref="66565961"/>
+		<nd ref="66547440"/>
+		<nd ref="66572726"/>
+		<nd ref="2579554004"/>
+		<nd ref="66588899"/>
+		<nd ref="2579554017"/>
+		<nd ref="66562258"/>
+		<nd ref="66576995"/>
+		<nd ref="2579554023"/>
+		<nd ref="66568729"/>
+		<nd ref="2579554045"/>
+		<nd ref="66525715"/>
+		<nd ref="66543797"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175231"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100635"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9100563">
+		<nd ref="67145778"/>
+		<nd ref="67229265"/>
+		<nd ref="67164394"/>
+		<nd ref="67244890"/>
+		<nd ref="67111823"/>
+		<nd ref="67124126"/>
+		<nd ref="67225893"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168711"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9102451">
+		<nd ref="67161829"/>
+		<nd ref="5479462628"/>
+		<nd ref="67217297"/>
+		<nd ref="7495749240"/>
+		<nd ref="5478063449"/>
+		<nd ref="67145778"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168711"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="surface" v="bricks"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9133425">
+		<nd ref="67681833"/>
+		<nd ref="9052225039"/>
+		<nd ref="67655868"/>
+		<nd ref="67663424"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="210513"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="18.0"/>
+	</way>
+<way id="9133853">
+		<nd ref="67663424"/>
+		<nd ref="67675887"/>
+		<nd ref="67675184"/>
+		<nd ref="11876797070"/>
+		<nd ref="67649210"/>
+		<nd ref="67701530"/>
+		<nd ref="67635123"/>
+		<nd ref="67642473"/>
+		<nd ref="67690113"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="210513"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="18.0"/>
+	</way>
+<way id="9134003">
+		<nd ref="67624834"/>
+		<nd ref="1975556226"/>
+		<nd ref="67711121"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="210513"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9145920">
+		<nd ref="67812388"/>
+		<nd ref="67861448"/>
+		<nd ref="67839421"/>
+		<nd ref="67835828"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="350"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009095153"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9175634">
+		<nd ref="68272495"/>
+		<nd ref="68264204"/>
+		<nd ref="68227608"/>
+		<nd ref="12649746371"/>
+		<nd ref="68230140"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="159370"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091440"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9198477">
+		<nd ref="68530795"/>
+		<nd ref="68565002"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Fifth Street"/>
+	</way>
+<way id="9220713">
+		<nd ref="68857192"/>
+		<nd ref="68794530"/>
+		<nd ref="68844888"/>
+		<nd ref="68866128"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121718"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093703"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9238363">
+		<nd ref="69110918"/>
+		<nd ref="14016422320"/>
+		<nd ref="7001578856"/>
+		<nd ref="6888209867"/>
+		<nd ref="9520379689"/>
+		<nd ref="9520379690"/>
+		<nd ref="14016422321"/>
+		<nd ref="68980509"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168965"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9249030">
+		<nd ref="69236657"/>
+		<nd ref="69211106"/>
+		<nd ref="69224020"/>
+		<nd ref="69159620"/>
+		<nd ref="69216519"/>
+		<nd ref="69246256"/>
+		<nd ref="69158038"/>
+		<nd ref="69197838"/>
+		<nd ref="69164742"/>
+		<nd ref="69199419"/>
+		<nd ref="69211729"/>
+		<nd ref="69160156"/>
+		<nd ref="69160008"/>
+		<nd ref="69255912"/>
+		<nd ref="69254559"/>
+		<nd ref="69237895"/>
+		<nd ref="69191177"/>
+		<nd ref="69202061"/>
+		<nd ref="69169407"/>
+		<nd ref="69144778"/>
+		<nd ref="69170321"/>
+		<nd ref="69145694"/>
+		<nd ref="69167052"/>
+		<nd ref="69162257"/>
+		<nd ref="69225838"/>
+		<nd ref="69246728"/>
+		<nd ref="69167231"/>
+		<nd ref="69210507"/>
+		<nd ref="69140282"/>
+		<nd ref="69178462"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="145946"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093746"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9279249">
+		<nd ref="69663696"/>
+		<nd ref="69625421"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147805"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091915"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9298891">
+		<nd ref="69757706"/>
+		<nd ref="69818617"/>
+		<nd ref="69728882"/>
+		<nd ref="69708379"/>
+		<nd ref="69584943"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111157"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="note" v="FIXME unreviewed oneway"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094203"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="9329462">
+		<nd ref="70399852"/>
+		<nd ref="70363022"/>
+		<nd ref="70398075"/>
+		<nd ref="70374682"/>
+		<nd ref="70406153"/>
+		<nd ref="70335546"/>
+		<nd ref="70411428"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117341"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094315"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9340424">
+		<nd ref="70497221"/>
+		<nd ref="70505534"/>
+		<nd ref="7655892204"/>
+		<nd ref="7432567627"/>
+		<nd ref="70536904"/>
+		<nd ref="7432567630"/>
+		<nd ref="70519032"/>
+		<nd ref="70461400"/>
+		<nd ref="70503536"/>
+		<nd ref="7655892213"/>
+		<nd ref="70471521"/>
+		<nd ref="70559608"/>
+		<nd ref="70486969"/>
+		<nd ref="8204645162"/>
+		<nd ref="5461233340"/>
+		<nd ref="70566957"/>
+		<nd ref="5461233337"/>
+		<nd ref="70512193"/>
+		<nd ref="5461233333"/>
+		<nd ref="70560871"/>
+		<nd ref="5461233331"/>
+		<nd ref="70571633"/>
+		<nd ref="70515880"/>
+		<nd ref="5461233345"/>
+		<nd ref="70476853"/>
+		<nd ref="5461233328"/>
+		<nd ref="70482934"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147477"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9350202">
+		<nd ref="70617714"/>
+		<nd ref="70705361"/>
+		<nd ref="70662654"/>
+		<nd ref="70720397"/>
+		<nd ref="70700072"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159729"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9350209">
+		<nd ref="70639355"/>
+		<nd ref="70634576"/>
+		<nd ref="8397365581"/>
+		<nd ref="70648982"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="165856"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9557174">
+		<nd ref="73902848"/>
+		<nd ref="73894647"/>
+		<nd ref="73917554"/>
+		<nd ref="73878213"/>
+		<nd ref="73921487"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118376"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094745"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9574163">
+		<nd ref="73936433"/>
+		<nd ref="74235329"/>
+		<nd ref="74121360"/>
+		<nd ref="74088361"/>
+		<nd ref="74234951"/>
+		<nd ref="2434602784"/>
+		<nd ref="74179910"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9693985">
+		<nd ref="65650897"/>
+		<nd ref="12182683542"/>
+		<nd ref="6380411601"/>
+		<nd ref="65701892"/>
+		<nd ref="65697519"/>
+		<nd ref="65727499"/>
+		<nd ref="12093910974"/>
+		<nd ref="65703455"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="116024"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100855"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="37120101">
+		<nd ref="67584598"/>
+		<nd ref="67633322"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196633"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="95259912">
+		<nd ref="67682679"/>
+		<nd ref="61764020"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="210513"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="285904316">
+		<nd ref="67711121"/>
+		<nd ref="67710550"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="210513"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="285904317">
+		<nd ref="67710550"/>
+		<nd ref="67680845"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="210513"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="285904318">
+		<nd ref="2895463604"/>
+		<nd ref="67641063"/>
+		<nd ref="67633625"/>
+		<nd ref="67646741"/>
+		<nd ref="67681833"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="210513"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="16.8"/>
+	</way>
+<way id="329198601">
+		<nd ref="61325623"/>
+		<nd ref="7631664282"/>
+		<nd ref="9918123852"/>
+		<nd ref="7634162242"/>
+		<nd ref="61318434"/>
+		<tag k="alt_name" v="5th Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="192238"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="name:wam" v="napanatashe taꝏmâôk"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="525175528">
+		<nd ref="64358099"/>
+		<nd ref="64396996"/>
+		<nd ref="64361060"/>
+		<nd ref="64384007"/>
+		<tag k="access" v="private"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Fifth Street"/>
+	</way>
+<way id="567269431">
+		<nd ref="61360801"/>
+		<nd ref="61358614"/>
+		<nd ref="1111163819"/>
+		<nd ref="5967520475"/>
+		<nd ref="1111163809"/>
+		<nd ref="5967520481"/>
+		<nd ref="1111163820"/>
+		<nd ref="61361200"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="lane"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="144562"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="664755904">
+		<nd ref="64580003"/>
+		<nd ref="5000831535"/>
+		<nd ref="5002205708"/>
+		<nd ref="5002205710"/>
+		<nd ref="64603576"/>
+		<nd ref="5002205712"/>
+		<nd ref="5002205714"/>
+		<nd ref="64610990"/>
+		<nd ref="64593498"/>
+		<nd ref="64606472"/>
+		<nd ref="64626542"/>
+		<nd ref="5002205720"/>
+		<nd ref="5002210824"/>
+		<nd ref="5002210826"/>
+		<nd ref="64610178"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137812"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="664755908">
+		<nd ref="64625768"/>
+		<nd ref="12038046807"/>
+		<nd ref="5002205664"/>
+		<nd ref="5002205666"/>
+		<nd ref="5002223996"/>
+		<nd ref="5002205668"/>
+		<nd ref="5002205671"/>
+		<nd ref="5002205674"/>
+		<nd ref="5002205681"/>
+		<nd ref="5002205683"/>
+		<nd ref="5002150829"/>
+		<nd ref="64615099"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137812"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="664755910">
+		<nd ref="64589744"/>
+		<nd ref="5002205637"/>
+		<nd ref="5002205640"/>
+		<nd ref="5002205643"/>
+		<nd ref="5002205645"/>
+		<nd ref="5002205648"/>
+		<nd ref="5002205652"/>
+		<nd ref="5002205650"/>
+		<nd ref="5002205654"/>
+		<nd ref="5002205656"/>
+		<nd ref="5002205660"/>
+		<nd ref="5002205658"/>
+		<nd ref="5002205662"/>
+		<nd ref="4980964876"/>
+		<nd ref="64625768"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137812"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="665219664">
+		<nd ref="67133876"/>
+		<nd ref="13547176670"/>
+		<nd ref="67229774"/>
+		<nd ref="67208931"/>
+		<nd ref="11058079314"/>
+		<nd ref="67161829"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168711"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="surface" v="bricks"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="701044582">
+		<nd ref="6583734794"/>
+		<nd ref="6583734793"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Fifth Street"/>
+	</way>
+<way id="718922659">
+		<nd ref="61359197"/>
+		<nd ref="13545255592"/>
+		<nd ref="61360801"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="lane"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="144562"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="765842926">
+		<nd ref="67680845"/>
+		<nd ref="9078985712"/>
+		<nd ref="67682679"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="210513"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="776160091">
+		<nd ref="67225893"/>
+		<nd ref="67147119"/>
+		<nd ref="67206559"/>
+		<nd ref="67196866"/>
+		<nd ref="67166224"/>
+		<nd ref="67229808"/>
+		<nd ref="67249268"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168711"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="980643131">
+		<nd ref="1101042435"/>
+		<nd ref="61406132"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="213852"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1039017827">
+		<nd ref="61326583"/>
+		<nd ref="7628787042"/>
+		<nd ref="61326581"/>
+		<nd ref="7628787040"/>
+		<nd ref="61326594"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="192238"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="name:wam" v="napanatashe taꝏmâôk"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1164309054">
+		<nd ref="61326606"/>
+		<nd ref="7629494067"/>
+		<nd ref="61326594"/>
+		<tag k="alt_name" v="5th Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="192238"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="name:wam" v="napanatashe taꝏmâôk"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1180794526">
+		<nd ref="1053541761"/>
+		<nd ref="7628787342"/>
+		<nd ref="7628787339"/>
+		<nd ref="61327354"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="192238"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="name:wam" v="napanatashe taꝏmâôk"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1180794527">
+		<nd ref="61326926"/>
+		<nd ref="7629493731"/>
+		<nd ref="61328247"/>
+		<nd ref="7629493735"/>
+		<nd ref="61326784"/>
+		<nd ref="7629493970"/>
+		<nd ref="61326606"/>
+		<tag k="alt_name" v="5th Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="192238"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="name:wam" v="napanatashe taꝏmâôk"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1264064223">
+		<nd ref="61318434"/>
+		<nd ref="7890150617"/>
+		<nd ref="61318435"/>
+		<tag k="alt_name" v="5th Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="192238"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="name:wam" v="napanatashe taꝏmâôk"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1551562518">
+		<nd ref="66097543"/>
+		<nd ref="66136085"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109355"/>
+		<tag k="name" v="Fifth Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102824"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.6"/>
+	</way>
+  </modify>
+</osmChange>

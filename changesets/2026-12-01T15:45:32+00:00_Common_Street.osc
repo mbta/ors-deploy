@@ -1,0 +1,2663 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8648250">
+		<nd ref="61346682"/>
+		<nd ref="11737726041"/>
+		<nd ref="7865829972"/>
+		<nd ref="61346684"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="180206"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8655506">
+		<nd ref="61724702"/>
+		<nd ref="61721189"/>
+		<nd ref="61728881"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="133693"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8658578">
+		<nd ref="61784351"/>
+		<nd ref="61781138"/>
+		<nd ref="61770199"/>
+		<nd ref="61784141"/>
+		<nd ref="61780067"/>
+		<nd ref="61784660"/>
+		<nd ref="8213532449"/>
+		<nd ref="61773265"/>
+		<nd ref="6976458319"/>
+		<nd ref="61771212"/>
+		<nd ref="8229754391"/>
+		<nd ref="8178995233"/>
+		<nd ref="61768342"/>
+		<nd ref="6930399435"/>
+		<nd ref="6878634740"/>
+		<nd ref="61772435"/>
+		<nd ref="6878634741"/>
+		<nd ref="61767220"/>
+		<nd ref="61777085"/>
+		<nd ref="61776931"/>
+		<nd ref="61785068"/>
+		<nd ref="61779530"/>
+		<nd ref="61779286"/>
+		<nd ref="61780109"/>
+		<nd ref="8061687486"/>
+		<nd ref="8659733927"/>
+		<nd ref="61779365"/>
+		<nd ref="61783213"/>
+		<nd ref="61781015"/>
+		<nd ref="11812192827"/>
+		<nd ref="61772616"/>
+		<nd ref="61779015"/>
+		<nd ref="61768231"/>
+		<nd ref="61775186"/>
+		<nd ref="61781889"/>
+		<nd ref="61776461"/>
+		<nd ref="61780289"/>
+		<nd ref="61779926"/>
+		<nd ref="61775509"/>
+		<nd ref="61783606"/>
+		<nd ref="61784201"/>
+		<nd ref="61781359"/>
+		<nd ref="61775126"/>
+		<nd ref="61768485"/>
+		<nd ref="61778846"/>
+		<nd ref="61774534"/>
+		<nd ref="61780587"/>
+		<nd ref="61768538"/>
+		<nd ref="61785205"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="106590"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151906"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8696325">
+		<nd ref="62157730"/>
+		<nd ref="62115657"/>
+		<nd ref="62152652"/>
+		<nd ref="62164370"/>
+		<nd ref="62123226"/>
+		<nd ref="62132013"/>
+		<nd ref="62143314"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="127463"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009084904"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8738346">
+		<nd ref="62566591"/>
+		<nd ref="6144060494"/>
+		<nd ref="62628733"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195376"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085031"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8850963">
+		<nd ref="64198314"/>
+		<nd ref="7467804690"/>
+		<nd ref="11482482848"/>
+		<nd ref="7467804691"/>
+		<nd ref="6755805961"/>
+		<nd ref="6755805967"/>
+		<nd ref="64195703"/>
+		<nd ref="11482482853"/>
+		<nd ref="8321082806"/>
+		<nd ref="8321101921"/>
+		<nd ref="64219673"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203756"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8850978">
+		<nd ref="64156476"/>
+		<nd ref="8210039192"/>
+		<nd ref="7916049739"/>
+		<nd ref="8210039210"/>
+		<nd ref="3631699666"/>
+		<nd ref="64186353"/>
+		<nd ref="64175462"/>
+		<nd ref="5474603819"/>
+		<nd ref="64159300"/>
+		<nd ref="64211223"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203756"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8851897">
+		<nd ref="64160804"/>
+		<nd ref="5474607240"/>
+		<nd ref="64156476"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203756"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8861934">
+		<nd ref="64366158"/>
+		<nd ref="5689012741"/>
+		<nd ref="8814344562"/>
+		<nd ref="5689012739"/>
+		<nd ref="64382555"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="209679"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101955"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8862081">
+		<nd ref="64379341"/>
+		<nd ref="9073340488"/>
+		<nd ref="12233725710"/>
+		<nd ref="12990756355"/>
+		<nd ref="64366158"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="209679"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101955"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8882080">
+		<nd ref="64786996"/>
+		<nd ref="64777223"/>
+		<nd ref="13644051602"/>
+		<nd ref="64801186"/>
+		<nd ref="64792494"/>
+		<nd ref="13644051603"/>
+		<nd ref="13644051568"/>
+		<nd ref="9048061089"/>
+		<nd ref="64768064"/>
+		<nd ref="9301082712"/>
+		<nd ref="64763641"/>
+		<nd ref="2560755950"/>
+		<nd ref="2560755952"/>
+		<nd ref="64769839"/>
+		<nd ref="64765206"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="212248"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100845"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8911136">
+		<nd ref="65166552"/>
+		<nd ref="65166605"/>
+		<nd ref="65209900"/>
+		<nd ref="2895847895"/>
+		<nd ref="65179856"/>
+		<nd ref="2895847900"/>
+		<nd ref="65181257"/>
+		<nd ref="2895847885"/>
+		<nd ref="65237585"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204779"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102326"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="8979860">
+		<nd ref="65702544"/>
+		<nd ref="65759338"/>
+		<nd ref="65718421"/>
+		<nd ref="2269030825"/>
+		<nd ref="65710568"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="163694"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102750"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="8996226">
+		<nd ref="65910539"/>
+		<nd ref="6075022433"/>
+		<nd ref="6075022432"/>
+		<nd ref="6075022421"/>
+		<nd ref="65910527"/>
+		<nd ref="6075022434"/>
+		<nd ref="65907946"/>
+		<nd ref="65906593"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173725"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="8997837">
+		<nd ref="1622848199"/>
+		<nd ref="6061418718"/>
+		<nd ref="6061418720"/>
+		<nd ref="6061418723"/>
+		<nd ref="6061418707"/>
+		<nd ref="6061418722"/>
+		<nd ref="6061418709"/>
+		<nd ref="6061418715"/>
+		<nd ref="6061418712"/>
+		<nd ref="65906812"/>
+		<nd ref="6061418710"/>
+		<nd ref="6061438630"/>
+		<nd ref="6061438639"/>
+		<nd ref="65917186"/>
+		<nd ref="6061438647"/>
+		<nd ref="6061438649"/>
+		<nd ref="6061438650"/>
+		<nd ref="6061438646"/>
+		<nd ref="6061438631"/>
+		<nd ref="6061438629"/>
+		<nd ref="6061438633"/>
+		<nd ref="65889957"/>
+		<nd ref="6061438641"/>
+		<nd ref="6061438635"/>
+		<nd ref="65917735"/>
+		<nd ref="6061438648"/>
+		<nd ref="6061438640"/>
+		<nd ref="65907391"/>
+		<nd ref="6061438632"/>
+		<nd ref="6061438636"/>
+		<nd ref="65907816"/>
+		<nd ref="65915184"/>
+		<nd ref="9641928422"/>
+		<nd ref="5461153642"/>
+		<nd ref="65901591"/>
+		<nd ref="65909485"/>
+		<nd ref="65883535"/>
+		<nd ref="65908450"/>
+		<nd ref="65908011"/>
+		<nd ref="65914770"/>
+		<nd ref="65915632"/>
+		<nd ref="6061609855"/>
+		<nd ref="6061609861"/>
+		<nd ref="65909322"/>
+		<nd ref="6061609857"/>
+		<nd ref="65879254"/>
+		<nd ref="65894878"/>
+		<nd ref="6061623413"/>
+		<nd ref="65897151"/>
+		<nd ref="65891934"/>
+		<nd ref="65896085"/>
+		<nd ref="6061609854"/>
+		<nd ref="65912366"/>
+		<nd ref="65916330"/>
+		<nd ref="6877575903"/>
+		<nd ref="6061609860"/>
+		<nd ref="65878964"/>
+		<nd ref="6061609853"/>
+		<nd ref="6061609856"/>
+		<nd ref="65916691"/>
+		<nd ref="6061644588"/>
+		<nd ref="6061644176"/>
+		<nd ref="65906618"/>
+		<nd ref="65912657"/>
+		<nd ref="65912507"/>
+		<nd ref="65891069"/>
+		<nd ref="65887454"/>
+		<nd ref="65903192"/>
+		<nd ref="1673828031"/>
+		<nd ref="65887674"/>
+		<nd ref="65910962"/>
+		<nd ref="65907386"/>
+		<nd ref="65898912"/>
+		<nd ref="6877575907"/>
+		<nd ref="65907810"/>
+		<nd ref="65897966"/>
+		<nd ref="65904147"/>
+		<nd ref="65914951"/>
+		<nd ref="65881808"/>
+		<nd ref="65887599"/>
+		<nd ref="65908837"/>
+		<nd ref="8620576426"/>
+		<nd ref="65913768"/>
+		<nd ref="65886004"/>
+		<nd ref="65914749"/>
+		<nd ref="65879772"/>
+		<nd ref="65916806"/>
+		<nd ref="65918769"/>
+		<nd ref="65917375"/>
+		<nd ref="8251016994"/>
+		<nd ref="65880464"/>
+		<nd ref="65915243"/>
+		<nd ref="65875882"/>
+		<nd ref="65897169"/>
+		<nd ref="65915767"/>
+		<nd ref="65906261"/>
+		<nd ref="7182963935"/>
+		<nd ref="65906896"/>
+		<nd ref="7001273948"/>
+		<nd ref="6075022429"/>
+		<nd ref="6075022442"/>
+		<nd ref="6075022438"/>
+		<nd ref="8251016971"/>
+		<nd ref="6075022451"/>
+		<nd ref="65903024"/>
+		<nd ref="6075022420"/>
+		<nd ref="6075022449"/>
+		<nd ref="65892854"/>
+		<nd ref="6075022440"/>
+		<nd ref="65911724"/>
+		<nd ref="6075022430"/>
+		<nd ref="65907703"/>
+		<nd ref="6075022450"/>
+		<nd ref="6075022457"/>
+		<nd ref="65890202"/>
+		<nd ref="6075022445"/>
+		<nd ref="6075022444"/>
+		<nd ref="6075022455"/>
+		<nd ref="65906593"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173725"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9030481">
+		<nd ref="66320821"/>
+		<nd ref="66354501"/>
+		<nd ref="66288247"/>
+		<nd ref="66331156"/>
+		<nd ref="66319028"/>
+		<nd ref="66314364"/>
+		<nd ref="66301798"/>
+		<nd ref="66331482"/>
+		<nd ref="66350679"/>
+		<nd ref="66343202"/>
+		<nd ref="66356972"/>
+		<nd ref="66357865"/>
+		<nd ref="66363571"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="149092"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102717"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9232302">
+		<nd ref="69022136"/>
+		<nd ref="1771601758"/>
+		<nd ref="69031175"/>
+		<nd ref="5515250182"/>
+		<nd ref="1771601753"/>
+		<nd ref="5515250172"/>
+		<nd ref="69054564"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9232507">
+		<nd ref="69054564"/>
+		<nd ref="5515250171"/>
+		<nd ref="5515250184"/>
+		<nd ref="1771601756"/>
+		<nd ref="5515250183"/>
+		<nd ref="1771601761"/>
+		<nd ref="69025543"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="massgis:way_id" v="212660"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094037"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9251427">
+		<nd ref="12581317710"/>
+		<nd ref="69218177"/>
+		<nd ref="12581317719"/>
+		<nd ref="12581317721"/>
+		<nd ref="12603367407"/>
+		<nd ref="69210267"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="169203"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094125"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9261690">
+		<nd ref="69369459"/>
+		<nd ref="69370010"/>
+		<nd ref="69352492"/>
+		<nd ref="69359349"/>
+		<nd ref="69402210"/>
+		<nd ref="69416637"/>
+		<nd ref="69391619"/>
+		<nd ref="69412041"/>
+		<nd ref="69337103"/>
+		<nd ref="69342900"/>
+		<nd ref="69390007"/>
+		<nd ref="69354023"/>
+		<nd ref="69343582"/>
+		<nd ref="69379510"/>
+		<nd ref="69406062"/>
+		<nd ref="69380030"/>
+		<nd ref="69343439"/>
+		<nd ref="69368977"/>
+		<nd ref="69372855"/>
+		<nd ref="69390819"/>
+		<nd ref="69347558"/>
+		<nd ref="69403353"/>
+		<nd ref="69335604"/>
+		<nd ref="69395217"/>
+		<nd ref="69362401"/>
+		<nd ref="69420573"/>
+		<nd ref="69400910"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="177131"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091906"/>
+		<tag k="width" v="7.9"/>
+	</way>
+<way id="9317217">
+		<nd ref="70208069"/>
+		<nd ref="7843523787"/>
+		<nd ref="2652962322"/>
+		<nd ref="70219715"/>
+		<nd ref="70229665"/>
+		<nd ref="6758768478"/>
+		<nd ref="2652990729"/>
+		<nd ref="2652990748"/>
+		<nd ref="70250489"/>
+		<nd ref="70209889"/>
+		<nd ref="7843516219"/>
+		<nd ref="70219458"/>
+		<nd ref="70233484"/>
+		<nd ref="7843516223"/>
+		<nd ref="2652990761"/>
+		<nd ref="11656203408"/>
+		<nd ref="7277707563"/>
+		<nd ref="7277707562"/>
+		<nd ref="2652990723"/>
+		<nd ref="70210375"/>
+		<nd ref="70217725"/>
+		<nd ref="8724343967"/>
+		<nd ref="12686155902"/>
+		<nd ref="12686155901"/>
+		<nd ref="2652990765"/>
+		<nd ref="70212020"/>
+		<nd ref="13542336722"/>
+		<nd ref="2652990743"/>
+		<nd ref="12686155903"/>
+		<nd ref="12686155904"/>
+		<nd ref="2652990737"/>
+		<nd ref="12686155905"/>
+		<nd ref="12686155906"/>
+		<nd ref="12686155907"/>
+		<nd ref="7277707564"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129518"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9343577">
+		<nd ref="70574083"/>
+		<nd ref="13141967281"/>
+		<nd ref="5703626392"/>
+		<nd ref="3746819987"/>
+		<nd ref="3746795436"/>
+		<nd ref="13141967273"/>
+		<nd ref="13141967274"/>
+		<nd ref="70554964"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:left" v="yes"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9343585">
+		<nd ref="70584764"/>
+		<nd ref="13140306281"/>
+		<nd ref="5784227631"/>
+		<nd ref="5703626393"/>
+		<nd ref="13141967279"/>
+		<nd ref="70574083"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="165218"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9388182">
+		<nd ref="71349932"/>
+		<nd ref="71324808"/>
+		<nd ref="71250656"/>
+		<nd ref="71317985"/>
+		<nd ref="71270122"/>
+		<nd ref="71296117"/>
+		<nd ref="71231074"/>
+		<nd ref="71343565"/>
+		<nd ref="71261303"/>
+		<nd ref="71246238"/>
+		<nd ref="71283820"/>
+		<nd ref="71276104"/>
+		<nd ref="71313274"/>
+		<nd ref="71263244"/>
+		<nd ref="71297388"/>
+		<nd ref="71300430"/>
+		<nd ref="9049853971"/>
+		<nd ref="71312330"/>
+		<nd ref="9049853969"/>
+		<nd ref="71289293"/>
+		<nd ref="71314125"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195655"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092140"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9456382">
+		<nd ref="72240694"/>
+		<nd ref="10840887818"/>
+		<nd ref="72220152"/>
+		<nd ref="72305800"/>
+		<nd ref="72230146"/>
+		<nd ref="10840887817"/>
+		<nd ref="72262469"/>
+		<nd ref="9805619418"/>
+		<nd ref="10840887816"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="207347"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9512831">
+		<nd ref="73183645"/>
+		<nd ref="624644890"/>
+		<nd ref="73241243"/>
+		<nd ref="73219001"/>
+		<nd ref="73179051"/>
+		<nd ref="624644897"/>
+		<nd ref="14157688468"/>
+		<nd ref="73183439"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="146485"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094650"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9618344">
+		<nd ref="3477951153"/>
+		<nd ref="74959371"/>
+		<nd ref="4474703553"/>
+		<nd ref="3477941212"/>
+		<nd ref="74959010"/>
+		<nd ref="74970601"/>
+		<nd ref="3477930578"/>
+		<nd ref="74972651"/>
+		<nd ref="3477931698"/>
+		<nd ref="4474703551"/>
+		<nd ref="10233674258"/>
+		<nd ref="3477930579"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109147"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009095153"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9627002">
+		<nd ref="75096940"/>
+		<nd ref="75088178"/>
+		<nd ref="75101435"/>
+		<nd ref="75121346"/>
+		<nd ref="75048646"/>
+		<nd ref="75104289"/>
+		<nd ref="75096773"/>
+		<nd ref="75119047"/>
+		<nd ref="75055133"/>
+		<nd ref="75108188"/>
+		<nd ref="75112087"/>
+		<nd ref="75049379"/>
+		<nd ref="75097428"/>
+		<nd ref="7809181520"/>
+		<nd ref="75121750"/>
+		<nd ref="8050196674"/>
+		<nd ref="8050196682"/>
+		<nd ref="75036012"/>
+		<nd ref="75126829"/>
+		<nd ref="75123037"/>
+		<nd ref="8956634143"/>
+		<nd ref="75105759"/>
+		<nd ref="75085971"/>
+		<nd ref="7265447414"/>
+		<nd ref="75048960"/>
+		<nd ref="75085699"/>
+		<nd ref="75102854"/>
+		<nd ref="75077404"/>
+		<nd ref="75081154"/>
+		<nd ref="75074082"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="126093"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093126"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9638146">
+		<nd ref="75233046"/>
+		<nd ref="12703696465"/>
+		<nd ref="75245178"/>
+		<nd ref="3136926704"/>
+		<nd ref="75219718"/>
+		<nd ref="3136926707"/>
+		<nd ref="3136926708"/>
+		<nd ref="3136926713"/>
+		<nd ref="75229218"/>
+		<nd ref="9652968393"/>
+		<nd ref="12703696433"/>
+		<nd ref="75219145"/>
+		<nd ref="3136926721"/>
+		<nd ref="75247942"/>
+		<nd ref="12703567356"/>
+		<nd ref="9652968394"/>
+		<nd ref="3136927159"/>
+		<nd ref="75240316"/>
+		<nd ref="9652968395"/>
+		<nd ref="4902899974"/>
+		<nd ref="4902899966"/>
+		<nd ref="3136927232"/>
+		<nd ref="75240539"/>
+		<nd ref="75235169"/>
+		<nd ref="1418792689"/>
+		<nd ref="75244644"/>
+		<nd ref="75223631"/>
+		<nd ref="1418792719"/>
+		<nd ref="3137067898"/>
+		<nd ref="1418792692"/>
+		<nd ref="3137067911"/>
+		<nd ref="75225710"/>
+		<nd ref="75238450"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9638527">
+		<nd ref="571322801"/>
+		<nd ref="12686400954"/>
+		<nd ref="12686400953"/>
+		<nd ref="75247104"/>
+		<nd ref="12686400949"/>
+		<nd ref="12686400948"/>
+		<nd ref="5458640387"/>
+		<nd ref="12686400947"/>
+		<nd ref="12686400946"/>
+		<nd ref="12686400945"/>
+		<nd ref="4898364427"/>
+		<nd ref="12688804117"/>
+		<nd ref="7912535764"/>
+		<nd ref="75245523"/>
+		<nd ref="4898370652"/>
+		<nd ref="12688804105"/>
+		<nd ref="4898325669"/>
+		<nd ref="12688804106"/>
+		<nd ref="12688641452"/>
+		<nd ref="4898370646"/>
+		<nd ref="4898370650"/>
+		<nd ref="4898374721"/>
+		<nd ref="75222529"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.0"/>
+	</way>
+<way id="9638807">
+		<nd ref="75231026"/>
+		<nd ref="75225915"/>
+		<nd ref="1418792728"/>
+		<nd ref="3137076529"/>
+		<nd ref="3137067953"/>
+		<nd ref="3137067950"/>
+		<nd ref="75236194"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207102"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="Town of Belmont, MA - GIS Department"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="29988659">
+		<nd ref="330119654"/>
+		<nd ref="5163955885"/>
+		<nd ref="5093422743"/>
+		<nd ref="5093444108"/>
+		<nd ref="1453379200"/>
+		<nd ref="1453379194"/>
+		<nd ref="330135634"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="44123586">
+		<nd ref="330131176"/>
+		<nd ref="5143663199"/>
+		<nd ref="5143663191"/>
+		<nd ref="1453485498"/>
+		<nd ref="1453485490"/>
+		<nd ref="1453485475"/>
+		<nd ref="5143667123"/>
+		<nd ref="1453485615"/>
+		<nd ref="5143667121"/>
+		<nd ref="5143667122"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="45750263">
+		<nd ref="74320871"/>
+		<nd ref="2629176421"/>
+		<nd ref="3916937422"/>
+		<nd ref="14205345468"/>
+		<nd ref="3161144437"/>
+		<nd ref="14205345467"/>
+		<nd ref="14205345464"/>
+		<nd ref="14205345469"/>
+		<nd ref="14205345465"/>
+		<nd ref="14205345466"/>
+		<nd ref="14205345470"/>
+		<nd ref="74310377"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 38"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="45750265">
+		<nd ref="74376917"/>
+		<nd ref="12260697989"/>
+		<nd ref="12260697990"/>
+		<nd ref="9572019033"/>
+		<nd ref="3161144447"/>
+		<nd ref="3832084554"/>
+		<nd ref="2629176422"/>
+		<nd ref="12260697914"/>
+		<nd ref="3161144450"/>
+		<nd ref="14204762657"/>
+		<nd ref="11251943341"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="95159623">
+		<nd ref="61346668"/>
+		<nd ref="11737726040"/>
+		<nd ref="1103893889"/>
+		<nd ref="61346656"/>
+		<nd ref="61346658"/>
+		<nd ref="1103911167"/>
+		<nd ref="1103911168"/>
+		<nd ref="61346684"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="180206"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="128362801">
+		<nd ref="75236194"/>
+		<nd ref="75221130"/>
+		<nd ref="1418792706"/>
+		<nd ref="75220839"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair;good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196791;207102"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="Town of Belmont, GIS Department"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="132063278">
+		<nd ref="330130925"/>
+		<nd ref="6699068765"/>
+		<nd ref="5143734496"/>
+		<nd ref="330134216"/>
+		<nd ref="5143734504"/>
+		<nd ref="330129386"/>
+		<nd ref="330118815"/>
+		<nd ref="5143734498"/>
+		<nd ref="330127865"/>
+		<nd ref="330129402"/>
+		<nd ref="8229980595"/>
+		<nd ref="5143709757"/>
+		<nd ref="5143709751"/>
+		<nd ref="330126079"/>
+		<nd ref="5143709750"/>
+		<nd ref="5143709753"/>
+		<nd ref="330133251"/>
+		<nd ref="330124154"/>
+		<nd ref="5143709760"/>
+		<nd ref="330134110"/>
+		<nd ref="5143709749"/>
+		<nd ref="330126058"/>
+		<nd ref="330135018"/>
+		<nd ref="330126927"/>
+		<nd ref="330135490"/>
+		<nd ref="330127795"/>
+		<nd ref="330136301"/>
+		<nd ref="330118778"/>
+		<nd ref="5143709759"/>
+		<nd ref="6766511346"/>
+		<nd ref="330122450"/>
+		<nd ref="5143709752"/>
+		<nd ref="330121490"/>
+		<nd ref="330131566"/>
+		<nd ref="330122343"/>
+		<nd ref="330133236"/>
+		<nd ref="330122155"/>
+		<nd ref="330132833"/>
+		<nd ref="5113436100"/>
+		<nd ref="330121221"/>
+		<nd ref="5113436104"/>
+		<nd ref="330120065"/>
+		<nd ref="5113436101"/>
+		<nd ref="5113436106"/>
+		<nd ref="330126571"/>
+		<nd ref="330130705"/>
+		<nd ref="5113423947"/>
+		<nd ref="1453485612"/>
+		<nd ref="5113423950"/>
+		<nd ref="5113423941"/>
+		<nd ref="5113423945"/>
+		<nd ref="5113423939"/>
+		<nd ref="5113423940"/>
+		<nd ref="5113423944"/>
+		<nd ref="330120125"/>
+		<nd ref="5113423957"/>
+		<nd ref="330129144"/>
+		<nd ref="330118653"/>
+		<nd ref="330128983"/>
+		<nd ref="330133136"/>
+		<nd ref="5108085842"/>
+		<nd ref="330123970"/>
+		<nd ref="5108085841"/>
+		<nd ref="5108085839"/>
+		<nd ref="330131376"/>
+		<nd ref="330121803"/>
+		<nd ref="330132105"/>
+		<nd ref="330120411"/>
+		<nd ref="330133881"/>
+		<nd ref="5108085838"/>
+		<nd ref="330123691"/>
+		<nd ref="330133100"/>
+		<nd ref="330122703"/>
+		<nd ref="330132099"/>
+		<nd ref="330120802"/>
+		<nd ref="330129859"/>
+		<nd ref="5460968806"/>
+		<nd ref="330134118"/>
+		<nd ref="330123586"/>
+		<nd ref="330133837"/>
+		<nd ref="5108011532"/>
+		<nd ref="330132293"/>
+		<nd ref="5108011528"/>
+		<nd ref="330122884"/>
+		<nd ref="5108011535"/>
+		<nd ref="330132969"/>
+		<nd ref="330121440"/>
+		<nd ref="330125031"/>
+		<nd ref="330133600"/>
+		<nd ref="330129554"/>
+		<nd ref="330135948"/>
+		<nd ref="8251112495"/>
+		<nd ref="330128408"/>
+		<nd ref="5108011525"/>
+		<nd ref="330135158"/>
+		<nd ref="5108011529"/>
+		<nd ref="330126597"/>
+		<nd ref="5107986553"/>
+		<nd ref="330129156"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="132065286">
+		<nd ref="330136242"/>
+		<nd ref="5143890567"/>
+		<nd ref="330126838"/>
+		<nd ref="5143663194"/>
+		<nd ref="330123783"/>
+		<nd ref="5143709755"/>
+		<nd ref="330133112"/>
+		<nd ref="5143709763"/>
+		<nd ref="5143709744"/>
+		<nd ref="330126051"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="132222885">
+		<nd ref="69161694"/>
+		<nd ref="69177759"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="115272"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094103"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="16.8"/>
+	</way>
+<way id="132222887">
+		<nd ref="69177759"/>
+		<nd ref="69125398"/>
+		<nd ref="69166583"/>
+		<nd ref="69135189"/>
+		<nd ref="69148962"/>
+		<nd ref="69142083"/>
+		<nd ref="7961296037"/>
+		<nd ref="69180171"/>
+		<nd ref="69121990"/>
+		<nd ref="7961296038"/>
+		<nd ref="69117486"/>
+		<nd ref="6885092456"/>
+		<nd ref="6885092448"/>
+		<nd ref="11701995505"/>
+		<nd ref="8620372576"/>
+		<nd ref="69158784"/>
+		<nd ref="69181774"/>
+		<nd ref="7961296040"/>
+		<nd ref="69136487"/>
+		<nd ref="7961296039"/>
+		<nd ref="5901057585"/>
+		<nd ref="69161386"/>
+		<nd ref="8251070553"/>
+		<nd ref="13812519250"/>
+		<nd ref="13812519489"/>
+		<nd ref="4486249670"/>
+		<nd ref="3474225821"/>
+		<nd ref="12083662070"/>
+		<nd ref="3474225831"/>
+		<nd ref="69168055"/>
+		<nd ref="69150320"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="115272"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094103"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="16.8"/>
+	</way>
+<way id="132962694">
+		<nd ref="4573988713"/>
+		<nd ref="8784077706"/>
+		<nd ref="69134656"/>
+		<nd ref="69127360"/>
+		<nd ref="69162638"/>
+		<nd ref="69129678"/>
+		<nd ref="69147699"/>
+		<nd ref="69138315"/>
+		<nd ref="69175286"/>
+		<nd ref="69136188"/>
+		<nd ref="69162903"/>
+		<nd ref="69161645"/>
+		<nd ref="69161258"/>
+		<nd ref="69163265"/>
+		<nd ref="69163580"/>
+		<nd ref="69146561"/>
+		<nd ref="69143528"/>
+		<nd ref="69146655"/>
+		<nd ref="69141540"/>
+		<nd ref="69163662"/>
+		<nd ref="69118321"/>
+		<nd ref="69164269"/>
+		<nd ref="69170138"/>
+		<nd ref="69147660"/>
+		<nd ref="69134859"/>
+		<nd ref="69161676"/>
+		<nd ref="69137009"/>
+		<nd ref="69123311"/>
+		<nd ref="69139592"/>
+		<nd ref="69109789"/>
+		<nd ref="69162620"/>
+		<nd ref="69123869"/>
+		<nd ref="69122004"/>
+		<nd ref="69165305"/>
+		<nd ref="69164098"/>
+		<nd ref="69171252"/>
+		<nd ref="69143664"/>
+		<nd ref="7975371761"/>
+		<nd ref="7975371748"/>
+		<nd ref="7975371762"/>
+		<nd ref="69123458"/>
+		<nd ref="7975371764"/>
+		<nd ref="69162899"/>
+		<nd ref="69147316"/>
+		<nd ref="69145378"/>
+		<nd ref="69172058"/>
+		<nd ref="69135512"/>
+		<nd ref="69142931"/>
+		<nd ref="69161829"/>
+		<nd ref="69160655"/>
+		<nd ref="69167654"/>
+		<nd ref="69131275"/>
+		<nd ref="69114090"/>
+		<nd ref="69174633"/>
+		<nd ref="69172979"/>
+		<nd ref="69161716"/>
+		<nd ref="69145705"/>
+		<nd ref="69166112"/>
+		<nd ref="69151211"/>
+		<nd ref="8370534706"/>
+		<nd ref="69169760"/>
+		<nd ref="6765910799"/>
+		<nd ref="69131811"/>
+		<nd ref="11171189874"/>
+		<nd ref="69138596"/>
+		<nd ref="11171189875"/>
+		<nd ref="69181306"/>
+		<nd ref="69155926"/>
+		<nd ref="6370526096"/>
+		<nd ref="7848154262"/>
+		<nd ref="7848154263"/>
+		<nd ref="7848154264"/>
+		<nd ref="69135901"/>
+		<nd ref="7848154265"/>
+		<nd ref="7848154267"/>
+		<nd ref="7848154266"/>
+		<nd ref="69159179"/>
+		<nd ref="7848154261"/>
+		<nd ref="7848154260"/>
+		<nd ref="7848154259"/>
+		<nd ref="69141389"/>
+		<nd ref="7848154258"/>
+		<nd ref="69152664"/>
+		<nd ref="7848154246"/>
+		<nd ref="7848154247"/>
+		<nd ref="7848154248"/>
+		<nd ref="7848154249"/>
+		<nd ref="69130975"/>
+		<nd ref="7848154250"/>
+		<nd ref="7848154251"/>
+		<nd ref="7848154252"/>
+		<nd ref="69157515"/>
+		<nd ref="7794202863"/>
+		<nd ref="69119043"/>
+		<nd ref="69151405"/>
+		<nd ref="69136360"/>
+		<nd ref="69149551"/>
+		<nd ref="69154554"/>
+		<nd ref="7703986951"/>
+		<nd ref="1463030639"/>
+		<nd ref="69179368"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="115272"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094103"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="149281138">
+		<nd ref="65910758"/>
+		<nd ref="8621385915"/>
+		<nd ref="65898609"/>
+		<nd ref="6061332616"/>
+		<nd ref="6061332588"/>
+		<nd ref="65915032"/>
+		<nd ref="6061332593"/>
+		<nd ref="65905489"/>
+		<nd ref="6061332596"/>
+		<nd ref="6061332614"/>
+		<nd ref="65909831"/>
+		<nd ref="65893836"/>
+		<nd ref="6061332613"/>
+		<nd ref="65913493"/>
+		<nd ref="6061332602"/>
+		<nd ref="65902969"/>
+		<nd ref="6061332621"/>
+		<nd ref="6061332617"/>
+		<nd ref="65898650"/>
+		<nd ref="65906319"/>
+		<nd ref="65911824"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173725"/>
+		<tag k="maxspeed" v="15 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="187639146">
+		<nd ref="73132925"/>
+		<nd ref="13545233057"/>
+		<nd ref="4613174597"/>
+		<nd ref="73084733"/>
+		<nd ref="9678598314"/>
+		<nd ref="73131877"/>
+		<nd ref="73084288"/>
+		<nd ref="73120665"/>
+		<nd ref="986189129"/>
+		<nd ref="1399779904"/>
+		<nd ref="9678598313"/>
+		<nd ref="13545193956"/>
+		<nd ref="73111325"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201140"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="225786629">
+		<nd ref="6061418707"/>
+		<nd ref="6061418721"/>
+		<nd ref="6061418711"/>
+		<nd ref="6061418714"/>
+		<nd ref="6061418713"/>
+		<nd ref="6061418717"/>
+		<nd ref="1622848486"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173725"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="311856833">
+		<nd ref="68283663"/>
+		<nd ref="12066559070"/>
+		<nd ref="12066557068"/>
+		<nd ref="68258103"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="no"/>
+		<tag k="massgis:way_id" v="167613"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091440"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="451614224">
+		<nd ref="326475263"/>
+		<nd ref="69610920"/>
+		<nd ref="69489220"/>
+		<nd ref="326450198"/>
+		<nd ref="69612957"/>
+		<nd ref="69436457"/>
+		<nd ref="14291116967"/>
+		<nd ref="69573891"/>
+		<nd ref="69484411"/>
+		<nd ref="69471276"/>
+		<nd ref="69478324"/>
+		<nd ref="10867724194"/>
+		<nd ref="69571627"/>
+		<nd ref="69444143"/>
+		<nd ref="69608728"/>
+		<nd ref="4484390869"/>
+		<nd ref="69450969"/>
+		<nd ref="9055613408"/>
+		<nd ref="4483073100"/>
+		<nd ref="9055613406"/>
+		<nd ref="4483073099"/>
+		<nd ref="4484390867"/>
+		<nd ref="69556981"/>
+		<nd ref="4484390868"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="461964145">
+		<nd ref="69154312"/>
+		<nd ref="8784077704"/>
+		<nd ref="8784077707"/>
+		<nd ref="7961296032"/>
+		<nd ref="69123816"/>
+		<nd ref="4573988720"/>
+		<nd ref="7961296034"/>
+		<nd ref="1455014220"/>
+		<nd ref="69114511"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="115272"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094103"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="461964146">
+		<nd ref="4573988713"/>
+		<nd ref="8784077705"/>
+		<nd ref="8784077709"/>
+		<nd ref="69154312"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="498389968">
+		<nd ref="4898374086"/>
+		<nd ref="4898368841"/>
+		<nd ref="4898368835"/>
+		<nd ref="4898368839"/>
+		<nd ref="4898368844"/>
+		<nd ref="12431036258"/>
+		<nd ref="4898368849"/>
+		<nd ref="75244817"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="lane"/>
+		<tag k="cycleway:both:lane" v="exclusive"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.0"/>
+	</way>
+<way id="511273418">
+		<nd ref="68273947"/>
+		<nd ref="7324912941"/>
+		<nd ref="3176064885"/>
+		<nd ref="8310491633"/>
+		<nd ref="7324912946"/>
+		<nd ref="68263915"/>
+		<nd ref="5001555303"/>
+		<nd ref="7324912943"/>
+		<nd ref="68240605"/>
+		<nd ref="12066543213"/>
+		<nd ref="68283663"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="167613"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091440"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="516710159">
+		<nd ref="73134804"/>
+		<nd ref="13550959270"/>
+		<nd ref="5364235162"/>
+		<nd ref="73125889"/>
+		<nd ref="5043755510"/>
+		<nd ref="5043755505"/>
+		<nd ref="73119315"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201140"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="516710164">
+		<nd ref="73050399"/>
+		<nd ref="73063356"/>
+		<nd ref="1070134846"/>
+		<nd ref="6979940881"/>
+		<nd ref="73085193"/>
+		<nd ref="73048807"/>
+		<nd ref="73125171"/>
+		<nd ref="73061169"/>
+		<nd ref="73109494"/>
+		<nd ref="73059088"/>
+		<nd ref="73046908"/>
+		<nd ref="9678600518"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201140"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="518425284">
+		<nd ref="75222529"/>
+		<nd ref="14341919960"/>
+		<nd ref="12688641414"/>
+		<nd ref="12688641456"/>
+		<nd ref="4898374086"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="lane"/>
+		<tag k="cycleway:left:lane" v="advisory"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="cycleway:right:lane" v="exclusive"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.0"/>
+	</way>
+<way id="521937043">
+		<nd ref="330118968"/>
+		<nd ref="330123525"/>
+		<nd ref="5084764446"/>
+		<nd ref="5084764444"/>
+		<nd ref="5084764441"/>
+		<nd ref="1056001867"/>
+		<nd ref="5084764432"/>
+		<nd ref="5084764437"/>
+		<nd ref="5084764433"/>
+		<nd ref="5084764429"/>
+		<nd ref="330131969"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="521937044">
+		<nd ref="5084759629"/>
+		<nd ref="6696254129"/>
+		<nd ref="5084764443"/>
+		<nd ref="5084764431"/>
+		<nd ref="5084764438"/>
+		<nd ref="330118968"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="529545734">
+		<nd ref="330129190"/>
+		<nd ref="330130925"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="529545737">
+		<nd ref="330129190"/>
+		<nd ref="5143773848"/>
+		<nd ref="5143773849"/>
+		<nd ref="5143773843"/>
+		<nd ref="5143773846"/>
+		<nd ref="6699068763"/>
+		<nd ref="5143773845"/>
+		<nd ref="5143773842"/>
+		<nd ref="5143773844"/>
+		<nd ref="5143773837"/>
+		<nd ref="3275350997"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="529545741">
+		<nd ref="3275350997"/>
+		<nd ref="5143773852"/>
+		<nd ref="5143773839"/>
+		<nd ref="5143773840"/>
+		<nd ref="5143773851"/>
+		<nd ref="6699068764"/>
+		<nd ref="5143773841"/>
+		<nd ref="5143773847"/>
+		<nd ref="5143773850"/>
+		<nd ref="5143773838"/>
+		<nd ref="330129190"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="533590179">
+		<nd ref="75223943"/>
+		<nd ref="75231332"/>
+		<nd ref="75237376"/>
+		<nd ref="75231504"/>
+		<nd ref="75235406"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="533590180">
+		<nd ref="75244817"/>
+		<nd ref="4898368840"/>
+		<nd ref="75225456"/>
+		<nd ref="1109412536"/>
+		<nd ref="1109412538"/>
+		<nd ref="75245968"/>
+		<nd ref="4898367625"/>
+		<nd ref="4898367626"/>
+		<nd ref="4898367616"/>
+		<nd ref="75239590"/>
+		<nd ref="75232751"/>
+		<nd ref="75219381"/>
+		<nd ref="12686371900"/>
+		<nd ref="75236451"/>
+		<nd ref="75224099"/>
+		<nd ref="75239727"/>
+		<nd ref="75236077"/>
+		<nd ref="75237431"/>
+		<nd ref="75221573"/>
+		<nd ref="75231466"/>
+		<nd ref="75230731"/>
+		<nd ref="12686390003"/>
+		<nd ref="75226346"/>
+		<nd ref="12686390004"/>
+		<nd ref="75238106"/>
+		<nd ref="75238293"/>
+		<nd ref="75234170"/>
+		<nd ref="75235679"/>
+		<nd ref="75223943"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="lane"/>
+		<tag k="cycleway:left:lane" v="advisory"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="cycleway:right:lane" v="pictogram"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="569594884">
+		<nd ref="3230089794"/>
+		<nd ref="5477576832"/>
+		<nd ref="14104685847"/>
+		<nd ref="5477576833"/>
+		<tag k="highway" v="service"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="570962303">
+		<nd ref="69114511"/>
+		<nd ref="69163574"/>
+		<nd ref="69138703"/>
+		<nd ref="10211134590"/>
+		<nd ref="69162716"/>
+		<nd ref="1455014222"/>
+		<nd ref="69130277"/>
+		<nd ref="69135969"/>
+		<nd ref="69125825"/>
+		<nd ref="69161694"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="115272"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094103"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="574922502">
+		<nd ref="69046489"/>
+		<nd ref="10303643070"/>
+		<nd ref="5515250230"/>
+		<nd ref="69049351"/>
+		<nd ref="69034715"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="591816725">
+		<nd ref="73111325"/>
+		<nd ref="73094919"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201140"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="591908522">
+		<nd ref="11251943341"/>
+		<nd ref="74320871"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="131434"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="ref" v="MA 38"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094832"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="17.1"/>
+	</way>
+<way id="649588709">
+		<nd ref="75235406"/>
+		<nd ref="75240364"/>
+		<nd ref="75232433"/>
+		<nd ref="12700517450"/>
+		<nd ref="75219782"/>
+		<nd ref="75221829"/>
+		<nd ref="75221801"/>
+		<nd ref="13505554286"/>
+		<nd ref="75243660"/>
+		<nd ref="75235254"/>
+		<nd ref="75236758"/>
+		<nd ref="3136926691"/>
+		<nd ref="3136926694"/>
+		<nd ref="75230317"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="649588711">
+		<nd ref="75230317"/>
+		<nd ref="12703696470"/>
+		<nd ref="75233046"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="652090978">
+		<nd ref="62643407"/>
+		<nd ref="6144060488"/>
+		<nd ref="62566591"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195376"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085031"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="663043083">
+		<nd ref="69179368"/>
+		<nd ref="7703986954"/>
+		<nd ref="1463030620"/>
+		<nd ref="7703986955"/>
+		<nd ref="1463030609"/>
+		<nd ref="7703986956"/>
+		<nd ref="75204781"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="115272"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094103"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="665938899">
+		<nd ref="74987166"/>
+		<nd ref="5475584023"/>
+		<nd ref="74982776"/>
+		<nd ref="3477882987"/>
+		<nd ref="74963840"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109147"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009095153"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="665938901">
+		<nd ref="3477930579"/>
+		<nd ref="74987166"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109147"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009095153"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="665994974">
+		<nd ref="75074082"/>
+		<nd ref="75126498"/>
+		<nd ref="6759515491"/>
+		<nd ref="75054799"/>
+		<nd ref="75048936"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="126093"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093126"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="709180987">
+		<nd ref="69054564"/>
+		<nd ref="69023324"/>
+		<nd ref="69046694"/>
+		<nd ref="69034133"/>
+		<nd ref="5514998825"/>
+		<nd ref="69046489"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="712542664">
+		<nd ref="1453379180"/>
+		<nd ref="5093442371"/>
+		<nd ref="330119654"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="712542666">
+		<nd ref="330135634"/>
+		<nd ref="6699365195"/>
+		<nd ref="330127615"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|left|right"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="712542667">
+		<nd ref="330127318"/>
+		<nd ref="5093442376"/>
+		<nd ref="1453379180"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="712542670">
+		<nd ref="330127615"/>
+		<nd ref="330126504"/>
+		<nd ref="5136245973"/>
+		<nd ref="5136245950"/>
+		<nd ref="1453485562"/>
+		<nd ref="5136245960"/>
+		<nd ref="330120728"/>
+		<nd ref="5136245975"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left|left"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="731566069">
+		<nd ref="5136245975"/>
+		<nd ref="330119144"/>
+		<nd ref="330128853"/>
+		<nd ref="5136245959"/>
+		<nd ref="330122999"/>
+		<nd ref="5136245958"/>
+		<nd ref="5136245946"/>
+		<nd ref="5136245951"/>
+		<nd ref="330132455"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="731566070">
+		<nd ref="330132455"/>
+		<nd ref="330123152"/>
+		<nd ref="330131112"/>
+		<nd ref="5136245980"/>
+		<nd ref="1453485516"/>
+		<nd ref="5136245943"/>
+		<nd ref="330122097"/>
+		<nd ref="5136245957"/>
+		<nd ref="330134781"/>
+		<nd ref="5136245937"/>
+		<nd ref="330123321"/>
+		<nd ref="5136245967"/>
+		<nd ref="330133632"/>
+		<nd ref="5136245971"/>
+		<nd ref="3274843547"/>
+		<nd ref="330127491"/>
+		<nd ref="5136245939"/>
+		<nd ref="330136077"/>
+		<nd ref="5136245944"/>
+		<nd ref="1453485448"/>
+		<nd ref="5143656640"/>
+		<nd ref="5143656637"/>
+		<nd ref="5143656638"/>
+		<nd ref="5143656644"/>
+		<nd ref="330131908"/>
+		<nd ref="5143656639"/>
+		<nd ref="330127620"/>
+		<nd ref="5143656643"/>
+		<nd ref="1453485565"/>
+		<nd ref="5143656645"/>
+		<nd ref="330136196"/>
+		<nd ref="330129329"/>
+		<nd ref="5143671708"/>
+		<nd ref="1453485480"/>
+		<nd ref="1453485519"/>
+		<nd ref="1453485376"/>
+		<nd ref="1453485437"/>
+		<nd ref="1453485623"/>
+		<nd ref="1453485538"/>
+		<nd ref="5143671709"/>
+		<nd ref="5143671707"/>
+		<nd ref="330131176"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="731566071">
+		<nd ref="330134273"/>
+		<nd ref="6699365192"/>
+		<nd ref="3274843356"/>
+		<nd ref="330127318"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="through|right"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="731566073">
+		<nd ref="3274843473"/>
+		<nd ref="3274843469"/>
+		<nd ref="3274843466"/>
+		<nd ref="5136245954"/>
+		<nd ref="5136245956"/>
+		<nd ref="5136245948"/>
+		<nd ref="330134273"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="779373109">
+		<nd ref="70224172"/>
+		<nd ref="12686173138"/>
+		<nd ref="12685720800"/>
+		<nd ref="12685722101"/>
+		<nd ref="12686173139"/>
+		<nd ref="70229350"/>
+		<nd ref="2652755321"/>
+		<nd ref="2652755334"/>
+		<nd ref="70244371"/>
+		<nd ref="7896610129"/>
+		<nd ref="70254132"/>
+		<nd ref="7896610128"/>
+		<nd ref="70240272"/>
+		<nd ref="70235897"/>
+		<nd ref="70210412"/>
+		<nd ref="7882939653"/>
+		<nd ref="70242427"/>
+		<nd ref="70237062"/>
+		<nd ref="2653910036"/>
+		<nd ref="2653910040"/>
+		<nd ref="70253134"/>
+		<nd ref="4898350288"/>
+		<nd ref="2653910038"/>
+		<nd ref="70210524"/>
+		<nd ref="70218387"/>
+		<nd ref="2653910024"/>
+		<nd ref="4898350287"/>
+		<nd ref="4898350286"/>
+		<nd ref="70210921"/>
+		<nd ref="70210390"/>
+		<nd ref="4898350284"/>
+		<nd ref="2653910027"/>
+		<nd ref="12686400950"/>
+		<nd ref="12686400951"/>
+		<nd ref="2653910031"/>
+		<nd ref="70254237"/>
+		<nd ref="12686400952"/>
+		<nd ref="12686400960"/>
+		<nd ref="70247863"/>
+		<nd ref="12686400959"/>
+		<nd ref="4898364424"/>
+		<nd ref="571322801"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129518"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="844998976">
+		<nd ref="75220839"/>
+		<nd ref="1418792711"/>
+		<nd ref="3137067915"/>
+		<nd ref="1418792726"/>
+		<nd ref="3137067901"/>
+		<nd ref="1418792730"/>
+		<nd ref="75223631"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair;good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196791;207102"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="Town of Belmont, GIS Department"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="844998977">
+		<nd ref="75238450"/>
+		<nd ref="75239076"/>
+		<nd ref="75233597"/>
+		<nd ref="75227328"/>
+		<nd ref="3137067966"/>
+		<nd ref="75231026"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="massgis:way_id" v="131169"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="left|through"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="847022860">
+		<nd ref="64180581"/>
+		<nd ref="10264505532"/>
+		<nd ref="64175110"/>
+		<nd ref="10264505535"/>
+		<nd ref="64196212"/>
+		<nd ref="64180538"/>
+		<nd ref="10799068492"/>
+		<nd ref="64191217"/>
+		<nd ref="10847731037"/>
+		<nd ref="10847731042"/>
+		<nd ref="64209886"/>
+		<nd ref="64170882"/>
+		<nd ref="64198314"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203756"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="847024246">
+		<nd ref="64211223"/>
+		<nd ref="4856357584"/>
+		<nd ref="4856357525"/>
+		<nd ref="4856356309"/>
+		<nd ref="8323678743"/>
+		<nd ref="4856357581"/>
+		<nd ref="64180581"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203756"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="smoothness" v="excellent"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="847061778">
+		<nd ref="64219673"/>
+		<nd ref="6773814183"/>
+		<nd ref="6773840697"/>
+		<nd ref="7069540064"/>
+		<nd ref="7069540070"/>
+		<nd ref="7069540067"/>
+		<nd ref="64166504"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203756"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085341"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="886856968">
+		<nd ref="1622848199"/>
+		<nd ref="1622848197"/>
+		<nd ref="1622848307"/>
+		<nd ref="1622848846"/>
+		<nd ref="1622848486"/>
+		<nd ref="6061418719"/>
+		<nd ref="65896113"/>
+		<nd ref="6061418706"/>
+		<nd ref="65910758"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173725"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1068117450">
+		<nd ref="72232377"/>
+		<nd ref="72269027"/>
+		<nd ref="72299512"/>
+		<nd ref="72309121"/>
+		<nd ref="72284544"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207347"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="1077994607">
+		<nd ref="72232377"/>
+		<nd ref="72305574"/>
+		<nd ref="72214948"/>
+		<nd ref="72250813"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="207347"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="1173717071">
+		<nd ref="64786996"/>
+		<nd ref="64783622"/>
+		<nd ref="64779843"/>
+		<nd ref="64785920"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="212248"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100845"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="1281859469">
+		<nd ref="1453485512"/>
+		<nd ref="3280641086"/>
+		<nd ref="5143589523"/>
+		<nd ref="330134421"/>
+		<nd ref="5143589528"/>
+		<nd ref="1453485606"/>
+		<nd ref="5143589530"/>
+		<nd ref="330123353"/>
+		<nd ref="5143589524"/>
+		<nd ref="5136245974"/>
+		<nd ref="5143589534"/>
+		<nd ref="330133663"/>
+		<nd ref="5143589529"/>
+		<nd ref="330132177"/>
+		<nd ref="5143589525"/>
+		<nd ref="330121236"/>
+		<nd ref="5143589537"/>
+		<nd ref="5136245953"/>
+		<nd ref="5143589526"/>
+		<nd ref="330131629"/>
+		<nd ref="3274843473"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="through|right|right"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="1281859470">
+		<nd ref="5143667122"/>
+		<nd ref="330121593"/>
+		<nd ref="1453485486"/>
+		<nd ref="1453485495"/>
+		<nd ref="330132124"/>
+		<nd ref="330122889"/>
+		<nd ref="5143663197"/>
+		<nd ref="1453485356"/>
+		<nd ref="5143663200"/>
+		<nd ref="330133265"/>
+		<nd ref="5143663198"/>
+		<nd ref="330125025"/>
+		<nd ref="5143663195"/>
+		<nd ref="1453485435"/>
+		<nd ref="1453485512"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="left||"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="1281859471">
+		<nd ref="330131176"/>
+		<nd ref="330127813"/>
+		<nd ref="5143663193"/>
+		<nd ref="330136242"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:backward" v="left|"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="1359237086">
+		<nd ref="9719770029"/>
+		<nd ref="12581317708"/>
+		<nd ref="12581317710"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="169203"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094125"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="1369774214">
+		<nd ref="70224172"/>
+		<nd ref="12686173137"/>
+		<nd ref="12686173136"/>
+		<nd ref="12686173135"/>
+		<nd ref="12686173130"/>
+		<nd ref="12686173134"/>
+		<nd ref="12685722104"/>
+		<nd ref="7277707581"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129518"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1369774215">
+		<nd ref="12685720771"/>
+		<nd ref="12686173129"/>
+		<nd ref="12686173128"/>
+		<nd ref="12685722102"/>
+		<nd ref="12686173131"/>
+		<nd ref="12686173132"/>
+		<nd ref="12685722103"/>
+		<nd ref="12686173133"/>
+		<nd ref="70224172"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129518"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1369774219">
+		<nd ref="7277707564"/>
+		<nd ref="12686155924"/>
+		<nd ref="12685720785"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129518"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1369774220">
+		<nd ref="7277707573"/>
+		<nd ref="12686155929"/>
+		<nd ref="12686155928"/>
+		<nd ref="12686155926"/>
+		<nd ref="12686155925"/>
+		<nd ref="12686155910"/>
+		<nd ref="12686155909"/>
+		<nd ref="12686155908"/>
+		<nd ref="7277707564"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="129518"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1375569168">
+		<nd ref="5477576833"/>
+		<nd ref="5477576831"/>
+		<nd ref="5477576830"/>
+		<nd ref="12969374540"/>
+		<nd ref="5477576829"/>
+		<nd ref="5477576828"/>
+		<nd ref="5477576827"/>
+		<tag k="highway" v="service"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1408782853">
+		<nd ref="73086229"/>
+		<nd ref="73117344"/>
+		<nd ref="73044274"/>
+		<nd ref="73095954"/>
+		<nd ref="73109660"/>
+		<nd ref="73058626"/>
+		<nd ref="73119884"/>
+		<nd ref="13550985519"/>
+		<nd ref="73132925"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201140"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1408782854">
+		<nd ref="9678600518"/>
+		<nd ref="73109771"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201140"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1436713994">
+		<nd ref="330126051"/>
+		<nd ref="5143709766"/>
+		<nd ref="3275350997"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="massgis:way_id" v="204445"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:backward" v="left|none"/>
+		<tag k="width" v="30.5"/>
+	</way>
+<way id="1476716929">
+		<nd ref="330129156"/>
+		<nd ref="330118602"/>
+		<nd ref="5107986554"/>
+		<nd ref="330128036"/>
+		<nd ref="330135666"/>
+		<nd ref="330134982"/>
+		<nd ref="330129216"/>
+		<nd ref="5084738832"/>
+		<nd ref="330119985"/>
+		<nd ref="5107779286"/>
+		<nd ref="330129648"/>
+		<nd ref="330128579"/>
+		<nd ref="5084762798"/>
+		<nd ref="5084762800"/>
+		<nd ref="330118968"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1477341132">
+		<nd ref="73119315"/>
+		<nd ref="13541436488"/>
+		<nd ref="73115679"/>
+		<nd ref="5043757421"/>
+		<nd ref="73136920"/>
+		<nd ref="73079453"/>
+		<nd ref="73101351"/>
+		<nd ref="6870776073"/>
+		<nd ref="73045838"/>
+		<nd ref="8212759103"/>
+		<nd ref="73063487"/>
+		<nd ref="7190006821"/>
+		<nd ref="73120257"/>
+		<nd ref="73050399"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201140"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1477341134">
+		<nd ref="73109771"/>
+		<nd ref="1070134849"/>
+		<nd ref="1070134851"/>
+		<nd ref="73060852"/>
+		<nd ref="73053194"/>
+		<nd ref="73086229"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201140"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Common Street"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

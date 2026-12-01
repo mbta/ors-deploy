@@ -1,0 +1,677 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615768">
+		<nd ref="541336192"/>
+		<nd ref="7870846609"/>
+		<nd ref="9016823575"/>
+		<nd ref="61331813"/>
+		<nd ref="61331812"/>
+		<nd ref="61331811"/>
+		<nd ref="61331903"/>
+		<nd ref="61331905"/>
+		<nd ref="7870846597"/>
+		<nd ref="61328029"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:left:restriction" v="no_stopping"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8616033">
+		<nd ref="61328070"/>
+		<nd ref="7870846644"/>
+		<nd ref="61328072"/>
+		<nd ref="7870841861"/>
+		<nd ref="61331756"/>
+		<nd ref="7870841859"/>
+		<nd ref="12138528838"/>
+		<nd ref="61321132"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="oneway" v="no"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:left:restriction" v="no_stopping"/>
+		<tag k="parking:right" v="yes"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8890026">
+		<nd ref="64902293"/>
+		<nd ref="64908820"/>
+		<nd ref="64826536"/>
+		<nd ref="13571683650"/>
+		<nd ref="64892393"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="174652"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8912348">
+		<nd ref="65244109"/>
+		<nd ref="9696481051"/>
+		<nd ref="9696481049"/>
+		<nd ref="9696481050"/>
+		<nd ref="9696481048"/>
+		<nd ref="9696481047"/>
+		<nd ref="65188563"/>
+		<nd ref="9696481046"/>
+		<nd ref="65219284"/>
+		<nd ref="65210687"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124169"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102326"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9177416">
+		<nd ref="68259197"/>
+		<nd ref="8447139618"/>
+		<nd ref="9118590078"/>
+		<nd ref="11117533048"/>
+		<nd ref="9118590076"/>
+		<nd ref="9011417725"/>
+		<nd ref="8423530113"/>
+		<nd ref="67807024"/>
+		<nd ref="8423552633"/>
+		<nd ref="68162847"/>
+		<nd ref="8423552634"/>
+		<nd ref="9118590083"/>
+		<nd ref="68244202"/>
+		<nd ref="9118590082"/>
+		<nd ref="68254573"/>
+		<nd ref="9118590081"/>
+		<nd ref="68172234"/>
+		<nd ref="9118590080"/>
+		<nd ref="68165489"/>
+		<nd ref="10279007705"/>
+		<nd ref="68279231"/>
+		<nd ref="68293071"/>
+		<nd ref="10279007704"/>
+		<nd ref="67824644"/>
+		<nd ref="68106140"/>
+		<nd ref="68019804"/>
+		<nd ref="67839605"/>
+		<nd ref="8423568942"/>
+		<nd ref="10279007706"/>
+		<nd ref="68150913"/>
+		<nd ref="67902461"/>
+		<nd ref="68067837"/>
+		<nd ref="68088602"/>
+		<nd ref="68209749"/>
+		<nd ref="68112940"/>
+		<nd ref="68077537"/>
+		<nd ref="8423568943"/>
+		<nd ref="67943250"/>
+		<nd ref="7829193583"/>
+		<nd ref="68277494"/>
+		<nd ref="67861789"/>
+		<nd ref="67948805"/>
+		<nd ref="68298589"/>
+		<nd ref="68025631"/>
+		<nd ref="68221429"/>
+		<nd ref="68190073"/>
+		<nd ref="67865114"/>
+		<nd ref="68131106"/>
+		<nd ref="68020784"/>
+		<nd ref="68202027"/>
+		<nd ref="68295075"/>
+		<nd ref="67826767"/>
+		<nd ref="68262582"/>
+		<nd ref="67818486"/>
+		<nd ref="68277590"/>
+		<nd ref="68255164"/>
+		<nd ref="68226388"/>
+		<nd ref="3141138468"/>
+		<nd ref="68132036"/>
+		<nd ref="68208594"/>
+		<nd ref="68185932"/>
+		<nd ref="68174143"/>
+		<nd ref="67822923"/>
+		<nd ref="9140142872"/>
+		<nd ref="67950497"/>
+		<nd ref="9140142873"/>
+		<nd ref="68209021"/>
+		<nd ref="67931027"/>
+		<nd ref="68021402"/>
+		<nd ref="68180940"/>
+		<nd ref="67976452"/>
+		<nd ref="68011244"/>
+		<nd ref="68072473"/>
+		<nd ref="8437167846"/>
+		<nd ref="67803501"/>
+		<nd ref="9140142874"/>
+		<nd ref="68258733"/>
+		<nd ref="67829009"/>
+		<nd ref="7806002520"/>
+		<nd ref="67920122"/>
+		<nd ref="68187723"/>
+		<nd ref="68146339"/>
+		<nd ref="67858313"/>
+		<nd ref="68056858"/>
+		<nd ref="67962463"/>
+		<nd ref="10602348517"/>
+		<nd ref="68098901"/>
+		<nd ref="67916143"/>
+		<nd ref="10602348518"/>
+		<nd ref="68156104"/>
+		<nd ref="68159733"/>
+		<nd ref="9140142883"/>
+		<nd ref="68094953"/>
+		<nd ref="68144531"/>
+		<nd ref="9140142884"/>
+		<nd ref="68079808"/>
+		<nd ref="68183306"/>
+		<nd ref="68150058"/>
+		<nd ref="67981094"/>
+		<nd ref="9140142885"/>
+		<nd ref="67869518"/>
+		<nd ref="9140142886"/>
+		<nd ref="68151734"/>
+		<nd ref="68134322"/>
+		<nd ref="68122259"/>
+		<nd ref="9140142887"/>
+		<nd ref="68291348"/>
+		<nd ref="67989759"/>
+		<nd ref="67986224"/>
+		<nd ref="67945340"/>
+		<nd ref="68233112"/>
+		<nd ref="9140142888"/>
+		<nd ref="12264970735"/>
+		<nd ref="68284623"/>
+		<nd ref="67878557"/>
+		<nd ref="67941264"/>
+		<nd ref="68292963"/>
+		<nd ref="67807753"/>
+		<nd ref="68130502"/>
+		<nd ref="9140142892"/>
+		<nd ref="68183578"/>
+		<nd ref="12264970728"/>
+		<nd ref="9140145527"/>
+		<nd ref="67952899"/>
+		<nd ref="68084920"/>
+		<nd ref="9140145522"/>
+		<nd ref="68238972"/>
+		<nd ref="68219677"/>
+		<nd ref="10597097193"/>
+		<nd ref="68229131"/>
+		<nd ref="8423626581"/>
+		<nd ref="10597097194"/>
+		<nd ref="68252918"/>
+		<nd ref="10597097195"/>
+		<nd ref="68220803"/>
+		<nd ref="10597097196"/>
+		<nd ref="68223902"/>
+		<nd ref="10597097197"/>
+		<nd ref="68085839"/>
+		<nd ref="10597097198"/>
+		<nd ref="68295825"/>
+		<nd ref="68054717"/>
+		<nd ref="12264970737"/>
+		<nd ref="7432031762"/>
+		<nd ref="67945270"/>
+		<nd ref="10597097199"/>
+		<nd ref="67990622"/>
+		<nd ref="10597097200"/>
+		<nd ref="9065383368"/>
+		<nd ref="67876902"/>
+		<nd ref="67831032"/>
+		<nd ref="68213629"/>
+		<nd ref="67906166"/>
+		<nd ref="68285608"/>
+		<nd ref="67891172"/>
+		<nd ref="10276047699"/>
+		<nd ref="10276047700"/>
+		<nd ref="68162639"/>
+		<nd ref="10276047702"/>
+		<nd ref="68300117"/>
+		<nd ref="10276047701"/>
+		<nd ref="8017258044"/>
+		<nd ref="68141872"/>
+		<nd ref="8017258045"/>
+		<nd ref="4210968705"/>
+		<nd ref="68120523"/>
+		<nd ref="68023952"/>
+		<nd ref="9111204803"/>
+		<nd ref="5629589272"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9232947">
+		<nd ref="69040605"/>
+		<nd ref="5529597745"/>
+		<nd ref="5529597744"/>
+		<nd ref="69047149"/>
+		<nd ref="5529597720"/>
+		<nd ref="5529597727"/>
+		<nd ref="5529597721"/>
+		<nd ref="5529597722"/>
+		<nd ref="5529597723"/>
+		<nd ref="5529597730"/>
+		<nd ref="69030633"/>
+		<nd ref="5529597724"/>
+		<nd ref="5529597729"/>
+		<nd ref="5529597725"/>
+		<nd ref="5529597726"/>
+		<nd ref="5529597719"/>
+		<nd ref="5529597728"/>
+		<nd ref="69062797"/>
+		<nd ref="5529597698"/>
+		<nd ref="5529597707"/>
+		<nd ref="5529597699"/>
+		<nd ref="5529597700"/>
+		<nd ref="5529597701"/>
+		<nd ref="5529597702"/>
+		<nd ref="69059286"/>
+		<nd ref="5529597703"/>
+		<nd ref="5529597704"/>
+		<nd ref="5529597708"/>
+		<nd ref="5529597705"/>
+		<nd ref="5529597697"/>
+		<nd ref="5529597706"/>
+		<nd ref="69052147"/>
+		<nd ref="69049712"/>
+		<nd ref="5529597746"/>
+		<nd ref="5529597751"/>
+		<nd ref="5529597747"/>
+		<nd ref="69017632"/>
+		<nd ref="5529597748"/>
+		<nd ref="5529597749"/>
+		<nd ref="5529597752"/>
+		<nd ref="5529597750"/>
+		<nd ref="69035968"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Putnam Avenue"/>
+	</way>
+<way id="9284713">
+		<nd ref="69748143"/>
+		<nd ref="13119559357"/>
+		<nd ref="69709359"/>
+		<nd ref="69705284"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9407846">
+		<nd ref="71618693"/>
+		<nd ref="71540276"/>
+		<nd ref="71471957"/>
+		<nd ref="71637378"/>
+		<nd ref="71600257"/>
+		<nd ref="71561892"/>
+		<nd ref="71549035"/>
+		<nd ref="71635365"/>
+		<nd ref="71448598"/>
+		<nd ref="71587340"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="155055"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="29988376">
+		<nd ref="330118984"/>
+		<nd ref="5502459476"/>
+		<nd ref="5502459475"/>
+		<nd ref="5502459470"/>
+		<nd ref="330136036"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="212825"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="262288974">
+		<nd ref="61327037"/>
+		<nd ref="12530487648"/>
+		<nd ref="7891052345"/>
+		<nd ref="12530896818"/>
+		<nd ref="61327013"/>
+		<nd ref="61327014"/>
+		<nd ref="61327016"/>
+		<nd ref="2679529769"/>
+		<nd ref="61327018"/>
+		<nd ref="61318526"/>
+		<nd ref="61318524"/>
+		<nd ref="61318525"/>
+		<nd ref="61318522"/>
+		<nd ref="61318523"/>
+		<nd ref="61318577"/>
+		<nd ref="6298024777"/>
+		<nd ref="12351235730"/>
+		<nd ref="7891133628"/>
+		<nd ref="12351226609"/>
+		<nd ref="61318578"/>
+		<nd ref="7634557508"/>
+		<nd ref="61327322"/>
+		<nd ref="61328189"/>
+		<nd ref="61329240"/>
+		<nd ref="61329922"/>
+		<nd ref="7634557503"/>
+		<nd ref="61326788"/>
+		<nd ref="7634557515"/>
+		<nd ref="61326777"/>
+		<nd ref="11875045462"/>
+		<nd ref="3603121554"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="parking:left" v="lane"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="345248150">
+		<nd ref="61327037"/>
+		<nd ref="7891052341"/>
+		<nd ref="7249771307"/>
+		<nd ref="61327117"/>
+		<nd ref="61317709"/>
+		<nd ref="13086121962"/>
+		<nd ref="13086121956"/>
+		<nd ref="61317400"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="354628837">
+		<nd ref="3603121554"/>
+		<nd ref="6124523703"/>
+		<nd ref="13571207548"/>
+		<nd ref="11506949457"/>
+		<nd ref="11506949456"/>
+		<nd ref="8365834289"/>
+		<nd ref="11506949455"/>
+		<nd ref="11506949454"/>
+		<nd ref="11506949453"/>
+		<nd ref="11506949452"/>
+		<nd ref="11506949451"/>
+		<nd ref="11506949450"/>
+		<nd ref="8365834290"/>
+		<nd ref="61329201"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="track"/>
+		<tag k="cycleway:right:buffer" v="yes"/>
+		<tag k="cycleway:right:oneway" v="yes"/>
+		<tag k="cycleway:right:separation" v="flex_post"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="591284856">
+		<nd ref="61328029"/>
+		<nd ref="7870846595"/>
+		<nd ref="61328101"/>
+		<nd ref="61328036"/>
+		<nd ref="7870846646"/>
+		<nd ref="61328070"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:left:restriction" v="no_stopping"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="591284857">
+		<nd ref="61317400"/>
+		<nd ref="12530549530"/>
+		<nd ref="13075346429"/>
+		<nd ref="13073528002"/>
+		<nd ref="13086121963"/>
+		<nd ref="61329848"/>
+		<nd ref="61329824"/>
+		<nd ref="541336192"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:left:restriction" v="no_stopping"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="825494607">
+		<nd ref="7635862125"/>
+		<nd ref="7707946388"/>
+		<tag k="access" v="yes"/>
+		<tag k="alt_name" v="Putnam Alley"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="covered" v="yes"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="footway"/>
+		<tag k="incline" v="0%"/>
+		<tag k="lit" v="yes"/>
+		<tag k="maxheight" v="2"/>
+		<tag k="motor_vehicle" v="no"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="oneway" v="no"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="stroller" v="yes"/>
+		<tag k="surface" v="concrete"/>
+		<tag k="tactile_paving" v="no"/>
+		<tag k="tunnel" v="building_passage"/>
+		<tag k="wheelchair" v="yes"/>
+		<tag k="width" v="2"/>
+	</way>
+<way id="825494608">
+		<nd ref="7707946388"/>
+		<nd ref="8040948001"/>
+		<nd ref="8040948002"/>
+		<nd ref="8040948003"/>
+		<nd ref="7635862124"/>
+		<nd ref="8040947996"/>
+		<nd ref="7635862122"/>
+		<nd ref="12070605993"/>
+		<tag k="alt_name" v="Putnam Alley"/>
+		<tag k="covered" v="no"/>
+		<tag k="highway" v="pedestrian"/>
+		<tag k="incline" v="up"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="oneway" v="no"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="stroller" v="yes"/>
+		<tag k="surface" v="concrete"/>
+		<tag k="tactile_paving" v="no"/>
+		<tag k="wheelchair" v="yes"/>
+		<tag k="width" v="2"/>
+	</way>
+<way id="863158276">
+		<nd ref="7635862121"/>
+		<nd ref="7635862125"/>
+		<tag k="access" v="yes"/>
+		<tag k="alt_name" v="Putnam Alley"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="covered" v="no"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="footway"/>
+		<tag k="incline" v="up"/>
+		<tag k="lit" v="yes"/>
+		<tag k="motor_vehicle" v="no"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="oneway" v="no"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="stroller" v="yes"/>
+		<tag k="surface" v="concrete"/>
+		<tag k="tactile_paving" v="no"/>
+		<tag k="wheelchair" v="yes"/>
+		<tag k="width" v="2"/>
+	</way>
+<way id="1183321599">
+		<nd ref="61323441"/>
+		<nd ref="7890165394"/>
+		<nd ref="12946622258"/>
+		<nd ref="61322382"/>
+		<nd ref="1706419061"/>
+		<nd ref="61321474"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:left:restriction" v="no_stopping"/>
+		<tag k="parking:right" v="yes"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1311347908">
+		<nd ref="61321132"/>
+		<nd ref="61321698"/>
+		<nd ref="566890773"/>
+		<nd ref="7870841856"/>
+		<nd ref="61321144"/>
+		<nd ref="7890165446"/>
+		<nd ref="61323451"/>
+		<nd ref="61323453"/>
+		<nd ref="7890165436"/>
+		<nd ref="61323441"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204305"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Putnam Avenue"/>
+		<tag k="oneway" v="no"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:left:restriction" v="no_stopping"/>
+		<tag k="parking:right" v="yes"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1325532568">
+		<nd ref="12264970728"/>
+		<nd ref="12264970727"/>
+		<nd ref="12264970726"/>
+		<nd ref="12264970725"/>
+		<nd ref="12264913367"/>
+		<nd ref="12264970729"/>
+		<nd ref="12264970730"/>
+		<nd ref="12264970731"/>
+		<nd ref="12264970732"/>
+		<nd ref="12264970733"/>
+		<nd ref="12264970734"/>
+		<nd ref="12264970735"/>
+		<tag k="abandoned" v="yes"/>
+		<tag k="highway" v="track"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Putnam Avenue"/>
+	</way>
+<way id="1325532569">
+		<nd ref="67836880"/>
+		<nd ref="12264970736"/>
+		<nd ref="12264970738"/>
+		<nd ref="12264970737"/>
+		<tag k="abandoned" v="yes"/>
+		<tag k="alt_name" v="Old Kings Road"/>
+		<tag k="highway" v="track"/>
+		<tag k="name" v="Putnam Avenue"/>
+	</way>
+<way id="1408832874">
+		<nd ref="12946886944"/>
+		<nd ref="12946886945"/>
+		<tag k="highway" v="service"/>
+		<tag k="name" v="Putnam Avenue"/>
+	</way>
+  </modify>
+</osmChange>

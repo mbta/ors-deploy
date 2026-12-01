@@ -1,0 +1,3773 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615749">
+		<nd ref="61180316"/>
+		<nd ref="61321000"/>
+		<nd ref="61321066"/>
+		<nd ref="61322755"/>
+		<nd ref="61322757"/>
+		<nd ref="13954321685"/>
+		<nd ref="13954320662"/>
+		<nd ref="7896637425"/>
+		<nd ref="61322935"/>
+		<nd ref="7896637422"/>
+		<nd ref="61322981"/>
+		<nd ref="7896637439"/>
+		<nd ref="61322963"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="155664"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8627789">
+		<nd ref="61515104"/>
+		<nd ref="61511724"/>
+		<nd ref="61521989"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121871"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151703"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8638356">
+		<nd ref="13969095840"/>
+		<nd ref="2576580950"/>
+		<nd ref="61341490"/>
+		<nd ref="61341495"/>
+		<nd ref="61341496"/>
+		<nd ref="2576580942"/>
+		<nd ref="2576580941"/>
+		<nd ref="61341493"/>
+		<nd ref="61341494"/>
+		<nd ref="61341483"/>
+		<nd ref="9468815559"/>
+		<nd ref="61341484"/>
+		<nd ref="9468815557"/>
+		<nd ref="61504433"/>
+		<nd ref="61504430"/>
+		<nd ref="6755654678"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="193898"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="maxspeed:type" v="sign"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="8639461">
+		<nd ref="61358056"/>
+		<nd ref="61358058"/>
+		<nd ref="61358664"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="created_by" v="JOSM"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="172257"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8654898">
+		<nd ref="61703279"/>
+		<nd ref="61697881"/>
+		<nd ref="61716078"/>
+		<nd ref="61697891"/>
+		<nd ref="61697427"/>
+		<nd ref="61713028"/>
+		<nd ref="61702005"/>
+		<nd ref="61703229"/>
+		<nd ref="61701561"/>
+		<nd ref="61705137"/>
+		<nd ref="61704812"/>
+		<nd ref="61713702"/>
+		<nd ref="61702594"/>
+		<nd ref="61704794"/>
+		<nd ref="61709443"/>
+		<nd ref="61717798"/>
+		<nd ref="61700820"/>
+		<nd ref="61704625"/>
+		<nd ref="61701371"/>
+		<nd ref="61700237"/>
+		<nd ref="61704204"/>
+		<nd ref="61709170"/>
+		<nd ref="61714126"/>
+		<nd ref="61707438"/>
+		<nd ref="61705454"/>
+		<nd ref="61713661"/>
+		<nd ref="61718623"/>
+		<nd ref="61710272"/>
+		<nd ref="61716023"/>
+		<nd ref="61712988"/>
+		<nd ref="61713529"/>
+		<nd ref="61715853"/>
+		<nd ref="61710503"/>
+		<nd ref="61715343"/>
+		<nd ref="61705364"/>
+		<nd ref="61715573"/>
+		<nd ref="61704401"/>
+		<nd ref="61705433"/>
+		<nd ref="61711389"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="188425"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151822"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8657987">
+		<nd ref="61750658"/>
+		<nd ref="12026521792"/>
+		<nd ref="61765860"/>
+		<nd ref="8530859692"/>
+		<nd ref="61754618"/>
+		<nd ref="9053028088"/>
+		<nd ref="9053028096"/>
+		<nd ref="61753188"/>
+		<nd ref="7059090837"/>
+		<nd ref="61752012"/>
+		<nd ref="61758618"/>
+		<nd ref="61765125"/>
+		<nd ref="61755536"/>
+		<nd ref="7082141518"/>
+		<nd ref="61764284"/>
+		<nd ref="61765935"/>
+		<nd ref="61759135"/>
+		<nd ref="61764713"/>
+		<nd ref="9055279400"/>
+		<nd ref="9047702452"/>
+		<nd ref="61762045"/>
+		<nd ref="9047702449"/>
+		<nd ref="9085359753"/>
+		<nd ref="9055279403"/>
+		<nd ref="61758267"/>
+		<nd ref="61762722"/>
+		<nd ref="61752757"/>
+		<nd ref="61764393"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186589"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151851"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="8744361">
+		<nd ref="62698112"/>
+		<nd ref="62707398"/>
+		<nd ref="62704013"/>
+		<nd ref="62702722"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="164941"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085053"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8767388">
+		<nd ref="62941888"/>
+		<nd ref="62947388"/>
+		<nd ref="62954317"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="179503"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085127"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.9"/>
+	</way>
+<way id="8833599">
+		<nd ref="6536345156"/>
+		<nd ref="63894026"/>
+		<nd ref="63892145"/>
+		<nd ref="63843889"/>
+		<nd ref="63838612"/>
+		<nd ref="63911713"/>
+		<nd ref="63921568"/>
+		<nd ref="63843691"/>
+		<nd ref="63880589"/>
+		<nd ref="63800327"/>
+		<nd ref="63819402"/>
+		<nd ref="63830200"/>
+		<nd ref="63805671"/>
+		<nd ref="6536345151"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="134831"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085316"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8842080">
+		<nd ref="63994054"/>
+		<nd ref="12069281733"/>
+		<nd ref="64045532"/>
+		<nd ref="64011739"/>
+		<nd ref="64030409"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133177"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085326"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8850987">
+		<nd ref="64181924"/>
+		<nd ref="8209626739"/>
+		<nd ref="64163047"/>
+		<nd ref="8209626743"/>
+		<nd ref="8209626737"/>
+		<nd ref="8209626742"/>
+		<nd ref="64203480"/>
+		<nd ref="64211757"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8862027">
+		<nd ref="64355362"/>
+		<nd ref="64332214"/>
+		<nd ref="64357470"/>
+		<nd ref="64395733"/>
+		<nd ref="64382091"/>
+		<nd ref="64317116"/>
+		<nd ref="64384982"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="167439"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:left" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085402"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="8862267">
+		<nd ref="64335682"/>
+		<nd ref="64356626"/>
+		<nd ref="64344692"/>
+		<nd ref="64370144"/>
+		<nd ref="64336802"/>
+		<nd ref="64371106"/>
+		<nd ref="64338104"/>
+		<nd ref="64390301"/>
+		<nd ref="64347148"/>
+		<nd ref="64359509"/>
+		<nd ref="64361707"/>
+		<nd ref="64381199"/>
+		<nd ref="64394772"/>
+		<nd ref="64342620"/>
+		<nd ref="64335651"/>
+		<nd ref="64316220"/>
+		<nd ref="64322785"/>
+		<nd ref="64347316"/>
+		<nd ref="13551199741"/>
+		<nd ref="64373320"/>
+		<nd ref="64372030"/>
+		<nd ref="64355907"/>
+		<nd ref="64341411"/>
+		<nd ref="64369501"/>
+		<nd ref="64329180"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="167439"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085402"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="8871144">
+		<nd ref="4281029463"/>
+		<nd ref="64538406"/>
+		<nd ref="64506659"/>
+		<nd ref="64517420"/>
+		<nd ref="64520969"/>
+		<nd ref="64507978"/>
+		<nd ref="64525692"/>
+		<nd ref="64551386"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8873321">
+		<nd ref="2330266613"/>
+		<nd ref="64603571"/>
+		<nd ref="2330266598"/>
+		<nd ref="11877399768"/>
+		<nd ref="64599509"/>
+		<nd ref="64606648"/>
+		<nd ref="2330266624"/>
+		<nd ref="64609937"/>
+		<nd ref="64598068"/>
+		<nd ref="64605397"/>
+		<nd ref="64612715"/>
+		<nd ref="2330266631"/>
+		<nd ref="8430949910"/>
+		<nd ref="64590919"/>
+		<nd ref="8430967019"/>
+		<nd ref="64611660"/>
+		<nd ref="64594257"/>
+		<nd ref="64605921"/>
+		<nd ref="64592320"/>
+		<nd ref="64592040"/>
+		<nd ref="64606909"/>
+		<nd ref="64605133"/>
+		<nd ref="64602241"/>
+		<nd ref="64598874"/>
+		<nd ref="64599232"/>
+		<nd ref="64604148"/>
+		<nd ref="64613373"/>
+		<nd ref="64615407"/>
+		<nd ref="64601338"/>
+		<nd ref="64615176"/>
+		<nd ref="64608917"/>
+		<nd ref="8076905323"/>
+		<nd ref="64594554"/>
+		<nd ref="64605709"/>
+		<nd ref="64602266"/>
+		<nd ref="64605403"/>
+		<nd ref="64613011"/>
+		<nd ref="64594016"/>
+		<nd ref="5824569083"/>
+		<nd ref="64597430"/>
+		<nd ref="64611635"/>
+		<nd ref="64610620"/>
+		<nd ref="64598417"/>
+		<nd ref="64591440"/>
+		<nd ref="9016367422"/>
+		<nd ref="64599323"/>
+		<nd ref="9016367441"/>
+		<nd ref="64606253"/>
+		<nd ref="64595278"/>
+		<nd ref="9016367434"/>
+		<nd ref="64611502"/>
+		<nd ref="64613564"/>
+		<nd ref="64601755"/>
+		<nd ref="64607263"/>
+		<nd ref="64614537"/>
+		<nd ref="64609225"/>
+		<nd ref="64595221"/>
+		<nd ref="64607066"/>
+		<nd ref="64611008"/>
+		<nd ref="64596179"/>
+		<nd ref="64609569"/>
+		<nd ref="64610069"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118304"/>
+		<tag k="maxspeed" v="45 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="ref" v="MA 116"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100602"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8873436">
+		<nd ref="64610069"/>
+		<nd ref="64605954"/>
+		<nd ref="64598264"/>
+		<nd ref="64606444"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118304"/>
+		<tag k="maxspeed" v="45 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="ref" v="MA 116"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100602"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8873863">
+		<nd ref="64624670"/>
+		<nd ref="5000138894"/>
+		<nd ref="5000359594"/>
+		<nd ref="5000359595"/>
+		<nd ref="5000359589"/>
+		<nd ref="5000359592"/>
+		<nd ref="64596236"/>
+		<nd ref="5000359584"/>
+		<nd ref="5000359587"/>
+		<nd ref="5000359581"/>
+		<nd ref="5000359575"/>
+		<nd ref="5000359577"/>
+		<nd ref="12038036919"/>
+		<nd ref="64610477"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="161451"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8874769">
+		<nd ref="5000197388"/>
+		<nd ref="5000205410"/>
+		<nd ref="5290548771"/>
+		<nd ref="5290548767"/>
+		<nd ref="5290548774"/>
+		<nd ref="5290548769"/>
+		<nd ref="5290548775"/>
+		<nd ref="64612509"/>
+		<nd ref="5290548783"/>
+		<nd ref="5290548765"/>
+		<nd ref="5290548786"/>
+		<nd ref="5290548788"/>
+		<nd ref="5000138912"/>
+		<nd ref="5000026622"/>
+		<nd ref="64624670"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="161451"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="8882058">
+		<nd ref="64765085"/>
+		<nd ref="12513656737"/>
+		<nd ref="5640132810"/>
+		<nd ref="64807405"/>
+		<nd ref="5640132811"/>
+		<nd ref="5640132812"/>
+		<nd ref="5640132813"/>
+		<nd ref="64804221"/>
+		<nd ref="5640132814"/>
+		<nd ref="5640132815"/>
+		<nd ref="5640132816"/>
+		<nd ref="5640132817"/>
+		<nd ref="5640132819"/>
+		<nd ref="5640132820"/>
+		<nd ref="5640132818"/>
+		<nd ref="5640135021"/>
+		<nd ref="5640135022"/>
+		<nd ref="5640135023"/>
+		<nd ref="64790786"/>
+		<nd ref="5640135025"/>
+		<nd ref="9050136730"/>
+		<nd ref="64792452"/>
+		<nd ref="5640135024"/>
+		<nd ref="64761755"/>
+		<nd ref="9050136720"/>
+		<nd ref="5640135026"/>
+		<nd ref="5640135027"/>
+		<nd ref="64802409"/>
+		<nd ref="5640135028"/>
+		<nd ref="64764873"/>
+		<nd ref="5640135029"/>
+		<nd ref="5640135030"/>
+		<nd ref="9050136738"/>
+		<nd ref="64804103"/>
+		<nd ref="64806001"/>
+		<nd ref="5640135032"/>
+		<nd ref="5640135031"/>
+		<nd ref="64794238"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="204890"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100845"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8882724">
+		<nd ref="64786379"/>
+		<nd ref="64804911"/>
+		<nd ref="64764915"/>
+		<nd ref="64749547"/>
+		<nd ref="64782311"/>
+		<nd ref="64782802"/>
+		<nd ref="64768804"/>
+		<nd ref="64747670"/>
+		<nd ref="64772904"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178762"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102359"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8890564">
+		<nd ref="64890596"/>
+		<nd ref="13550939090"/>
+		<nd ref="64814543"/>
+		<nd ref="64857868"/>
+		<nd ref="64906064"/>
+		<nd ref="64867867"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131306"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8897515">
+		<nd ref="64962410"/>
+		<nd ref="64980535"/>
+		<nd ref="64970933"/>
+		<nd ref="64984705"/>
+		<nd ref="65030921"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176818"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090228"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8912271">
+		<nd ref="65208096"/>
+		<nd ref="65260082"/>
+		<nd ref="65212175"/>
+		<nd ref="65240303"/>
+		<nd ref="5919152269"/>
+		<nd ref="5919152272"/>
+		<nd ref="5919152263"/>
+		<nd ref="65239449"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="112651"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090318"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8921861">
+		<nd ref="65363896"/>
+		<nd ref="65362109"/>
+		<nd ref="65369630"/>
+		<nd ref="65354120"/>
+		<nd ref="65351485"/>
+		<nd ref="65362924"/>
+		<nd ref="65363087"/>
+		<nd ref="5456511782"/>
+		<nd ref="3282206740"/>
+		<nd ref="3282206739"/>
+		<nd ref="3282206738"/>
+		<nd ref="65353973"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="116655"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8923974">
+		<nd ref="5266711413"/>
+		<nd ref="65324759"/>
+		<nd ref="65365639"/>
+		<nd ref="12735464343"/>
+		<nd ref="65318366"/>
+		<nd ref="65362095"/>
+		<nd ref="12735464344"/>
+		<nd ref="65291165"/>
+		<nd ref="65348726"/>
+		<nd ref="65369751"/>
+		<nd ref="65376258"/>
+		<nd ref="65360380"/>
+		<nd ref="65360039"/>
+		<nd ref="65345279"/>
+		<nd ref="65316922"/>
+		<nd ref="65366492"/>
+		<nd ref="65376659"/>
+		<nd ref="65331221"/>
+		<nd ref="65295802"/>
+		<nd ref="65365136"/>
+		<nd ref="65331142"/>
+		<nd ref="65367197"/>
+		<nd ref="65345843"/>
+		<nd ref="65361774"/>
+		<nd ref="65315774"/>
+		<nd ref="65371506"/>
+		<nd ref="65312234"/>
+		<nd ref="65347287"/>
+		<nd ref="65374924"/>
+		<nd ref="65301320"/>
+		<nd ref="13376712390"/>
+		<nd ref="65319884"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="136907"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102519"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8944114">
+		<nd ref="65480558"/>
+		<nd ref="65446372"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="205426"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100610"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8951762">
+		<nd ref="65556605"/>
+		<nd ref="65529465"/>
+		<nd ref="65576068"/>
+		<nd ref="65572187"/>
+		<nd ref="65555670"/>
+		<nd ref="65549839"/>
+		<nd ref="65532097"/>
+		<nd ref="65566645"/>
+		<nd ref="65565781"/>
+		<nd ref="65565661"/>
+		<nd ref="65541945"/>
+		<nd ref="65562781"/>
+		<nd ref="65572534"/>
+		<nd ref="65545193"/>
+		<nd ref="65540857"/>
+		<nd ref="65569989"/>
+		<nd ref="65563493"/>
+		<nd ref="65574122"/>
+		<nd ref="65536095"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="188217"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="15.9"/>
+	</way>
+<way id="8990855">
+		<nd ref="65835837"/>
+		<nd ref="65789939"/>
+		<nd ref="65644970"/>
+		<nd ref="65767103"/>
+		<nd ref="65619217"/>
+		<nd ref="65698259"/>
+		<nd ref="65789960"/>
+		<nd ref="65731828"/>
+		<nd ref="65619224"/>
+		<nd ref="65818222"/>
+		<nd ref="65677268"/>
+		<nd ref="65628219"/>
+		<nd ref="65734460"/>
+		<nd ref="65652350"/>
+		<nd ref="65666309"/>
+		<nd ref="65812933"/>
+		<nd ref="65673114"/>
+		<nd ref="65743066"/>
+		<nd ref="65684839"/>
+		<nd ref="65805070"/>
+		<nd ref="65813048"/>
+		<nd ref="65644418"/>
+		<nd ref="9234120522"/>
+		<nd ref="65850168"/>
+		<nd ref="65686207"/>
+		<nd ref="65735900"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176912"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102548"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8995227">
+		<nd ref="3652921391"/>
+		<nd ref="5472049919"/>
+		<nd ref="3652921392"/>
+		<nd ref="3652921393"/>
+		<nd ref="3652921394"/>
+		<nd ref="65826385"/>
+		<nd ref="5472050125"/>
+		<nd ref="65837314"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="174509"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090609"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="8995928">
+		<nd ref="65910854"/>
+		<nd ref="2166442330"/>
+		<nd ref="12903118976"/>
+		<nd ref="2166442346"/>
+		<nd ref="2166442349"/>
+		<nd ref="65890767"/>
+		<nd ref="65879363"/>
+		<nd ref="65910342"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175668"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102616"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9025879">
+		<nd ref="66283650"/>
+		<nd ref="66265355"/>
+		<nd ref="7144697350"/>
+		<nd ref="66248099"/>
+		<nd ref="66303500"/>
+		<nd ref="66279165"/>
+		<nd ref="66243312"/>
+		<nd ref="66296144"/>
+		<nd ref="11396541924"/>
+		<nd ref="11396541925"/>
+		<nd ref="13628586927"/>
+		<nd ref="66269552"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9033571">
+		<nd ref="66383713"/>
+		<nd ref="66408794"/>
+		<nd ref="66397591"/>
+		<nd ref="66393745"/>
+		<nd ref="66388010"/>
+		<nd ref="66416813"/>
+		<nd ref="66413658"/>
+		<nd ref="66377446"/>
+		<nd ref="66378684"/>
+		<nd ref="66410947"/>
+		<nd ref="66378446"/>
+		<nd ref="66407482"/>
+		<nd ref="66394272"/>
+		<nd ref="6759757585"/>
+		<nd ref="66388314"/>
+		<nd ref="66379318"/>
+		<nd ref="66411974"/>
+		<nd ref="7051016568"/>
+		<nd ref="66377450"/>
+		<nd ref="66397838"/>
+		<nd ref="66405997"/>
+		<nd ref="66391857"/>
+		<nd ref="66414978"/>
+		<nd ref="66392719"/>
+		<nd ref="66400765"/>
+		<nd ref="66393333"/>
+		<nd ref="66410849"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132498"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090906"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9038781">
+		<nd ref="66422960"/>
+		<nd ref="11413710241"/>
+		<nd ref="66446022"/>
+		<nd ref="66443929"/>
+		<nd ref="66459816"/>
+		<nd ref="66485548"/>
+		<nd ref="66465220"/>
+		<nd ref="66434619"/>
+		<nd ref="12707796579"/>
+		<nd ref="66486327"/>
+		<nd ref="12707796578"/>
+		<nd ref="66436541"/>
+		<nd ref="66485489"/>
+		<nd ref="66486625"/>
+		<nd ref="66449830"/>
+		<nd ref="12707683440"/>
+		<nd ref="66473216"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131446"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9040372">
+		<nd ref="66423848"/>
+		<nd ref="66425945"/>
+		<nd ref="66448326"/>
+		<nd ref="66440589"/>
+		<nd ref="5472158215"/>
+		<nd ref="66493592"/>
+		<nd ref="66433274"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184388"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9041763">
+		<nd ref="11933928151"/>
+		<nd ref="11933928152"/>
+		<nd ref="11933928153"/>
+		<nd ref="11933928154"/>
+		<nd ref="66527083"/>
+		<nd ref="66503625"/>
+		<nd ref="66521294"/>
+		<nd ref="66521138"/>
+		<nd ref="66521316"/>
+		<nd ref="66516494"/>
+		<nd ref="11933928149"/>
+		<nd ref="11933928150"/>
+		<nd ref="66517213"/>
+		<nd ref="66533786"/>
+		<nd ref="66532768"/>
+		<nd ref="66541550"/>
+		<nd ref="66521544"/>
+		<nd ref="66535880"/>
+		<nd ref="66530793"/>
+		<nd ref="11933928151"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="127810"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9046369">
+		<nd ref="66521498"/>
+		<nd ref="66530448"/>
+		<nd ref="66559232"/>
+		<nd ref="66569073"/>
+		<nd ref="66564145"/>
+		<nd ref="66562695"/>
+		<nd ref="66575428"/>
+		<nd ref="66559931"/>
+		<nd ref="66575093"/>
+		<nd ref="66560224"/>
+		<nd ref="66565272"/>
+		<nd ref="66531665"/>
+		<nd ref="66577273"/>
+		<nd ref="66529549"/>
+		<nd ref="66527103"/>
+		<nd ref="6746989270"/>
+		<nd ref="66574090"/>
+		<nd ref="6746989271"/>
+		<nd ref="66550950"/>
+		<nd ref="66573211"/>
+		<nd ref="66586550"/>
+		<nd ref="66519614"/>
+		<nd ref="66549325"/>
+		<nd ref="3052837646"/>
+		<nd ref="66582731"/>
+		<nd ref="66528514"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="181036"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:left" v="yes"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100635"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9055898">
+		<nd ref="66705089"/>
+		<nd ref="66676187"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125289"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100919"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9057529">
+		<nd ref="66754369"/>
+		<nd ref="12869473039"/>
+		<nd ref="66620196"/>
+		<nd ref="66703900"/>
+		<nd ref="66592218"/>
+		<nd ref="66720605"/>
+		<nd ref="66606413"/>
+		<nd ref="66625903"/>
+		<nd ref="66610972"/>
+		<nd ref="66686557"/>
+		<nd ref="66700457"/>
+		<nd ref="66717166"/>
+		<nd ref="66685480"/>
+		<nd ref="66596488"/>
+		<nd ref="66699978"/>
+		<nd ref="66616500"/>
+		<nd ref="66737383"/>
+		<nd ref="66713930"/>
+		<nd ref="66624780"/>
+		<nd ref="66711611"/>
+		<nd ref="12869473029"/>
+		<nd ref="66713794"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184376"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100647"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9058012">
+		<nd ref="66775448"/>
+		<nd ref="66766034"/>
+		<nd ref="66765949"/>
+		<nd ref="66767995"/>
+		<nd ref="66776468"/>
+		<nd ref="66777489"/>
+		<nd ref="66762389"/>
+		<nd ref="7705292886"/>
+		<nd ref="66770117"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119180"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091048"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9058332">
+		<nd ref="66775448"/>
+		<nd ref="66762279"/>
+		<nd ref="66776695"/>
+		<nd ref="66765012"/>
+		<nd ref="66775443"/>
+		<nd ref="66771927"/>
+		<nd ref="66760965"/>
+		<nd ref="66770785"/>
+		<nd ref="66774767"/>
+		<nd ref="66758129"/>
+		<nd ref="66772538"/>
+		<nd ref="66770033"/>
+		<nd ref="66759898"/>
+		<nd ref="66772799"/>
+		<nd ref="66766214"/>
+		<nd ref="66771093"/>
+		<nd ref="66765326"/>
+		<nd ref="66770893"/>
+		<nd ref="7714162876"/>
+		<nd ref="66761175"/>
+		<nd ref="66760920"/>
+		<nd ref="66758326"/>
+		<nd ref="66776831"/>
+		<nd ref="66776209"/>
+		<nd ref="66771028"/>
+		<nd ref="66765004"/>
+		<nd ref="66776090"/>
+		<nd ref="66774120"/>
+		<nd ref="66756404"/>
+		<nd ref="66763393"/>
+		<nd ref="66760157"/>
+		<nd ref="66776922"/>
+		<nd ref="66768651"/>
+		<nd ref="66770025"/>
+		<nd ref="66762697"/>
+		<nd ref="66762489"/>
+		<nd ref="66757052"/>
+		<nd ref="66764412"/>
+		<nd ref="66767246"/>
+		<nd ref="66771025"/>
+		<nd ref="66772770"/>
+		<nd ref="66776100"/>
+		<nd ref="66774860"/>
+		<nd ref="66766646"/>
+		<nd ref="66777173"/>
+		<nd ref="66762328"/>
+		<nd ref="66772525"/>
+		<nd ref="7436334924"/>
+		<nd ref="66776470"/>
+		<nd ref="66761547"/>
+		<nd ref="66772249"/>
+		<nd ref="66770110"/>
+		<nd ref="8266850182"/>
+		<nd ref="66769610"/>
+		<nd ref="66768382"/>
+		<nd ref="66765463"/>
+		<nd ref="66770450"/>
+		<nd ref="66766321"/>
+		<nd ref="66767546"/>
+		<nd ref="66772175"/>
+		<nd ref="66777618"/>
+		<nd ref="66775709"/>
+		<nd ref="7048745526"/>
+		<nd ref="66759611"/>
+		<nd ref="66776221"/>
+		<nd ref="66760265"/>
+		<nd ref="66766794"/>
+		<nd ref="66757948"/>
+		<nd ref="66768433"/>
+		<nd ref="66775560"/>
+		<nd ref="66762575"/>
+		<nd ref="66771034"/>
+		<nd ref="66776920"/>
+		<nd ref="66775945"/>
+		<nd ref="66778289"/>
+		<nd ref="66776917"/>
+		<nd ref="66761175"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119180"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091048"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9070738">
+		<nd ref="66876385"/>
+		<nd ref="66876181"/>
+		<nd ref="7961977773"/>
+		<nd ref="66825024"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178690"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9072595">
+		<nd ref="66805574"/>
+		<nd ref="7961977769"/>
+		<nd ref="66784010"/>
+		<nd ref="66820280"/>
+		<nd ref="5264351064"/>
+		<nd ref="66780291"/>
+		<nd ref="66876385"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178690"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9080452">
+		<nd ref="67024214"/>
+		<nd ref="67031103"/>
+		<nd ref="67022907"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="135972"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9082701">
+		<nd ref="66979771"/>
+		<nd ref="66909382"/>
+		<nd ref="7805986392"/>
+		<nd ref="66997256"/>
+		<nd ref="13546944302"/>
+		<nd ref="66946849"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="15.9"/>
+	</way>
+<way id="9083873">
+		<nd ref="66946849"/>
+		<nd ref="66952340"/>
+		<nd ref="67029435"/>
+		<nd ref="66952362"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="14.0"/>
+	</way>
+<way id="9084252">
+		<nd ref="66961927"/>
+		<nd ref="7042987196"/>
+		<nd ref="7042987190"/>
+		<nd ref="10850761242"/>
+		<nd ref="66926797"/>
+		<nd ref="9231298983"/>
+		<nd ref="66943873"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9084263">
+		<nd ref="67005964"/>
+		<nd ref="66913629"/>
+		<nd ref="12024628332"/>
+		<nd ref="5480054393"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.9"/>
+	</way>
+<way id="9085456">
+		<nd ref="66952362"/>
+		<nd ref="66971982"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9088052">
+		<nd ref="67056016"/>
+		<nd ref="67100724"/>
+		<nd ref="67056076"/>
+		<nd ref="67049746"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124984"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102959"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9089079">
+		<nd ref="67049746"/>
+		<nd ref="67057383"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124984"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102959"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9100823">
+		<nd ref="67120145"/>
+		<nd ref="67161802"/>
+		<nd ref="67215713"/>
+		<nd ref="67202511"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="146775"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9101357">
+		<nd ref="67155960"/>
+		<nd ref="67254093"/>
+		<nd ref="67190832"/>
+		<nd ref="67185108"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147972"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091212"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9107008">
+		<nd ref="67313939"/>
+		<nd ref="67349816"/>
+		<nd ref="67335719"/>
+		<nd ref="67351709"/>
+		<nd ref="67342302"/>
+		<nd ref="67335628"/>
+		<nd ref="67359925"/>
+		<nd ref="67296663"/>
+		<nd ref="67339776"/>
+		<nd ref="67307648"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178375"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091228"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9107905">
+		<nd ref="67370273"/>
+		<nd ref="67365206"/>
+		<nd ref="67366405"/>
+		<nd ref="67364822"/>
+		<nd ref="67366237"/>
+		<nd ref="67334556"/>
+		<nd ref="67347391"/>
+		<nd ref="67342079"/>
+		<nd ref="67360846"/>
+		<nd ref="67355858"/>
+		<nd ref="67346386"/>
+		<nd ref="67334158"/>
+		<nd ref="67326308"/>
+		<nd ref="67365551"/>
+		<nd ref="67343134"/>
+		<nd ref="67346291"/>
+		<nd ref="67358978"/>
+		<nd ref="67334979"/>
+		<nd ref="67329186"/>
+		<nd ref="67352881"/>
+		<nd ref="67363017"/>
+		<nd ref="67340680"/>
+		<nd ref="7885700234"/>
+		<nd ref="67325420"/>
+		<nd ref="67326526"/>
+		<nd ref="67356699"/>
+		<nd ref="67346311"/>
+		<nd ref="67371495"/>
+		<nd ref="67338980"/>
+		<nd ref="67370817"/>
+		<nd ref="67366316"/>
+		<nd ref="67338389"/>
+		<nd ref="67370404"/>
+		<nd ref="67350204"/>
+		<nd ref="7432501507"/>
+		<nd ref="67343349"/>
+		<nd ref="67352321"/>
+		<nd ref="67334683"/>
+		<nd ref="67369920"/>
+		<nd ref="7432501496"/>
+		<nd ref="67359811"/>
+		<nd ref="67366025"/>
+		<nd ref="67332709"/>
+		<nd ref="67355128"/>
+		<nd ref="7199610449"/>
+		<nd ref="67357266"/>
+		<nd ref="7672895715"/>
+		<nd ref="67357331"/>
+		<nd ref="7672895699"/>
+		<nd ref="67363153"/>
+		<nd ref="67325390"/>
+		<nd ref="67344082"/>
+		<nd ref="67330223"/>
+		<nd ref="67337995"/>
+		<nd ref="67363755"/>
+		<nd ref="67336334"/>
+		<nd ref="67372723"/>
+		<nd ref="8047595323"/>
+		<nd ref="67332746"/>
+		<nd ref="67370798"/>
+		<nd ref="67359542"/>
+		<nd ref="67347972"/>
+		<nd ref="67372743"/>
+		<nd ref="67350846"/>
+		<nd ref="67343316"/>
+		<nd ref="67354418"/>
+		<nd ref="67357693"/>
+		<nd ref="67345554"/>
+		<nd ref="67363471"/>
+		<nd ref="8080467538"/>
+		<nd ref="67359770"/>
+		<nd ref="67368790"/>
+		<nd ref="67332641"/>
+		<nd ref="67348609"/>
+		<nd ref="7874193671"/>
+		<nd ref="2942866430"/>
+		<nd ref="67344566"/>
+		<nd ref="67353713"/>
+		<nd ref="67336840"/>
+		<nd ref="67338916"/>
+		<nd ref="67360461"/>
+		<nd ref="67348655"/>
+		<nd ref="67355912"/>
+		<nd ref="67341577"/>
+		<nd ref="67329420"/>
+		<nd ref="67371435"/>
+		<nd ref="67337820"/>
+		<nd ref="67324790"/>
+		<nd ref="67336433"/>
+		<nd ref="67373788"/>
+		<nd ref="67349982"/>
+		<nd ref="67362782"/>
+		<nd ref="67370584"/>
+		<nd ref="67349874"/>
+		<nd ref="7374997040"/>
+		<nd ref="67354735"/>
+		<nd ref="67351404"/>
+		<nd ref="67368552"/>
+		<nd ref="67331954"/>
+		<nd ref="67354534"/>
+		<nd ref="67332564"/>
+		<nd ref="67335613"/>
+		<nd ref="67357571"/>
+		<nd ref="67336551"/>
+		<nd ref="7679367144"/>
+		<nd ref="67369545"/>
+		<nd ref="67346073"/>
+		<nd ref="67326511"/>
+		<nd ref="67360034"/>
+		<nd ref="67362032"/>
+		<nd ref="67343105"/>
+		<nd ref="67371655"/>
+		<nd ref="67329497"/>
+		<nd ref="67367133"/>
+		<nd ref="67367975"/>
+		<nd ref="67365422"/>
+		<nd ref="67331975"/>
+		<nd ref="8226208014"/>
+		<nd ref="67334913"/>
+		<nd ref="67355181"/>
+		<nd ref="67353418"/>
+		<nd ref="67372482"/>
+		<nd ref="67368949"/>
+		<nd ref="67353873"/>
+		<nd ref="7437682899"/>
+		<nd ref="67327824"/>
+		<nd ref="67372202"/>
+		<nd ref="67368332"/>
+		<nd ref="67345951"/>
+		<nd ref="67363706"/>
+		<nd ref="67368907"/>
+		<nd ref="67331397"/>
+		<nd ref="67371178"/>
+		<nd ref="67336523"/>
+		<nd ref="67327644"/>
+		<nd ref="67360290"/>
+		<nd ref="67349615"/>
+		<nd ref="67357275"/>
+		<nd ref="67361401"/>
+		<nd ref="67334450"/>
+		<nd ref="67351528"/>
+		<nd ref="67368146"/>
+		<nd ref="67341961"/>
+		<nd ref="67372516"/>
+		<nd ref="67371406"/>
+		<nd ref="67361104"/>
+		<nd ref="67361332"/>
+		<nd ref="67345761"/>
+		<nd ref="67363779"/>
+		<nd ref="67357631"/>
+		<nd ref="67369623"/>
+		<nd ref="67353604"/>
+		<nd ref="67352166"/>
+		<nd ref="67367863"/>
+		<nd ref="3262556955"/>
+		<nd ref="67368535"/>
+		<nd ref="67333402"/>
+		<nd ref="67356353"/>
+		<nd ref="3264647324"/>
+		<nd ref="67359715"/>
+		<nd ref="7434234035"/>
+		<nd ref="67356483"/>
+		<nd ref="67340352"/>
+		<nd ref="67332632"/>
+		<nd ref="67333807"/>
+		<nd ref="67370259"/>
+		<nd ref="67351039"/>
+		<nd ref="67366526"/>
+		<nd ref="67346914"/>
+		<nd ref="67342181"/>
+		<nd ref="67358750"/>
+		<nd ref="67335448"/>
+		<nd ref="67346151"/>
+		<nd ref="67342650"/>
+		<nd ref="67347560"/>
+		<nd ref="67328076"/>
+		<nd ref="67334315"/>
+		<nd ref="67330087"/>
+		<nd ref="67346139"/>
+		<nd ref="67365086"/>
+		<nd ref="67349245"/>
+		<nd ref="67325503"/>
+		<nd ref="67346460"/>
+		<nd ref="67331238"/>
+		<nd ref="67334775"/>
+		<nd ref="67332488"/>
+		<nd ref="67348347"/>
+		<nd ref="67369631"/>
+		<nd ref="67333946"/>
+		<nd ref="8212534404"/>
+		<nd ref="67350783"/>
+		<nd ref="67362641"/>
+		<nd ref="67356566"/>
+		<nd ref="67344003"/>
+		<nd ref="67343384"/>
+		<nd ref="7436705134"/>
+		<nd ref="67370667"/>
+		<nd ref="67351992"/>
+		<nd ref="67370004"/>
+		<nd ref="67336339"/>
+		<nd ref="67356591"/>
+		<nd ref="67342321"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173922"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091612"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9109038">
+		<nd ref="67381002"/>
+		<nd ref="67383833"/>
+		<nd ref="67378269"/>
+		<nd ref="6768744796"/>
+		<nd ref="67373737"/>
+		<nd ref="67390725"/>
+		<nd ref="7190080026"/>
+		<nd ref="67374878"/>
+		<nd ref="7185861452"/>
+		<nd ref="67382721"/>
+		<nd ref="67388757"/>
+		<nd ref="6908094323"/>
+		<nd ref="67386456"/>
+		<nd ref="67386789"/>
+		<nd ref="6908094336"/>
+		<nd ref="67389358"/>
+		<nd ref="67373786"/>
+		<nd ref="67389032"/>
+		<nd ref="2572273778"/>
+		<nd ref="67389856"/>
+		<nd ref="67383441"/>
+		<nd ref="2705755414"/>
+		<nd ref="67391567"/>
+		<nd ref="67386156"/>
+		<nd ref="67379354"/>
+		<nd ref="67377044"/>
+		<nd ref="67383369"/>
+		<nd ref="67379637"/>
+		<nd ref="67387483"/>
+		<nd ref="67392287"/>
+		<nd ref="10052423369"/>
+		<nd ref="67372617"/>
+		<nd ref="67372239"/>
+		<nd ref="67373528"/>
+		<nd ref="67387363"/>
+		<nd ref="2705755421"/>
+		<nd ref="67374997"/>
+		<nd ref="7441045674"/>
+		<nd ref="67387915"/>
+		<nd ref="67386924"/>
+		<nd ref="67388232"/>
+		<nd ref="67388569"/>
+		<nd ref="2705755431"/>
+		<nd ref="67373730"/>
+		<nd ref="67376039"/>
+		<nd ref="67385914"/>
+		<nd ref="67378244"/>
+		<nd ref="75265803"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134123"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="ref" v="MA 115"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9109040">
+		<nd ref="62930567"/>
+		<nd ref="67373053"/>
+		<nd ref="67371498"/>
+		<nd ref="67381934"/>
+		<nd ref="67382702"/>
+		<nd ref="67380605"/>
+		<nd ref="7284038432"/>
+		<nd ref="67373513"/>
+		<nd ref="6774799887"/>
+		<nd ref="6774799891"/>
+		<nd ref="67378021"/>
+		<nd ref="7710527278"/>
+		<nd ref="6383508563"/>
+		<nd ref="67371024"/>
+		<nd ref="6383508558"/>
+		<nd ref="67389923"/>
+		<nd ref="67385723"/>
+		<nd ref="6383508568"/>
+		<nd ref="67382699"/>
+		<nd ref="6881525530"/>
+		<nd ref="67370890"/>
+		<nd ref="67379995"/>
+		<nd ref="67382313"/>
+		<nd ref="67381776"/>
+		<nd ref="67389271"/>
+		<nd ref="67391710"/>
+		<nd ref="67371494"/>
+		<nd ref="67390360"/>
+		<nd ref="6869428736"/>
+		<nd ref="67382107"/>
+		<nd ref="67391430"/>
+		<nd ref="67385436"/>
+		<nd ref="6869428741"/>
+		<nd ref="67389215"/>
+		<nd ref="67374754"/>
+		<nd ref="67385478"/>
+		<nd ref="67387468"/>
+		<nd ref="10052395787"/>
+		<nd ref="67373037"/>
+		<nd ref="67377673"/>
+		<nd ref="67379286"/>
+		<nd ref="7103698304"/>
+		<nd ref="7103698288"/>
+		<nd ref="67382436"/>
+		<nd ref="67374412"/>
+		<nd ref="5479342584"/>
+		<nd ref="67377103"/>
+		<nd ref="10052424454"/>
+		<nd ref="5479342571"/>
+		<nd ref="67378547"/>
+		<nd ref="67373349"/>
+		<nd ref="10052395753"/>
+		<nd ref="67382581"/>
+		<nd ref="67387246"/>
+		<nd ref="67379226"/>
+		<nd ref="67375121"/>
+		<nd ref="6880708360"/>
+		<nd ref="67376602"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134123"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9110517">
+		<nd ref="67408313"/>
+		<nd ref="67409076"/>
+		<nd ref="67399950"/>
+		<nd ref="67404239"/>
+		<nd ref="67407140"/>
+		<nd ref="67409999"/>
+		<nd ref="67409971"/>
+		<nd ref="67398408"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="173474"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091246"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9120750">
+		<nd ref="67339845"/>
+		<nd ref="67406169"/>
+		<nd ref="8441062083"/>
+		<nd ref="67306533"/>
+		<nd ref="8441062084"/>
+		<nd ref="67412980"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="206382"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103051"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9123720">
+		<nd ref="67481716"/>
+		<nd ref="12716487753"/>
+		<nd ref="67478549"/>
+		<nd ref="67491944"/>
+		<nd ref="14220331841"/>
+		<nd ref="14220331843"/>
+		<nd ref="67499767"/>
+		<nd ref="14220331842"/>
+		<nd ref="3288062127"/>
+		<nd ref="67545102"/>
+		<nd ref="67443735"/>
+		<nd ref="10187742031"/>
+		<nd ref="3288062128"/>
+		<nd ref="67571425"/>
+		<nd ref="3288062130"/>
+		<nd ref="67473206"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="176183"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091627"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9135496">
+		<nd ref="67654067"/>
+		<nd ref="67601957"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141679"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9159757">
+		<nd ref="67962201"/>
+		<nd ref="67914162"/>
+		<nd ref="67949104"/>
+		<nd ref="67989634"/>
+		<nd ref="8110427115"/>
+		<nd ref="68030803"/>
+		<nd ref="67909977"/>
+		<nd ref="67904234"/>
+		<nd ref="7588333732"/>
+		<nd ref="67982816"/>
+		<nd ref="68031666"/>
+		<nd ref="67963982"/>
+		<nd ref="7949599121"/>
+		<nd ref="5037651554"/>
+		<nd ref="68030866"/>
+		<nd ref="67995871"/>
+		<nd ref="68008134"/>
+		<nd ref="68010662"/>
+		<nd ref="68058864"/>
+		<nd ref="67974101"/>
+		<nd ref="67955530"/>
+		<nd ref="67949998"/>
+		<nd ref="68008794"/>
+		<nd ref="67962077"/>
+		<nd ref="67947134"/>
+		<nd ref="67982602"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="146307"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100704"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="9215016">
+		<nd ref="68727298"/>
+		<nd ref="68725507"/>
+		<nd ref="6766094140"/>
+		<nd ref="68746692"/>
+		<nd ref="68736717"/>
+		<nd ref="6878197877"/>
+		<nd ref="68699749"/>
+		<nd ref="68753631"/>
+		<nd ref="68694845"/>
+		<nd ref="68750121"/>
+		<nd ref="68757607"/>
+		<nd ref="68755671"/>
+		<nd ref="68746073"/>
+		<nd ref="68699838"/>
+		<nd ref="68724691"/>
+		<nd ref="68781390"/>
+		<nd ref="68719602"/>
+		<nd ref="68744437"/>
+		<nd ref="68763630"/>
+		<nd ref="68704264"/>
+		<nd ref="68727530"/>
+		<nd ref="8620524204"/>
+		<nd ref="68705854"/>
+		<nd ref="68735051"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="200339"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094007"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9215218">
+		<nd ref="68763168"/>
+		<nd ref="68715410"/>
+		<nd ref="68703235"/>
+		<nd ref="68744427"/>
+		<nd ref="68755355"/>
+		<nd ref="68778476"/>
+		<nd ref="68703165"/>
+		<nd ref="68754404"/>
+		<nd ref="68721279"/>
+		<nd ref="68706302"/>
+		<nd ref="68730435"/>
+		<nd ref="68748655"/>
+		<nd ref="68721844"/>
+		<nd ref="68767650"/>
+		<nd ref="68763314"/>
+		<nd ref="6881538695"/>
+		<nd ref="68776050"/>
+		<nd ref="68718990"/>
+		<nd ref="68718978"/>
+		<nd ref="68738231"/>
+		<nd ref="68719444"/>
+		<nd ref="68726015"/>
+		<nd ref="68765567"/>
+		<nd ref="68746379"/>
+		<nd ref="68740375"/>
+		<nd ref="68723162"/>
+		<nd ref="6766094151"/>
+		<nd ref="68727298"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="200339"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094007"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9225170">
+		<nd ref="68891458"/>
+		<nd ref="2701368063"/>
+		<nd ref="7162102889"/>
+		<nd ref="68754932"/>
+		<nd ref="68867111"/>
+		<nd ref="68892755"/>
+		<nd ref="9076145437"/>
+		<nd ref="68857183"/>
+		<nd ref="68889718"/>
+		<nd ref="9076145435"/>
+		<nd ref="68823675"/>
+		<nd ref="9076145439"/>
+		<nd ref="68907005"/>
+		<nd ref="68728445"/>
+		<nd ref="1691754983"/>
+		<nd ref="68816455"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxweight" v="2.5 st"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9232336">
+		<nd ref="69061168"/>
+		<nd ref="69035644"/>
+		<nd ref="69037073"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Orchard Street"/>
+	</way>
+<way id="9238185">
+		<nd ref="68952654"/>
+		<nd ref="14016422352"/>
+		<nd ref="68939353"/>
+		<nd ref="68907349"/>
+		<nd ref="69045241"/>
+		<nd ref="69010585"/>
+		<nd ref="68929410"/>
+		<nd ref="69019682"/>
+		<nd ref="69039429"/>
+		<nd ref="68897034"/>
+		<nd ref="69002009"/>
+		<nd ref="68969159"/>
+		<nd ref="69086352"/>
+		<nd ref="68925043"/>
+		<nd ref="68897399"/>
+		<nd ref="69069549"/>
+		<nd ref="68903974"/>
+		<nd ref="69056666"/>
+		<nd ref="68936686"/>
+		<nd ref="69032272"/>
+		<nd ref="68972062"/>
+		<nd ref="68995090"/>
+		<nd ref="69045051"/>
+		<nd ref="69007236"/>
+		<nd ref="69033985"/>
+		<nd ref="69069104"/>
+		<nd ref="68932655"/>
+		<nd ref="69038103"/>
+		<nd ref="68957955"/>
+		<nd ref="68995716"/>
+		<nd ref="68984451"/>
+		<nd ref="68882624"/>
+		<nd ref="68918190"/>
+		<nd ref="69004009"/>
+		<nd ref="69100027"/>
+		<nd ref="69003131"/>
+		<nd ref="68966588"/>
+		<nd ref="68879727"/>
+		<nd ref="68893354"/>
+		<nd ref="68996389"/>
+		<nd ref="68985966"/>
+		<nd ref="69090161"/>
+		<nd ref="68928631"/>
+		<nd ref="69057628"/>
+		<nd ref="68885509"/>
+		<nd ref="68879124"/>
+		<nd ref="14016422333"/>
+		<nd ref="68997639"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="121096"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9256798">
+		<nd ref="69356565"/>
+		<nd ref="69275986"/>
+		<nd ref="1615930137"/>
+		<nd ref="1615930159"/>
+		<nd ref="1615930142"/>
+		<nd ref="5072094495"/>
+		<nd ref="5072094496"/>
+		<nd ref="5072094497"/>
+		<nd ref="5072094498"/>
+		<nd ref="5072094499"/>
+		<nd ref="5072094500"/>
+		<nd ref="5072094501"/>
+		<nd ref="1615930144"/>
+		<nd ref="1615930138"/>
+		<nd ref="1615930140"/>
+		<nd ref="5072094502"/>
+		<nd ref="5072094503"/>
+		<nd ref="5072094504"/>
+		<nd ref="5072094505"/>
+		<nd ref="5072094506"/>
+		<nd ref="5072094507"/>
+		<nd ref="1615930137"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="140537"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093756"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="9271271">
+		<nd ref="69539335"/>
+		<nd ref="69492189"/>
+		<nd ref="69499462"/>
+		<nd ref="69549831"/>
+		<nd ref="69501113"/>
+		<nd ref="69525173"/>
+		<nd ref="69492324"/>
+		<nd ref="69535283"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="106454"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9317494">
+		<nd ref="12685720784"/>
+		<nd ref="12686110171"/>
+		<nd ref="12686110170"/>
+		<nd ref="12686110169"/>
+		<nd ref="2652755318"/>
+		<nd ref="12686110164"/>
+		<nd ref="12686110165"/>
+		<nd ref="2652755324"/>
+		<nd ref="12686110166"/>
+		<nd ref="70249149"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9318051">
+		<nd ref="70241388"/>
+		<nd ref="12678060784"/>
+		<nd ref="70245447"/>
+		<nd ref="12678060783"/>
+		<nd ref="70255447"/>
+		<nd ref="12678060782"/>
+		<nd ref="70238199"/>
+		<nd ref="12678060744"/>
+		<nd ref="12678060745"/>
+		<nd ref="12678060746"/>
+		<nd ref="70226462"/>
+		<nd ref="12678060747"/>
+		<nd ref="70238151"/>
+		<nd ref="2669060988"/>
+		<nd ref="12678060755"/>
+		<nd ref="12678060756"/>
+		<nd ref="70255509"/>
+		<nd ref="12678060757"/>
+		<nd ref="70212622"/>
+		<nd ref="12678060780"/>
+		<nd ref="70223482"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="136753"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9324146">
+		<nd ref="70128241"/>
+		<nd ref="13736296411"/>
+		<nd ref="70274815"/>
+		<nd ref="14074160945"/>
+		<nd ref="70303781"/>
+		<nd ref="13550992146"/>
+		<nd ref="70293865"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="155430"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9328235">
+		<nd ref="70362675"/>
+		<nd ref="70382258"/>
+		<nd ref="70387438"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="160669"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092036"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9335046">
+		<nd ref="70471027"/>
+		<nd ref="70457615"/>
+		<nd ref="70483650"/>
+		<nd ref="70430420"/>
+		<nd ref="70460241"/>
+		<nd ref="70439517"/>
+		<nd ref="70430579"/>
+		<nd ref="7996280994"/>
+		<nd ref="10015009856"/>
+		<nd ref="70444679"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147951"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094329"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9342294">
+		<nd ref="70498391"/>
+		<nd ref="70503211"/>
+		<nd ref="70517444"/>
+		<nd ref="70530358"/>
+		<nd ref="70495222"/>
+		<nd ref="70582286"/>
+		<nd ref="70568037"/>
+		<nd ref="70561891"/>
+		<nd ref="70551524"/>
+		<nd ref="70555904"/>
+		<nd ref="70513579"/>
+		<nd ref="70493873"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196738"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="9343626">
+		<nd ref="70589326"/>
+		<nd ref="2076187366"/>
+		<nd ref="2076187368"/>
+		<nd ref="2076187362"/>
+		<nd ref="2076187359"/>
+		<nd ref="2076187351"/>
+		<nd ref="2076187337"/>
+		<nd ref="940960288"/>
+		<nd ref="2076187329"/>
+		<nd ref="2076187325"/>
+		<nd ref="70570671"/>
+		<nd ref="2076187316"/>
+		<nd ref="70580044"/>
+		<nd ref="2076187322"/>
+		<nd ref="2076187327"/>
+		<nd ref="2076187332"/>
+		<nd ref="70572782"/>
+		<nd ref="70568314"/>
+		<nd ref="2076187340"/>
+		<nd ref="2076187343"/>
+		<nd ref="2076187345"/>
+		<nd ref="70559060"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="183031"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9394770">
+		<nd ref="7443626566"/>
+		<nd ref="71456494"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="intolerable"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199303"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094440"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9408388">
+		<nd ref="71528305"/>
+		<nd ref="11509055873"/>
+		<nd ref="71557370"/>
+		<nd ref="13333844715"/>
+		<nd ref="71580532"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="125283"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="9418147">
+		<nd ref="71615007"/>
+		<nd ref="71690067"/>
+		<nd ref="71610729"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="152745"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094456"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9426598">
+		<nd ref="71874215"/>
+		<nd ref="71883743"/>
+		<nd ref="71855942"/>
+		<nd ref="71879050"/>
+		<nd ref="71892893"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185976"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093248"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9429505">
+		<nd ref="61176207"/>
+		<nd ref="7842490744"/>
+		<nd ref="10226268138"/>
+		<nd ref="7842480221"/>
+		<nd ref="71921342"/>
+		<nd ref="7842480251"/>
+		<nd ref="10226268140"/>
+		<nd ref="7842714144"/>
+		<nd ref="71948855"/>
+		<nd ref="7842714143"/>
+		<nd ref="71923441"/>
+		<nd ref="6018436984"/>
+		<nd ref="71920781"/>
+		<nd ref="6018437387"/>
+		<nd ref="7662725140"/>
+		<nd ref="7843595553"/>
+		<nd ref="71928280"/>
+		<nd ref="7843595550"/>
+		<nd ref="7843595555"/>
+		<nd ref="71942273"/>
+		<nd ref="7843595554"/>
+		<nd ref="61180316"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="173914"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9432043">
+		<nd ref="71794204"/>
+		<nd ref="71922333"/>
+		<nd ref="71968280"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195372"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094509"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9436684">
+		<nd ref="67398408"/>
+		<nd ref="8700012553"/>
+		<nd ref="6771906025"/>
+		<nd ref="72014722"/>
+		<nd ref="72028593"/>
+		<nd ref="72035164"/>
+		<nd ref="72031867"/>
+		<nd ref="6880971088"/>
+		<nd ref="72034302"/>
+		<nd ref="72025426"/>
+		<nd ref="72014495"/>
+		<nd ref="72043197"/>
+		<nd ref="72047005"/>
+		<nd ref="72035223"/>
+		<nd ref="7915761330"/>
+		<nd ref="72021320"/>
+		<nd ref="6627632531"/>
+		<nd ref="6605320811"/>
+		<nd ref="72032030"/>
+		<nd ref="72038352"/>
+		<nd ref="72050299"/>
+		<nd ref="72037086"/>
+		<nd ref="72008685"/>
+		<nd ref="72029078"/>
+		<nd ref="72011244"/>
+		<nd ref="7916291360"/>
+		<nd ref="6622987882"/>
+		<nd ref="6884678082"/>
+		<nd ref="6609116602"/>
+		<nd ref="6884678077"/>
+		<nd ref="6884692788"/>
+		<nd ref="7192750347"/>
+		<nd ref="72024586"/>
+		<nd ref="6380555229"/>
+		<nd ref="72043481"/>
+		<nd ref="72011189"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="177047"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101303"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9463415">
+		<nd ref="72331433"/>
+		<nd ref="72349763"/>
+		<nd ref="72329891"/>
+		<nd ref="72407131"/>
+		<nd ref="72354647"/>
+		<nd ref="72421991"/>
+		<nd ref="72374304"/>
+		<nd ref="72380494"/>
+		<nd ref="72406404"/>
+		<nd ref="72388564"/>
+		<nd ref="72454889"/>
+		<nd ref="72398056"/>
+		<nd ref="72331143"/>
+		<nd ref="14205797183"/>
+		<nd ref="72354164"/>
+		<nd ref="72403062"/>
+		<nd ref="72395787"/>
+		<nd ref="72418360"/>
+		<nd ref="72425719"/>
+		<nd ref="72360018"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="186256"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093349"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9468829">
+		<nd ref="72472230"/>
+		<nd ref="72539150"/>
+		<nd ref="72068363"/>
+		<nd ref="72277344"/>
+		<nd ref="72069268"/>
+		<nd ref="72077005"/>
+		<nd ref="72089870"/>
+		<nd ref="72484066"/>
+		<nd ref="72173497"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="165824"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094535"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9469426">
+		<nd ref="72173497"/>
+		<nd ref="72220197"/>
+		<nd ref="72453598"/>
+		<nd ref="72269341"/>
+		<nd ref="5238132690"/>
+		<nd ref="72487640"/>
+		<nd ref="72068256"/>
+		<nd ref="72257431"/>
+		<nd ref="72227039"/>
+		<nd ref="72184512"/>
+		<nd ref="72195192"/>
+		<nd ref="72565825"/>
+		<nd ref="72329754"/>
+		<nd ref="72328530"/>
+		<nd ref="72317322"/>
+		<nd ref="72224229"/>
+		<nd ref="72417458"/>
+		<nd ref="72080886"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Orchard Street"/>
+	</way>
+<way id="9469577">
+		<nd ref="72487640"/>
+		<nd ref="72064767"/>
+		<nd ref="72236972"/>
+		<nd ref="72206711"/>
+		<nd ref="72262094"/>
+		<nd ref="72512039"/>
+		<nd ref="72224229"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Orchard Street"/>
+	</way>
+<way id="9471870">
+		<nd ref="72603986"/>
+		<nd ref="72597841"/>
+		<nd ref="72580860"/>
+		<nd ref="72642619"/>
+		<nd ref="72590916"/>
+		<nd ref="72603459"/>
+		<nd ref="72595804"/>
+		<nd ref="72638677"/>
+		<nd ref="72583475"/>
+		<nd ref="72584434"/>
+		<nd ref="72624221"/>
+		<nd ref="72628835"/>
+		<nd ref="72596812"/>
+		<nd ref="72626514"/>
+		<nd ref="72620353"/>
+		<nd ref="72590385"/>
+		<nd ref="72628404"/>
+		<nd ref="72596415"/>
+		<nd ref="72578646"/>
+		<nd ref="72623118"/>
+		<nd ref="72638036"/>
+		<nd ref="72621617"/>
+		<nd ref="72632653"/>
+		<nd ref="72620091"/>
+		<nd ref="72592692"/>
+		<nd ref="72612506"/>
+		<nd ref="72596876"/>
+		<nd ref="72631361"/>
+		<nd ref="72613383"/>
+		<nd ref="72602155"/>
+		<nd ref="72582585"/>
+		<nd ref="72626184"/>
+		<nd ref="72626531"/>
+		<nd ref="72640362"/>
+		<nd ref="72589499"/>
+		<nd ref="72603610"/>
+		<nd ref="72625704"/>
+		<nd ref="72627981"/>
+		<nd ref="72589114"/>
+		<nd ref="72614101"/>
+		<nd ref="72586935"/>
+		<nd ref="8105562626"/>
+		<nd ref="72638711"/>
+		<nd ref="72587234"/>
+		<nd ref="72631572"/>
+		<nd ref="72633385"/>
+		<nd ref="5916910433"/>
+		<nd ref="72609467"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="170620"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101213"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9505100">
+		<nd ref="73045589"/>
+		<nd ref="73121641"/>
+		<nd ref="73104424"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107154"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9508341">
+		<nd ref="73197333"/>
+		<nd ref="5158204217"/>
+		<nd ref="5158204201"/>
+		<nd ref="73191126"/>
+		<nd ref="7876997402"/>
+		<nd ref="5158204206"/>
+		<nd ref="73161630"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="191261"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092735"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9508360">
+		<nd ref="73179314"/>
+		<nd ref="3226634289"/>
+		<nd ref="5159356239"/>
+		<nd ref="73162283"/>
+		<nd ref="3226634288"/>
+		<nd ref="3226634287"/>
+		<nd ref="73166168"/>
+		<nd ref="73192053"/>
+		<nd ref="7876536849"/>
+		<nd ref="5159356232"/>
+		<nd ref="73187215"/>
+		<nd ref="3226634271"/>
+		<nd ref="5159356234"/>
+		<nd ref="73193439"/>
+		<nd ref="3226634268"/>
+		<nd ref="73162819"/>
+		<nd ref="73178954"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="191261"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092735"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9517058">
+		<nd ref="73288997"/>
+		<nd ref="73246349"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183719"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9517089">
+		<nd ref="73344837"/>
+		<nd ref="73347462"/>
+		<nd ref="73301711"/>
+		<nd ref="73338501"/>
+		<nd ref="73222391"/>
+		<nd ref="73299097"/>
+		<nd ref="73288997"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183719"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9517099">
+		<nd ref="73281262"/>
+		<nd ref="73259421"/>
+		<nd ref="73333170"/>
+		<nd ref="73271080"/>
+		<nd ref="73226666"/>
+		<nd ref="73306096"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183719"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9519881">
+		<nd ref="73387841"/>
+		<nd ref="73381105"/>
+		<nd ref="73382414"/>
+		<nd ref="73409278"/>
+		<nd ref="73416284"/>
+		<nd ref="73345535"/>
+		<nd ref="73419124"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="148596"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100555"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="9531436">
+		<nd ref="73567393"/>
+		<nd ref="9871174075"/>
+		<nd ref="9871174074"/>
+		<nd ref="9871174073"/>
+		<nd ref="73561775"/>
+		<nd ref="73584391"/>
+		<nd ref="73583914"/>
+		<nd ref="9871174070"/>
+		<nd ref="9871174071"/>
+		<nd ref="9871174072"/>
+		<nd ref="73561813"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="211860"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9531974">
+		<nd ref="73576778"/>
+		<nd ref="73572048"/>
+		<nd ref="9871124597"/>
+		<nd ref="9871124598"/>
+		<nd ref="9871124599"/>
+		<nd ref="73575048"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="162337"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9532472">
+		<nd ref="73569932"/>
+		<nd ref="12993177208"/>
+		<nd ref="73567393"/>
+		<nd ref="73573266"/>
+		<nd ref="9871174076"/>
+		<nd ref="9871174077"/>
+		<nd ref="9871174081"/>
+		<nd ref="9871174082"/>
+		<nd ref="73593361"/>
+		<nd ref="9871174078"/>
+		<nd ref="9871174079"/>
+		<nd ref="9871174083"/>
+		<nd ref="73569010"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211860"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9593699">
+		<nd ref="74509785"/>
+		<nd ref="74558680"/>
+		<nd ref="74552064"/>
+		<nd ref="74545077"/>
+		<nd ref="74556040"/>
+		<nd ref="74542190"/>
+		<nd ref="74554994"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="163744"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9594080">
+		<nd ref="74509785"/>
+		<nd ref="74509506"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="163744"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9599315">
+		<nd ref="74620108"/>
+		<nd ref="14104685348"/>
+		<nd ref="74649848"/>
+		<nd ref="74634476"/>
+		<nd ref="74649363"/>
+		<nd ref="74633401"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="155626"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101153"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9638379">
+		<nd ref="75220930"/>
+		<nd ref="1418461621"/>
+		<nd ref="75248065"/>
+		<nd ref="75219850"/>
+		<nd ref="75237897"/>
+		<nd ref="9896417721"/>
+		<nd ref="12703564406"/>
+		<nd ref="75245614"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184618"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="oneway:bicycle" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9638417">
+		<nd ref="75247879"/>
+		<nd ref="12716425182"/>
+		<nd ref="75225024"/>
+		<nd ref="75230994"/>
+		<nd ref="75240508"/>
+		<nd ref="75229391"/>
+		<nd ref="75237924"/>
+		<nd ref="75248134"/>
+		<nd ref="75221217"/>
+		<nd ref="75240171"/>
+		<nd ref="75226395"/>
+		<nd ref="3136926684"/>
+		<nd ref="3136926685"/>
+		<nd ref="75218738"/>
+		<nd ref="75244557"/>
+		<nd ref="75227292"/>
+		<nd ref="75242305"/>
+		<nd ref="3136926687"/>
+		<nd ref="3136926688"/>
+		<nd ref="75242756"/>
+		<nd ref="75222703"/>
+		<nd ref="75219347"/>
+		<nd ref="3136926696"/>
+		<nd ref="75231799"/>
+		<nd ref="3136926697"/>
+		<nd ref="75230983"/>
+		<nd ref="3136926698"/>
+		<nd ref="3136926699"/>
+		<nd ref="12703696473"/>
+		<nd ref="75233046"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184618"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9638479">
+		<nd ref="75219914"/>
+		<nd ref="75224034"/>
+		<nd ref="75220560"/>
+		<nd ref="75231311"/>
+		<nd ref="75229709"/>
+		<nd ref="75245531"/>
+		<nd ref="75245953"/>
+		<nd ref="75224688"/>
+		<nd ref="75220930"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111083"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="29988245">
+		<nd ref="330133148"/>
+		<nd ref="5597027169"/>
+		<nd ref="5597027145"/>
+		<nd ref="330131514"/>
+		<nd ref="5597027165"/>
+		<nd ref="5597027162"/>
+		<nd ref="5597027164"/>
+		<nd ref="330122655"/>
+		<nd ref="5597027143"/>
+		<nd ref="330132999"/>
+		<nd ref="5597027154"/>
+		<nd ref="5597027149"/>
+		<nd ref="5597198160"/>
+		<nd ref="330131729"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159238"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="30007308">
+		<nd ref="330318616"/>
+		<nd ref="8212561795"/>
+		<nd ref="13550944983"/>
+		<nd ref="330320680"/>
+		<nd ref="13550944984"/>
+		<nd ref="330326654"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="145834"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="38668260">
+		<nd ref="457979731"/>
+		<nd ref="73281262"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="183719"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="38668598">
+		<nd ref="73306096"/>
+		<nd ref="73245515"/>
+		<nd ref="73319097"/>
+		<nd ref="73340531"/>
+		<nd ref="73318241"/>
+		<nd ref="73304383"/>
+		<nd ref="73230380"/>
+		<nd ref="73248471"/>
+		<nd ref="73281550"/>
+		<nd ref="73275095"/>
+		<nd ref="73320611"/>
+		<nd ref="73300712"/>
+		<nd ref="73294253"/>
+		<nd ref="73275805"/>
+		<nd ref="73249000"/>
+		<nd ref="73323088"/>
+		<nd ref="73253378"/>
+		<nd ref="73221512"/>
+		<nd ref="7867052684"/>
+		<nd ref="73329568"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183719"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="54640319">
+		<nd ref="687818032"/>
+		<nd ref="687818039"/>
+		<nd ref="687818040"/>
+		<nd ref="687818041"/>
+		<nd ref="687719054"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Orchard Street"/>
+	</way>
+<way id="128326644">
+		<nd ref="75219914"/>
+		<nd ref="12703722334"/>
+		<nd ref="1418461628"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="213748"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="259815696">
+		<nd ref="70214406"/>
+		<nd ref="7866927706"/>
+		<nd ref="70235734"/>
+		<nd ref="70250287"/>
+		<nd ref="70236150"/>
+		<nd ref="70254269"/>
+		<nd ref="70228828"/>
+		<nd ref="70214451"/>
+		<nd ref="70242576"/>
+		<nd ref="70245531"/>
+		<nd ref="70254681"/>
+		<nd ref="70212459"/>
+		<nd ref="70223981"/>
+		<nd ref="7866973769"/>
+		<nd ref="70245802"/>
+		<nd ref="70229465"/>
+		<nd ref="70224772"/>
+		<nd ref="70240072"/>
+		<nd ref="70255344"/>
+		<nd ref="70210648"/>
+		<nd ref="70220240"/>
+		<nd ref="70251493"/>
+		<nd ref="7866973768"/>
+		<nd ref="70254931"/>
+		<nd ref="70248227"/>
+		<nd ref="2059298947"/>
+		<nd ref="70255213"/>
+		<nd ref="70235012"/>
+		<nd ref="7866973767"/>
+		<nd ref="70229034"/>
+		<nd ref="2652755338"/>
+		<nd ref="70251442"/>
+		<nd ref="2652755331"/>
+		<nd ref="2652755320"/>
+		<nd ref="7866973764"/>
+		<nd ref="70254969"/>
+		<nd ref="2652755333"/>
+		<nd ref="2652755327"/>
+		<nd ref="2652755315"/>
+		<nd ref="70237661"/>
+		<nd ref="12685720778"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="295175363">
+		<nd ref="66943873"/>
+		<nd ref="9231298982"/>
+		<nd ref="66981214"/>
+		<nd ref="67010114"/>
+		<nd ref="67016137"/>
+		<nd ref="11351984286"/>
+		<nd ref="66976360"/>
+		<nd ref="67035377"/>
+		<nd ref="7045793617"/>
+		<nd ref="67048694"/>
+		<nd ref="67007368"/>
+		<nd ref="7403806001"/>
+		<nd ref="67020688"/>
+		<nd ref="9231381823"/>
+		<nd ref="9231381824"/>
+		<nd ref="67039678"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="360735583">
+		<nd ref="65871185"/>
+		<nd ref="11352863926"/>
+		<nd ref="65885448"/>
+		<nd ref="65807252"/>
+		<nd ref="65875842"/>
+		<nd ref="65837314"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="174509"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090609"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="361711954">
+		<nd ref="66410849"/>
+		<nd ref="66395705"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="132498"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090906"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="531367961">
+		<nd ref="73161630"/>
+		<nd ref="5158204207"/>
+		<nd ref="7876997403"/>
+		<nd ref="5158204209"/>
+		<nd ref="5158204213"/>
+		<nd ref="5158204215"/>
+		<nd ref="5158204214"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="191261"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092735"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="531367962">
+		<nd ref="73178954"/>
+		<nd ref="5159356229"/>
+		<nd ref="5159356238"/>
+		<nd ref="5159356236"/>
+		<nd ref="5159356235"/>
+		<nd ref="5159356233"/>
+		<nd ref="73177101"/>
+		<nd ref="73200266"/>
+		<nd ref="5159363976"/>
+		<nd ref="5194768911"/>
+		<nd ref="5194768908"/>
+		<nd ref="73180196"/>
+		<nd ref="5194768906"/>
+		<nd ref="5194768903"/>
+		<nd ref="5194768907"/>
+		<nd ref="73180838"/>
+		<nd ref="73186132"/>
+		<nd ref="5194768905"/>
+		<nd ref="10107256318"/>
+		<nd ref="73161369"/>
+		<nd ref="5194768912"/>
+		<nd ref="5194768909"/>
+		<nd ref="5194768904"/>
+		<nd ref="5194768910"/>
+		<nd ref="73196164"/>
+		<nd ref="5194752337"/>
+		<nd ref="5194752338"/>
+		<nd ref="73182123"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="191261"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092735"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="531367964">
+		<nd ref="73161630"/>
+		<nd ref="5158204212"/>
+		<nd ref="5158204216"/>
+		<nd ref="5461090422"/>
+		<nd ref="7876997409"/>
+		<nd ref="5461090426"/>
+		<nd ref="73160454"/>
+		<nd ref="5194749996"/>
+		<nd ref="6769434793"/>
+		<nd ref="5194749984"/>
+		<nd ref="5194750001"/>
+		<nd ref="73202627"/>
+		<nd ref="73195473"/>
+		<nd ref="12434965958"/>
+		<nd ref="13175993020"/>
+		<nd ref="73197847"/>
+		<nd ref="5194749990"/>
+		<nd ref="73168334"/>
+		<nd ref="5194749991"/>
+		<nd ref="5194749980"/>
+		<nd ref="73164753"/>
+		<nd ref="5194749999"/>
+		<nd ref="5194749988"/>
+		<nd ref="5194749983"/>
+		<nd ref="5194749987"/>
+		<nd ref="5194749985"/>
+		<nd ref="5194749997"/>
+		<nd ref="73182123"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="649588710">
+		<nd ref="75233046"/>
+		<nd ref="12703696467"/>
+		<nd ref="75225792"/>
+		<nd ref="5458203131"/>
+		<nd ref="3136968784"/>
+		<nd ref="75225659"/>
+		<nd ref="3136968787"/>
+		<nd ref="6774339114"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184618"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="649723876">
+		<nd ref="70246050"/>
+		<nd ref="10110268288"/>
+		<nd ref="70210081"/>
+		<nd ref="70252082"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="649723878">
+		<nd ref="70252082"/>
+		<nd ref="70256679"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="649723880">
+		<nd ref="70223482"/>
+		<nd ref="12678081178"/>
+		<nd ref="12678060767"/>
+		<nd ref="2669060984"/>
+		<nd ref="12678060770"/>
+		<nd ref="12678060768"/>
+		<nd ref="70253076"/>
+		<nd ref="12678060769"/>
+		<nd ref="70216180"/>
+		<nd ref="70224534"/>
+		<nd ref="70223589"/>
+		<nd ref="70246050"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="664957902">
+		<nd ref="67003544"/>
+		<nd ref="9231346451"/>
+		<nd ref="9231346445"/>
+		<nd ref="9231346446"/>
+		<nd ref="66935782"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="664957903">
+		<nd ref="66935782"/>
+		<nd ref="9231346443"/>
+		<nd ref="9231346444"/>
+		<nd ref="67031034"/>
+		<nd ref="66961927"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="671875218">
+		<nd ref="65910342"/>
+		<nd ref="6291675890"/>
+		<tag k="highway" v="residential"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="https://geo-massdot.opendata.arcgis.com/datasets"/>
+		<tag k="surface" v="paved"/>
+	</way>
+<way id="673665194">
+		<nd ref="7241291124"/>
+		<nd ref="8881002269"/>
+		<nd ref="8881002268"/>
+		<nd ref="7241291123"/>
+		<nd ref="7241291122"/>
+		<nd ref="6308737677"/>
+		<nd ref="8881002267"/>
+		<nd ref="8881002266"/>
+		<nd ref="8881002265"/>
+		<nd ref="8881002254"/>
+		<tag k="highway" v="track"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="geo-massdot.opendata.arcgis.com/datasets"/>
+		<tag k="tracktype" v="grade2"/>
+	</way>
+<way id="721119805">
+		<nd ref="73329568"/>
+		<nd ref="7867052666"/>
+		<nd ref="73228346"/>
+		<nd ref="73289343"/>
+		<nd ref="6765873824"/>
+		<nd ref="73278625"/>
+		<nd ref="73341796"/>
+		<nd ref="73232519"/>
+		<nd ref="73237057"/>
+		<nd ref="73308185"/>
+		<nd ref="73232808"/>
+		<nd ref="73247205"/>
+		<nd ref="6774680561"/>
+		<nd ref="73237820"/>
+		<nd ref="73326904"/>
+		<nd ref="73293569"/>
+		<nd ref="73263520"/>
+		<nd ref="73308631"/>
+		<nd ref="73239025"/>
+		<nd ref="73309210"/>
+		<nd ref="73321355"/>
+		<nd ref="73294560"/>
+		<nd ref="73269420"/>
+		<nd ref="73320806"/>
+		<nd ref="73261110"/>
+		<nd ref="73325786"/>
+		<nd ref="73298472"/>
+		<nd ref="73232994"/>
+		<nd ref="5477481032"/>
+		<nd ref="73322369"/>
+		<nd ref="73267834"/>
+		<nd ref="73297562"/>
+		<nd ref="73343815"/>
+		<nd ref="73240305"/>
+		<nd ref="73271591"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183719"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="722196917">
+		<nd ref="6774339114"/>
+		<nd ref="75240281"/>
+		<nd ref="3136968789"/>
+		<nd ref="75220067"/>
+		<nd ref="7632706106"/>
+		<nd ref="3136968785"/>
+		<nd ref="5458203123"/>
+		<nd ref="75233265"/>
+		<nd ref="75231279"/>
+		<nd ref="75218969"/>
+		<nd ref="75237649"/>
+		<nd ref="9896417723"/>
+		<nd ref="12703679974"/>
+		<nd ref="75238884"/>
+		<nd ref="12703679969"/>
+		<nd ref="9896417722"/>
+		<nd ref="75247858"/>
+		<nd ref="75229629"/>
+		<nd ref="75232374"/>
+		<nd ref="75224416"/>
+		<nd ref="75225566"/>
+		<nd ref="75244664"/>
+		<nd ref="75229880"/>
+		<nd ref="75246442"/>
+		<nd ref="12703564407"/>
+		<nd ref="75245614"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184618"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101203"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="750756411">
+		<nd ref="7019542072"/>
+		<nd ref="12259949932"/>
+		<nd ref="7019542073"/>
+		<tag k="highway" v="service"/>
+		<tag k="name" v="Orchard Street"/>
+	</way>
+<way id="751775371">
+		<nd ref="66971982"/>
+		<nd ref="66996659"/>
+		<nd ref="10289864579"/>
+		<nd ref="9231346450"/>
+		<nd ref="9231346449"/>
+		<nd ref="67003544"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="896412277">
+		<nd ref="687818052"/>
+		<nd ref="687818051"/>
+		<nd ref="687818049"/>
+		<nd ref="687818048"/>
+		<nd ref="687818047"/>
+		<nd ref="687719054"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+	</way>
+<way id="917938400">
+		<nd ref="8525228360"/>
+		<nd ref="67379366"/>
+		<nd ref="67375349"/>
+		<nd ref="67386863"/>
+		<nd ref="67380477"/>
+		<nd ref="67374964"/>
+		<nd ref="67387198"/>
+		<nd ref="67384018"/>
+		<nd ref="67388487"/>
+		<nd ref="67387827"/>
+		<nd ref="67381510"/>
+		<nd ref="67371248"/>
+		<nd ref="67389040"/>
+		<nd ref="67381190"/>
+		<nd ref="7085206129"/>
+		<nd ref="67371741"/>
+		<nd ref="67392104"/>
+		<nd ref="67385495"/>
+		<nd ref="67386109"/>
+		<nd ref="67378137"/>
+		<nd ref="67371914"/>
+		<nd ref="67379677"/>
+		<nd ref="8505743626"/>
+		<nd ref="8505743625"/>
+		<nd ref="67382684"/>
+		<nd ref="67389811"/>
+		<nd ref="8505743628"/>
+		<nd ref="67389739"/>
+		<nd ref="8505743627"/>
+		<nd ref="67377054"/>
+		<nd ref="67374157"/>
+		<nd ref="67388735"/>
+		<nd ref="8505743667"/>
+		<nd ref="67387897"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134123"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="917938401">
+		<nd ref="8525228359"/>
+		<nd ref="67377502"/>
+		<nd ref="67373061"/>
+		<nd ref="8525228360"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="134123"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="959867655">
+		<nd ref="8881002254"/>
+		<nd ref="8881002253"/>
+		<nd ref="8881002255"/>
+		<nd ref="2535857719"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="geo-massdot.opendata.arcgis.com/datasets"/>
+	</way>
+<way id="991402156">
+		<nd ref="67382610"/>
+		<nd ref="67371433"/>
+		<nd ref="6735465397"/>
+		<nd ref="67390420"/>
+		<nd ref="67390213"/>
+		<nd ref="67373503"/>
+		<nd ref="6880708383"/>
+		<nd ref="6755934403"/>
+		<nd ref="67387183"/>
+		<nd ref="8310714852"/>
+		<nd ref="67371357"/>
+		<nd ref="67390671"/>
+		<nd ref="67388964"/>
+		<nd ref="67383325"/>
+		<nd ref="6880719703"/>
+		<nd ref="67383521"/>
+		<nd ref="67371948"/>
+		<nd ref="67388574"/>
+		<nd ref="67376723"/>
+		<nd ref="67373197"/>
+		<nd ref="7180507812"/>
+		<nd ref="67370856"/>
+		<nd ref="67389546"/>
+		<nd ref="67378892"/>
+		<nd ref="67380116"/>
+		<nd ref="67377850"/>
+		<nd ref="67372020"/>
+		<nd ref="67389230"/>
+		<nd ref="67372387"/>
+		<nd ref="67376478"/>
+		<nd ref="67376156"/>
+		<nd ref="6871089653"/>
+		<nd ref="6871089646"/>
+		<nd ref="6772246268"/>
+		<nd ref="67372481"/>
+		<nd ref="67379127"/>
+		<nd ref="67386818"/>
+		<nd ref="67384992"/>
+		<nd ref="67380650"/>
+		<nd ref="7911599763"/>
+		<nd ref="67372058"/>
+		<nd ref="67376386"/>
+		<nd ref="67383060"/>
+		<nd ref="8525228359"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134123"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="991402157">
+		<nd ref="67376602"/>
+		<nd ref="67382610"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="134123"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="991402161">
+		<nd ref="67390708"/>
+		<nd ref="67381002"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="134123"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="ref" v="MA 115"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="991402162">
+		<nd ref="67387897"/>
+		<nd ref="67388475"/>
+		<nd ref="8505743632"/>
+		<nd ref="67379056"/>
+		<nd ref="8505743631"/>
+		<nd ref="8505743630"/>
+		<nd ref="67391620"/>
+		<nd ref="6870833964"/>
+		<nd ref="67387004"/>
+		<nd ref="6768722283"/>
+		<nd ref="67376248"/>
+		<nd ref="6601968299"/>
+		<nd ref="67382997"/>
+		<nd ref="67376367"/>
+		<nd ref="67372563"/>
+		<nd ref="6768744792"/>
+		<nd ref="67388244"/>
+		<nd ref="7087238547"/>
+		<nd ref="67388437"/>
+		<nd ref="67386553"/>
+		<nd ref="67383962"/>
+		<nd ref="67373795"/>
+		<nd ref="67373136"/>
+		<nd ref="67390708"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134123"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="ref" v="MA 115"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="999288136">
+		<nd ref="70256679"/>
+		<nd ref="5458470958"/>
+		<nd ref="70221880"/>
+		<nd ref="70241270"/>
+		<nd ref="7866927714"/>
+		<nd ref="70214406"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1037450551">
+		<nd ref="71649241"/>
+		<nd ref="10301579103"/>
+		<nd ref="9556997167"/>
+		<nd ref="12874802038"/>
+		<nd ref="12874802036"/>
+		<nd ref="9556997166"/>
+		<nd ref="11509055872"/>
+		<nd ref="71528305"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125283"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1273301457">
+		<nd ref="13039098837"/>
+		<nd ref="6867236845"/>
+		<nd ref="6867236843"/>
+		<nd ref="73230802"/>
+		<nd ref="73296381"/>
+		<nd ref="73242361"/>
+		<nd ref="73255933"/>
+		<nd ref="73329720"/>
+		<nd ref="73280534"/>
+		<nd ref="73232887"/>
+		<nd ref="73329510"/>
+		<nd ref="73273905"/>
+		<nd ref="73318613"/>
+		<nd ref="73250436"/>
+		<nd ref="73318143"/>
+		<nd ref="73354810"/>
+		<nd ref="457979731"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183719"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1285720534">
+		<nd ref="7949458673"/>
+		<nd ref="4872974577"/>
+		<nd ref="9468815530"/>
+		<nd ref="4872974587"/>
+		<nd ref="11926567798"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="193898"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="maxspeed:type" v="sign"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="1285720535">
+		<nd ref="6755654678"/>
+		<nd ref="7949458673"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="193898"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="maxspeed:type" v="sign"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="1286693145">
+		<nd ref="66527083"/>
+		<nd ref="66540847"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="127810"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="1297895218">
+		<nd ref="5480054393"/>
+		<nd ref="5480054392"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.9"/>
+	</way>
+<way id="1297895219">
+		<nd ref="5480054392"/>
+		<nd ref="5480054420"/>
+		<nd ref="5480104574"/>
+		<nd ref="5480104586"/>
+		<nd ref="66921415"/>
+		<nd ref="5480054741"/>
+		<nd ref="5480054742"/>
+		<nd ref="7048124635"/>
+		<nd ref="6863815188"/>
+		<nd ref="7048124633"/>
+		<nd ref="8731341883"/>
+		<nd ref="7238739213"/>
+		<nd ref="8731341878"/>
+		<nd ref="7043135460"/>
+		<nd ref="66979771"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130378"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.9"/>
+	</way>
+<way id="1362056190">
+		<nd ref="64329180"/>
+		<nd ref="64337402"/>
+		<nd ref="64383005"/>
+		<nd ref="64354359"/>
+		<nd ref="64379584"/>
+		<nd ref="64355362"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="167439"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="sidewalk:right" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085402"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="1369774216">
+		<nd ref="7277707568"/>
+		<nd ref="12686173125"/>
+		<nd ref="12686173124"/>
+		<nd ref="12686173123"/>
+		<nd ref="12686173122"/>
+		<nd ref="12686173121"/>
+		<nd ref="12686173120"/>
+		<nd ref="12685720778"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1369774217">
+		<nd ref="12685720778"/>
+		<nd ref="12686173108"/>
+		<nd ref="12686173109"/>
+		<nd ref="12686173110"/>
+		<nd ref="12686173119"/>
+		<nd ref="12686173126"/>
+		<nd ref="12685720775"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1369774218">
+		<nd ref="12685722113"/>
+		<nd ref="12686110198"/>
+		<nd ref="12685722115"/>
+		<nd ref="12685722114"/>
+		<nd ref="12685722111"/>
+		<nd ref="12686110197"/>
+		<nd ref="12685722110"/>
+		<nd ref="12685722116"/>
+		<nd ref="12686110199"/>
+		<nd ref="12686110200"/>
+		<nd ref="12685720784"/>
+		<nd ref="12686163505"/>
+		<nd ref="12686163504"/>
+		<nd ref="12686163503"/>
+		<nd ref="12686163502"/>
+		<nd ref="12686163501"/>
+		<nd ref="12686110172"/>
+		<nd ref="12686163506"/>
+		<nd ref="12686163507"/>
+		<nd ref="12686163508"/>
+		<nd ref="7277707578"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="189929"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1418896382">
+		<nd ref="73246349"/>
+		<nd ref="73315817"/>
+		<nd ref="13039098837"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="lanes:backward" v="3"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="massgis:way_id" v="183719"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Orchard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="turn:lanes:backward" v="left|through|right"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

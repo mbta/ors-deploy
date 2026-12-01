@@ -1,0 +1,1240 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8660945">
+		<nd ref="61794450"/>
+		<nd ref="2960432276"/>
+		<nd ref="61799671"/>
+		<nd ref="61797481"/>
+		<nd ref="61799114"/>
+		<nd ref="61794257"/>
+		<nd ref="61798870"/>
+		<nd ref="61800455"/>
+		<nd ref="61792718"/>
+		<nd ref="9057701150"/>
+		<nd ref="12461416533"/>
+		<nd ref="12461416511"/>
+		<nd ref="12461416534"/>
+		<nd ref="12461480559"/>
+		<nd ref="61803663"/>
+		<nd ref="61792785"/>
+		<nd ref="12461480632"/>
+		<nd ref="61794836"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Cemetery Road"/>
+	</way>
+<way id="8660957">
+		<nd ref="61790259"/>
+		<nd ref="3165931786"/>
+		<nd ref="61791470"/>
+		<nd ref="61796005"/>
+		<nd ref="3165816281"/>
+		<nd ref="61796043"/>
+		<nd ref="61790102"/>
+		<nd ref="3165816288"/>
+		<nd ref="61794993"/>
+		<nd ref="61803065"/>
+		<nd ref="3165931826"/>
+		<nd ref="2960432277"/>
+		<nd ref="3165931823"/>
+		<nd ref="61794450"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="surface" v="unpaved"/>
+	</way>
+<way id="8710694">
+		<nd ref="62324503"/>
+		<nd ref="62326716"/>
+		<nd ref="62337099"/>
+		<nd ref="62288837"/>
+		<nd ref="62276368"/>
+		<nd ref="62269492"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="width" v="14.3"/>
+	</way>
+<way id="8710715">
+		<nd ref="62269492"/>
+		<nd ref="62319815"/>
+		<nd ref="62349433"/>
+		<nd ref="62320196"/>
+		<nd ref="8001468817"/>
+		<nd ref="62313065"/>
+		<nd ref="62332221"/>
+		<nd ref="62316361"/>
+		<nd ref="62322318"/>
+		<nd ref="62273578"/>
+		<nd ref="62347060"/>
+		<nd ref="62334452"/>
+		<nd ref="62310654"/>
+		<nd ref="62329710"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.3"/>
+	</way>
+<way id="8718812">
+		<nd ref="62403357"/>
+		<nd ref="62409392"/>
+		<nd ref="7344258713"/>
+		<nd ref="7344258712"/>
+		<nd ref="7344258697"/>
+		<nd ref="7344258698"/>
+		<nd ref="62448347"/>
+		<nd ref="7344258699"/>
+		<nd ref="7344258700"/>
+		<nd ref="7344258711"/>
+		<nd ref="7344258708"/>
+		<nd ref="7344258710"/>
+		<nd ref="7344258709"/>
+		<nd ref="62439158"/>
+		<nd ref="7344258706"/>
+		<nd ref="7344258707"/>
+		<nd ref="62418857"/>
+		<nd ref="7344258704"/>
+		<nd ref="7344258705"/>
+		<nd ref="7344258703"/>
+		<nd ref="62433405"/>
+		<nd ref="7344258702"/>
+		<nd ref="62407641"/>
+		<nd ref="7344258701"/>
+		<nd ref="62440836"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="8722403">
+		<nd ref="62471894"/>
+		<nd ref="62470269"/>
+		<nd ref="62454051"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="116113"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100827"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8758929">
+		<nd ref="62877862"/>
+		<nd ref="62928843"/>
+		<nd ref="62889526"/>
+		<nd ref="62904917"/>
+		<nd ref="62928722"/>
+		<nd ref="62902384"/>
+		<nd ref="62919584"/>
+		<nd ref="62927352"/>
+		<nd ref="62912523"/>
+		<nd ref="62925875"/>
+		<nd ref="62927440"/>
+		<nd ref="62914882"/>
+		<nd ref="62931549"/>
+		<nd ref="62920456"/>
+		<nd ref="62885404"/>
+		<nd ref="62919101"/>
+		<nd ref="62919848"/>
+		<nd ref="62890076"/>
+		<nd ref="62907398"/>
+		<nd ref="62915126"/>
+		<nd ref="62912336"/>
+		<nd ref="62928152"/>
+		<nd ref="62905773"/>
+		<nd ref="62880879"/>
+		<nd ref="62899476"/>
+		<nd ref="62925084"/>
+		<nd ref="62882087"/>
+		<nd ref="62929177"/>
+		<nd ref="62878371"/>
+		<nd ref="62901711"/>
+		<nd ref="62909766"/>
+		<nd ref="62881451"/>
+		<nd ref="62918674"/>
+		<nd ref="62890714"/>
+		<nd ref="62891290"/>
+		<nd ref="62904771"/>
+		<nd ref="62924603"/>
+		<nd ref="62903403"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="136"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085116"/>
+	</way>
+<way id="8822336">
+		<nd ref="63700564"/>
+		<nd ref="63685148"/>
+		<nd ref="63697067"/>
+		<nd ref="63642982"/>
+		<nd ref="63675810"/>
+		<nd ref="63660197"/>
+		<nd ref="63628073"/>
+		<nd ref="63705708"/>
+		<nd ref="63671864"/>
+		<nd ref="63687417"/>
+		<nd ref="63710627"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="116219"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101801"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8822657">
+		<nd ref="63685148"/>
+		<nd ref="63619240"/>
+		<nd ref="63669436"/>
+		<nd ref="63682867"/>
+		<nd ref="63681223"/>
+		<nd ref="63688898"/>
+		<nd ref="63719756"/>
+		<nd ref="63650823"/>
+		<nd ref="63710108"/>
+		<nd ref="63695757"/>
+		<nd ref="63622859"/>
+		<nd ref="63637418"/>
+		<nd ref="63692744"/>
+		<nd ref="63650669"/>
+		<nd ref="63670255"/>
+		<nd ref="63622962"/>
+		<nd ref="63717675"/>
+		<nd ref="63690816"/>
+		<nd ref="63684509"/>
+		<nd ref="4340073941"/>
+		<nd ref="63614773"/>
+		<nd ref="63669195"/>
+		<nd ref="63635691"/>
+		<nd ref="63657922"/>
+		<nd ref="63645193"/>
+		<nd ref="63710627"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8822659">
+		<nd ref="63648863"/>
+		<nd ref="13961992906"/>
+		<nd ref="13961992907"/>
+		<nd ref="13961992908"/>
+		<nd ref="13961992909"/>
+		<nd ref="63616928"/>
+		<nd ref="63636831"/>
+		<nd ref="63700564"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="116219"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101801"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8823342">
+		<nd ref="63659734"/>
+		<nd ref="63703542"/>
+		<nd ref="63623867"/>
+		<nd ref="63700154"/>
+		<nd ref="63705313"/>
+		<nd ref="63615495"/>
+		<nd ref="63716120"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Cemetery Road"/>
+	</way>
+<way id="8867335">
+		<nd ref="66732186"/>
+		<nd ref="1508664090"/>
+		<nd ref="1508664088"/>
+		<nd ref="1508664086"/>
+		<nd ref="1508664084"/>
+		<nd ref="66721772"/>
+		<nd ref="66644057"/>
+		<nd ref="66744899"/>
+		<nd ref="66659164"/>
+		<nd ref="66656808"/>
+		<nd ref="66660402"/>
+		<nd ref="66723616"/>
+		<nd ref="66714302"/>
+		<nd ref="66729499"/>
+		<nd ref="66740605"/>
+		<nd ref="66705172"/>
+		<nd ref="66642190"/>
+		<nd ref="66656698"/>
+		<nd ref="66698780"/>
+		<nd ref="7911532865"/>
+		<nd ref="66662393"/>
+		<nd ref="66689698"/>
+		<nd ref="66652947"/>
+		<nd ref="66696068"/>
+		<nd ref="66687459"/>
+		<nd ref="66657203"/>
+		<nd ref="66704037"/>
+		<nd ref="66728686"/>
+		<nd ref="66690896"/>
+		<nd ref="66691012"/>
+		<nd ref="64434849"/>
+		<nd ref="64480840"/>
+		<nd ref="64437403"/>
+		<nd ref="64475901"/>
+		<nd ref="64446044"/>
+		<nd ref="64472262"/>
+		<nd ref="64437862"/>
+		<nd ref="64458855"/>
+		<nd ref="64465244"/>
+		<nd ref="64453951"/>
+		<nd ref="64415760"/>
+		<nd ref="64410420"/>
+		<nd ref="64406097"/>
+		<nd ref="64412529"/>
+		<nd ref="64473460"/>
+		<nd ref="64444758"/>
+		<nd ref="64459543"/>
+		<nd ref="64468773"/>
+		<nd ref="13507187570"/>
+		<nd ref="64474666"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8875142">
+		<nd ref="8382838775"/>
+		<nd ref="64632045"/>
+		<nd ref="64633227"/>
+		<nd ref="64636922"/>
+		<nd ref="8382838777"/>
+		<nd ref="8382838778"/>
+		<nd ref="8382838779"/>
+		<nd ref="64632961"/>
+		<nd ref="8382838780"/>
+		<nd ref="8321061570"/>
+		<nd ref="64632610"/>
+		<nd ref="64631784"/>
+		<nd ref="64628750"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="144527"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090037"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="8888431">
+		<nd ref="64893197"/>
+		<nd ref="64842476"/>
+		<nd ref="64918314"/>
+		<nd ref="64911370"/>
+		<nd ref="64911210"/>
+		<nd ref="64905123"/>
+		<nd ref="64860397"/>
+		<nd ref="64912383"/>
+		<nd ref="64849523"/>
+		<nd ref="64892443"/>
+		<nd ref="64881323"/>
+		<nd ref="64911556"/>
+		<nd ref="64882000"/>
+		<nd ref="64876337"/>
+		<nd ref="64899356"/>
+		<nd ref="64884355"/>
+		<nd ref="64838193"/>
+		<nd ref="64880901"/>
+		<nd ref="64879010"/>
+		<nd ref="64845268"/>
+		<nd ref="64838181"/>
+		<nd ref="64906796"/>
+		<nd ref="64928880"/>
+		<tag k="highway" v="residential"/>
+		<tag k="maxspeed" v="15 mph"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="oneway" v="no"/>
+		<tag k="surface" v="unpaved"/>
+	</way>
+<way id="8896370">
+		<nd ref="65000482"/>
+		<nd ref="64979565"/>
+		<nd ref="65006131"/>
+		<nd ref="64974123"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183683"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102120"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8896844">
+		<nd ref="64912787"/>
+		<nd ref="64899598"/>
+		<nd ref="65029431"/>
+		<nd ref="64974123"/>
+		<nd ref="64938498"/>
+		<nd ref="65004884"/>
+		<nd ref="64929530"/>
+		<nd ref="64949334"/>
+		<nd ref="8817878425"/>
+		<nd ref="64921518"/>
+		<nd ref="65014358"/>
+		<nd ref="64934448"/>
+		<nd ref="64976337"/>
+		<nd ref="64926890"/>
+		<nd ref="65022416"/>
+		<nd ref="7918998225"/>
+		<nd ref="64974786"/>
+		<nd ref="64922064"/>
+		<nd ref="64980933"/>
+		<nd ref="64960990"/>
+		<nd ref="8816792623"/>
+		<nd ref="64977799"/>
+		<nd ref="64976835"/>
+		<nd ref="64997591"/>
+		<nd ref="64931403"/>
+		<nd ref="65026882"/>
+		<nd ref="64942028"/>
+		<nd ref="64979705"/>
+		<nd ref="8872063080"/>
+		<nd ref="65016619"/>
+		<nd ref="64979938"/>
+		<nd ref="65028074"/>
+		<nd ref="64949167"/>
+		<nd ref="64952533"/>
+		<nd ref="65049792"/>
+		<nd ref="64996077"/>
+		<nd ref="64984276"/>
+		<nd ref="64976735"/>
+		<nd ref="64904078"/>
+		<nd ref="64922335"/>
+		<nd ref="65001513"/>
+		<nd ref="65034705"/>
+		<nd ref="64949734"/>
+		<nd ref="64897040"/>
+		<nd ref="64934550"/>
+		<nd ref="65000271"/>
+		<nd ref="64925413"/>
+		<nd ref="64901646"/>
+		<nd ref="2308894864"/>
+		<nd ref="65044911"/>
+		<nd ref="64927855"/>
+		<nd ref="65002210"/>
+		<nd ref="64960154"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183683"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102120"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8921391">
+		<nd ref="65337168"/>
+		<nd ref="65356009"/>
+		<nd ref="65341004"/>
+		<nd ref="65348314"/>
+		<nd ref="65353502"/>
+		<nd ref="65344805"/>
+		<nd ref="65336732"/>
+		<nd ref="65345940"/>
+		<nd ref="8378697185"/>
+		<nd ref="65335408"/>
+		<nd ref="65349431"/>
+		<nd ref="65336135"/>
+		<nd ref="65360522"/>
+		<nd ref="65348446"/>
+		<nd ref="65349988"/>
+		<nd ref="65361315"/>
+		<nd ref="65340774"/>
+		<nd ref="65333612"/>
+		<nd ref="65364612"/>
+		<nd ref="65364954"/>
+		<nd ref="65348245"/>
+		<nd ref="65353080"/>
+		<nd ref="65349813"/>
+		<nd ref="65365258"/>
+		<nd ref="65341480"/>
+		<nd ref="65351329"/>
+		<nd ref="65337914"/>
+		<nd ref="65364660"/>
+		<nd ref="65343050"/>
+		<nd ref="65339111"/>
+		<nd ref="65337708"/>
+		<nd ref="65348151"/>
+		<nd ref="65343043"/>
+		<nd ref="65340565"/>
+		<nd ref="65344265"/>
+		<nd ref="65359664"/>
+		<nd ref="65342498"/>
+		<nd ref="65348711"/>
+		<nd ref="65351933"/>
+		<nd ref="65334427"/>
+		<nd ref="65344645"/>
+		<nd ref="65358583"/>
+		<nd ref="65348135"/>
+		<nd ref="65333310"/>
+		<nd ref="65359197"/>
+		<nd ref="65359163"/>
+		<nd ref="65352490"/>
+		<nd ref="65342520"/>
+		<nd ref="65332892"/>
+		<nd ref="65363603"/>
+		<nd ref="65355514"/>
+		<nd ref="65335789"/>
+		<nd ref="4881624565"/>
+		<nd ref="65359796"/>
+		<nd ref="65344712"/>
+		<nd ref="65345568"/>
+		<nd ref="65333604"/>
+		<nd ref="4881624563"/>
+		<nd ref="65340151"/>
+		<nd ref="65333161"/>
+		<nd ref="65346812"/>
+		<nd ref="65344458"/>
+		<nd ref="65365807"/>
+		<nd ref="65361422"/>
+		<nd ref="65359688"/>
+		<nd ref="65340638"/>
+		<nd ref="65338396"/>
+		<nd ref="65336034"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="155281"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102354"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8954695">
+		<nd ref="65582991"/>
+		<nd ref="65523274"/>
+		<nd ref="65592249"/>
+		<nd ref="65554996"/>
+		<nd ref="65543573"/>
+		<nd ref="65575583"/>
+		<nd ref="65584198"/>
+		<nd ref="65525458"/>
+		<nd ref="65566707"/>
+		<nd ref="65547898"/>
+		<nd ref="65544599"/>
+		<nd ref="65577770"/>
+		<nd ref="65564819"/>
+		<nd ref="65533651"/>
+		<nd ref="65537674"/>
+		<nd ref="65543085"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199705"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8956138">
+		<nd ref="13429501088"/>
+		<nd ref="13429501087"/>
+		<nd ref="65591498"/>
+		<nd ref="13429501094"/>
+		<nd ref="13429501097"/>
+		<nd ref="13429501099"/>
+		<nd ref="65591449"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="71"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+	</way>
+<way id="8959231">
+		<nd ref="65574754"/>
+		<nd ref="9857043719"/>
+		<nd ref="65564934"/>
+		<nd ref="65561549"/>
+		<nd ref="65594930"/>
+		<nd ref="65579263"/>
+		<nd ref="65556424"/>
+		<nd ref="65558820"/>
+		<nd ref="65605760"/>
+		<nd ref="65554945"/>
+		<nd ref="65599508"/>
+		<nd ref="65555782"/>
+		<nd ref="2544288338"/>
+		<nd ref="65594841"/>
+		<nd ref="65615852"/>
+		<nd ref="65553781"/>
+		<nd ref="2544288345"/>
+		<nd ref="2544288349"/>
+		<nd ref="65589080"/>
+		<nd ref="2544288352"/>
+		<nd ref="65583769"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120881"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102743"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9033426">
+		<nd ref="66377442"/>
+		<nd ref="66399455"/>
+		<nd ref="66388984"/>
+		<nd ref="66401946"/>
+		<nd ref="66416605"/>
+		<nd ref="66390185"/>
+		<nd ref="66382639"/>
+		<nd ref="66377093"/>
+		<nd ref="66411825"/>
+		<nd ref="66379282"/>
+		<nd ref="66395060"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="208328"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090906"/>
+		<tag k="surface" v="dirt"/>
+		<tag k="width" v="2.5"/>
+	</way>
+<way id="9070380">
+		<nd ref="66884831"/>
+		<nd ref="66891117"/>
+		<nd ref="66895419"/>
+		<nd ref="2330544942"/>
+		<nd ref="66882956"/>
+		<nd ref="2330545007"/>
+		<nd ref="66893787"/>
+		<nd ref="66886748"/>
+		<nd ref="2330544966"/>
+		<nd ref="66880381"/>
+		<nd ref="66884963"/>
+		<nd ref="66875576"/>
+		<nd ref="66881936"/>
+		<nd ref="66888378"/>
+		<nd ref="66885224"/>
+		<nd ref="66875500"/>
+		<nd ref="2330544944"/>
+		<nd ref="2330545004"/>
+		<nd ref="66886748"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Cemetery Road"/>
+	</way>
+<way id="9080510">
+		<nd ref="67024596"/>
+		<nd ref="67022176"/>
+		<nd ref="67004075"/>
+		<nd ref="67001587"/>
+		<nd ref="67032222"/>
+		<nd ref="67016695"/>
+		<nd ref="67018741"/>
+		<nd ref="67011805"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="93"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+	</way>
+<way id="9080511">
+		<nd ref="67031021"/>
+		<nd ref="67022162"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="93"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+	</way>
+<way id="9091572">
+		<nd ref="67107566"/>
+		<nd ref="67087160"/>
+		<nd ref="67078413"/>
+		<nd ref="67115162"/>
+		<nd ref="67105349"/>
+		<nd ref="67121844"/>
+		<nd ref="67097997"/>
+		<nd ref="67131908"/>
+		<nd ref="67130872"/>
+		<nd ref="67117216"/>
+		<nd ref="67135447"/>
+		<nd ref="67130772"/>
+		<nd ref="67096547"/>
+		<nd ref="67094237"/>
+		<nd ref="67090722"/>
+		<nd ref="9054934605"/>
+		<nd ref="67102192"/>
+		<nd ref="67129015"/>
+		<nd ref="67112127"/>
+		<nd ref="67140340"/>
+		<nd ref="67088519"/>
+		<nd ref="67078419"/>
+		<nd ref="67117960"/>
+		<nd ref="67079105"/>
+		<nd ref="67109221"/>
+		<nd ref="67077645"/>
+		<nd ref="67130104"/>
+		<nd ref="67088385"/>
+		<nd ref="67130747"/>
+		<nd ref="67130977"/>
+		<nd ref="67114759"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176842"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091601"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9133315">
+		<nd ref="67717066"/>
+		<nd ref="67633533"/>
+		<nd ref="67662613"/>
+		<nd ref="67659505"/>
+		<nd ref="67640258"/>
+		<nd ref="67682168"/>
+		<nd ref="67643742"/>
+		<nd ref="67684936"/>
+		<nd ref="67642321"/>
+		<nd ref="7053408373"/>
+		<nd ref="7053408371"/>
+		<nd ref="7053408370"/>
+		<nd ref="67641454"/>
+		<nd ref="7053408372"/>
+		<nd ref="7053408369"/>
+		<nd ref="67643993"/>
+		<nd ref="67712484"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="150363"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9133910">
+		<nd ref="67635311"/>
+		<nd ref="7053408377"/>
+		<nd ref="67672237"/>
+		<nd ref="67694257"/>
+		<nd ref="67705492"/>
+		<nd ref="67656379"/>
+		<nd ref="7053408375"/>
+		<nd ref="67711972"/>
+		<nd ref="7053408374"/>
+		<nd ref="67693540"/>
+		<nd ref="67674049"/>
+		<nd ref="67642463"/>
+		<nd ref="67629644"/>
+		<nd ref="67625359"/>
+		<nd ref="67637721"/>
+		<nd ref="67710262"/>
+		<nd ref="67717066"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="150363"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9190550">
+		<nd ref="68417395"/>
+		<nd ref="68391462"/>
+		<nd ref="68400238"/>
+		<nd ref="68419390"/>
+		<nd ref="68413324"/>
+		<nd ref="68425484"/>
+		<nd ref="68436491"/>
+		<nd ref="68410277"/>
+		<nd ref="68393944"/>
+		<nd ref="68409878"/>
+		<nd ref="68422265"/>
+		<nd ref="68381725"/>
+		<nd ref="68394527"/>
+		<nd ref="68400021"/>
+		<nd ref="68392611"/>
+		<nd ref="68429223"/>
+		<nd ref="68380159"/>
+		<nd ref="68438180"/>
+		<nd ref="68429444"/>
+		<nd ref="68433491"/>
+		<nd ref="68421634"/>
+		<nd ref="3989803845"/>
+		<nd ref="68406824"/>
+		<nd ref="68421277"/>
+		<nd ref="68393394"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="track"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="168258"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093912"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="27.4"/>
+	</way>
+<way id="9278485">
+		<nd ref="69668217"/>
+		<nd ref="69671865"/>
+		<nd ref="69624542"/>
+		<nd ref="69665532"/>
+		<nd ref="69657893"/>
+		<nd ref="69655115"/>
+		<nd ref="69646098"/>
+		<nd ref="69632506"/>
+		<nd ref="69646748"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9278517">
+		<nd ref="69638561"/>
+		<nd ref="69643905"/>
+		<nd ref="69676217"/>
+		<nd ref="69647326"/>
+		<nd ref="69665755"/>
+		<nd ref="69644395"/>
+		<nd ref="69665767"/>
+		<nd ref="69636487"/>
+		<nd ref="69628444"/>
+		<nd ref="69636478"/>
+		<nd ref="69627908"/>
+		<nd ref="69631895"/>
+		<nd ref="69663194"/>
+		<nd ref="69668217"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9305676">
+		<nd ref="70041232"/>
+		<nd ref="70025019"/>
+		<nd ref="70058843"/>
+		<nd ref="70030155"/>
+		<nd ref="70028290"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="155174"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094236"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9305697">
+		<nd ref="70071599"/>
+		<nd ref="69992995"/>
+		<nd ref="70058770"/>
+		<nd ref="70065186"/>
+		<nd ref="70049795"/>
+		<nd ref="70000094"/>
+		<nd ref="70024569"/>
+		<nd ref="69992803"/>
+		<nd ref="70041232"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="155174"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094236"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9341019">
+		<nd ref="70536442"/>
+		<nd ref="70578985"/>
+		<nd ref="70582484"/>
+		<nd ref="70566525"/>
+		<nd ref="70520393"/>
+		<nd ref="70539639"/>
+		<nd ref="3570722064"/>
+		<nd ref="70565368"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9377135">
+		<nd ref="71114521"/>
+		<nd ref="71089038"/>
+		<nd ref="71109517"/>
+		<nd ref="71133340"/>
+		<nd ref="71128415"/>
+		<nd ref="71085893"/>
+		<nd ref="8280208098"/>
+		<nd ref="71154982"/>
+		<nd ref="71108176"/>
+		<nd ref="71091644"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9379766">
+		<nd ref="71163363"/>
+		<nd ref="71159792"/>
+		<nd ref="71182360"/>
+		<nd ref="71200757"/>
+		<nd ref="71171231"/>
+		<nd ref="12001551757"/>
+		<nd ref="71160946"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="171015"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093641"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9440845">
+		<nd ref="72027780"/>
+		<nd ref="72099476"/>
+		<nd ref="72022244"/>
+		<nd ref="72057617"/>
+		<nd ref="72021163"/>
+		<nd ref="72069999"/>
+		<nd ref="72062492"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="191561"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="service" v="driveway"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093322"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9472042">
+		<nd ref="72621361"/>
+		<nd ref="72630321"/>
+		<nd ref="72611765"/>
+		<nd ref="72642423"/>
+		<nd ref="72643387"/>
+		<nd ref="72646548"/>
+		<nd ref="72628063"/>
+		<nd ref="72617108"/>
+		<nd ref="72601370"/>
+		<nd ref="72602142"/>
+		<nd ref="72640771"/>
+		<nd ref="72605372"/>
+		<nd ref="72611103"/>
+		<nd ref="72621816"/>
+		<nd ref="72601474"/>
+		<nd ref="72603057"/>
+		<nd ref="72603467"/>
+		<nd ref="72634305"/>
+		<nd ref="72648101"/>
+		<nd ref="72632400"/>
+		<nd ref="8276974711"/>
+		<nd ref="8276974712"/>
+		<nd ref="8276974713"/>
+		<nd ref="72643557"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="180124"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094559"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9497443">
+		<nd ref="73034834"/>
+		<nd ref="73023001"/>
+		<nd ref="72985170"/>
+		<nd ref="72998771"/>
+		<nd ref="73034068"/>
+		<nd ref="73011241"/>
+		<nd ref="73028774"/>
+		<nd ref="73025615"/>
+		<nd ref="73029011"/>
+		<nd ref="73010613"/>
+		<nd ref="73028134"/>
+		<nd ref="73028264"/>
+		<nd ref="11056750698"/>
+		<nd ref="13615715882"/>
+		<nd ref="13615715881"/>
+		<nd ref="72994694"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="165193"/>
+		<tag k="maxspeed" v="15 mph"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092348"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="4.9"/>
+	</way>
+<way id="9534680">
+		<nd ref="73658713"/>
+		<nd ref="73662348"/>
+		<nd ref="73633533"/>
+		<nd ref="73610801"/>
+		<nd ref="73621415"/>
+		<nd ref="73637782"/>
+		<nd ref="73638920"/>
+		<nd ref="73648216"/>
+		<nd ref="8451931647"/>
+		<nd ref="73621028"/>
+		<nd ref="73617355"/>
+		<nd ref="73619462"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="133682"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092830"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9552937">
+		<nd ref="73858294"/>
+		<nd ref="73675291"/>
+		<nd ref="73828143"/>
+		<nd ref="73873486"/>
+		<nd ref="73839908"/>
+		<nd ref="73807081"/>
+		<nd ref="73678383"/>
+		<nd ref="73741642"/>
+		<nd ref="73755515"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="intolerable"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="144058"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101141"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="17186429">
+		<nd ref="178410353"/>
+		<nd ref="178410354"/>
+		<nd ref="9943965069"/>
+		<nd ref="178410355"/>
+		<nd ref="178410356"/>
+		<nd ref="9943965068"/>
+		<nd ref="7158884450"/>
+		<nd ref="7158884451"/>
+		<nd ref="9943965067"/>
+		<nd ref="178410358"/>
+		<tag k="highway" v="residential"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="247559296">
+		<nd ref="65583769"/>
+		<nd ref="65559137"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="120881"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102743"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="357570735">
+		<nd ref="3628020573"/>
+		<nd ref="3628020569"/>
+		<nd ref="3628020568"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Cemetery Road"/>
+	</way>
+<way id="390488028">
+		<nd ref="61684027"/>
+		<nd ref="3936346560"/>
+		<nd ref="61683417"/>
+		<nd ref="3936346561"/>
+		<nd ref="61681381"/>
+		<nd ref="61686671"/>
+		<nd ref="10771844097"/>
+		<nd ref="61683019"/>
+		<nd ref="10771844096"/>
+		<nd ref="10771844094"/>
+		<nd ref="61681770"/>
+		<nd ref="10771844095"/>
+		<nd ref="61685488"/>
+		<nd ref="61685700"/>
+		<nd ref="61686448"/>
+		<nd ref="61687186"/>
+		<nd ref="61681296"/>
+		<nd ref="61686200"/>
+		<nd ref="61685993"/>
+		<nd ref="61684178"/>
+		<nd ref="61686641"/>
+		<nd ref="61686139"/>
+		<nd ref="61681674"/>
+		<nd ref="61685001"/>
+		<nd ref="61683241"/>
+		<nd ref="61686867"/>
+		<nd ref="9822774658"/>
+		<nd ref="61685631"/>
+		<nd ref="61681276"/>
+		<nd ref="61688304"/>
+		<nd ref="61686981"/>
+		<nd ref="61685496"/>
+		<nd ref="61684530"/>
+		<nd ref="61681917"/>
+		<nd ref="61686115"/>
+		<nd ref="61685340"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="192127"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151818"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="495355538">
+		<nd ref="61354526"/>
+		<nd ref="13389548724"/>
+		<nd ref="4871222667"/>
+		<nd ref="4871222668"/>
+		<nd ref="4871222666"/>
+		<nd ref="61453059"/>
+		<nd ref="13389548711"/>
+		<nd ref="13389548714"/>
+		<nd ref="13389548712"/>
+		<nd ref="13389548715"/>
+		<nd ref="13389548713"/>
+		<nd ref="61453063"/>
+		<nd ref="13389548723"/>
+		<nd ref="13389548718"/>
+		<nd ref="13389548722"/>
+		<nd ref="13389548719"/>
+		<nd ref="13389548720"/>
+		<nd ref="13389548760"/>
+		<nd ref="13389548721"/>
+		<nd ref="13389548767"/>
+		<nd ref="13389548771"/>
+		<nd ref="13389548761"/>
+		<nd ref="13389548770"/>
+		<nd ref="13389548765"/>
+		<nd ref="13389548768"/>
+		<nd ref="13389548769"/>
+		<nd ref="13389548762"/>
+		<nd ref="61358326"/>
+		<nd ref="13389548766"/>
+		<nd ref="13389548772"/>
+		<nd ref="13389548763"/>
+		<nd ref="13389548773"/>
+		<nd ref="13389548774"/>
+		<nd ref="61358324"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="209034"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="1179912180">
+		<nd ref="67712484"/>
+		<nd ref="67660333"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="150363"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="1241494528">
+		<nd ref="67031021"/>
+		<nd ref="67011805"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="93"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+	</way>
+<way id="1311077405">
+		<nd ref="64632733"/>
+		<nd ref="64637308"/>
+		<nd ref="64632410"/>
+		<nd ref="64628708"/>
+		<nd ref="8382838774"/>
+		<nd ref="64631461"/>
+		<nd ref="64628786"/>
+		<nd ref="8382838775"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="track"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="144527"/>
+		<tag k="motor_vehicle" v="no"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090037"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="1464027654">
+		<nd ref="65561952"/>
+		<nd ref="65582991"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="199705"/>
+		<tag k="name" v="Cemetery Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+  </modify>
+</osmChange>

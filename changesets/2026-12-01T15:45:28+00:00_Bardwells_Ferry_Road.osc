@@ -1,0 +1,758 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8923631">
+		<nd ref="65364778"/>
+		<nd ref="65350916"/>
+		<nd ref="8320498974"/>
+		<nd ref="65298053"/>
+		<nd ref="65354037"/>
+		<nd ref="65322477"/>
+		<nd ref="65322030"/>
+		<nd ref="65373572"/>
+		<nd ref="65365284"/>
+		<nd ref="65325117"/>
+		<nd ref="65379640"/>
+		<nd ref="65355310"/>
+		<nd ref="65380127"/>
+		<nd ref="65348401"/>
+		<nd ref="65370794"/>
+		<nd ref="65354475"/>
+		<nd ref="65365852"/>
+		<nd ref="65353885"/>
+		<nd ref="65310524"/>
+		<nd ref="65378160"/>
+		<nd ref="65308212"/>
+		<nd ref="65365677"/>
+		<nd ref="65364002"/>
+		<nd ref="65361226"/>
+		<nd ref="65365239"/>
+		<nd ref="65320864"/>
+		<nd ref="65362079"/>
+		<nd ref="65323605"/>
+		<nd ref="65299866"/>
+		<nd ref="65320972"/>
+		<nd ref="65358678"/>
+		<nd ref="65295212"/>
+		<nd ref="65335113"/>
+		<nd ref="65348569"/>
+		<nd ref="65353994"/>
+		<nd ref="65368357"/>
+		<nd ref="65354273"/>
+		<nd ref="65368013"/>
+		<nd ref="65313384"/>
+		<nd ref="65349711"/>
+		<nd ref="65361420"/>
+		<nd ref="65340651"/>
+		<nd ref="65297569"/>
+		<nd ref="65352411"/>
+		<nd ref="65344304"/>
+		<nd ref="65302412"/>
+		<nd ref="65302550"/>
+		<nd ref="65318427"/>
+		<nd ref="65300212"/>
+		<nd ref="65325095"/>
+		<nd ref="65311326"/>
+		<nd ref="65373714"/>
+		<nd ref="65310083"/>
+		<nd ref="65359258"/>
+		<nd ref="65351480"/>
+		<nd ref="65325312"/>
+		<nd ref="65349576"/>
+		<nd ref="65375488"/>
+		<nd ref="65339617"/>
+		<nd ref="65295059"/>
+		<nd ref="65360735"/>
+		<nd ref="65366286"/>
+		<nd ref="65335850"/>
+		<nd ref="65313521"/>
+		<nd ref="65290152"/>
+		<nd ref="65348609"/>
+		<nd ref="65375916"/>
+		<nd ref="65299434"/>
+		<nd ref="65341172"/>
+		<nd ref="8321170508"/>
+		<nd ref="65302246"/>
+		<nd ref="65303361"/>
+		<nd ref="65324686"/>
+		<nd ref="7602556212"/>
+		<nd ref="65317655"/>
+		<nd ref="65336406"/>
+		<nd ref="65342260"/>
+		<nd ref="65310946"/>
+		<nd ref="65304817"/>
+		<nd ref="65362786"/>
+		<nd ref="65348238"/>
+		<nd ref="65373217"/>
+		<nd ref="9055701466"/>
+		<nd ref="65335366"/>
+		<nd ref="65323308"/>
+		<nd ref="65355087"/>
+		<nd ref="65371053"/>
+		<nd ref="65334325"/>
+		<nd ref="65367092"/>
+		<nd ref="65374717"/>
+		<nd ref="65359444"/>
+		<nd ref="65371701"/>
+		<nd ref="65307857"/>
+		<nd ref="65354789"/>
+		<nd ref="65344401"/>
+		<nd ref="65292320"/>
+		<nd ref="65320582"/>
+		<nd ref="65330793"/>
+		<nd ref="65376046"/>
+		<nd ref="65292371"/>
+		<nd ref="65297016"/>
+		<nd ref="65351158"/>
+		<nd ref="65319330"/>
+		<nd ref="65358688"/>
+		<nd ref="65342072"/>
+		<nd ref="65374481"/>
+		<nd ref="65299971"/>
+		<nd ref="65320392"/>
+		<nd ref="65349617"/>
+		<nd ref="65347098"/>
+		<nd ref="65322545"/>
+		<nd ref="65321766"/>
+		<nd ref="65307573"/>
+		<nd ref="65345351"/>
+		<nd ref="65332609"/>
+		<nd ref="65344806"/>
+		<nd ref="65291217"/>
+		<nd ref="65348312"/>
+		<nd ref="65326754"/>
+		<nd ref="9088037415"/>
+		<nd ref="65300552"/>
+		<nd ref="9057856343"/>
+		<nd ref="65376937"/>
+		<nd ref="65363592"/>
+		<nd ref="65357187"/>
+		<nd ref="65319729"/>
+		<nd ref="65371032"/>
+		<nd ref="65367501"/>
+		<nd ref="65367553"/>
+		<nd ref="65362561"/>
+		<nd ref="65359586"/>
+		<nd ref="65366834"/>
+		<nd ref="65376844"/>
+		<nd ref="65299576"/>
+		<nd ref="65321959"/>
+		<nd ref="65365188"/>
+		<nd ref="65378607"/>
+		<nd ref="65363904"/>
+		<nd ref="65315376"/>
+		<nd ref="65374561"/>
+		<nd ref="65340992"/>
+		<nd ref="65340334"/>
+		<nd ref="65307181"/>
+		<nd ref="65345389"/>
+		<nd ref="65364653"/>
+		<nd ref="65303343"/>
+		<nd ref="65338346"/>
+		<nd ref="65371409"/>
+		<nd ref="65342748"/>
+		<nd ref="65352278"/>
+		<nd ref="65294582"/>
+		<nd ref="9051080580"/>
+		<nd ref="65346899"/>
+		<nd ref="8320922765"/>
+		<nd ref="65331161"/>
+		<nd ref="65293539"/>
+		<nd ref="65321859"/>
+		<nd ref="65324617"/>
+		<nd ref="65361715"/>
+		<nd ref="65327747"/>
+		<nd ref="65321245"/>
+		<nd ref="65371233"/>
+		<nd ref="8320922754"/>
+		<nd ref="65352006"/>
+		<nd ref="65330093"/>
+		<nd ref="8320922764"/>
+		<nd ref="65333845"/>
+		<nd ref="65356031"/>
+		<nd ref="65366547"/>
+		<nd ref="65365470"/>
+		<nd ref="65367883"/>
+		<nd ref="65340018"/>
+		<nd ref="9051080577"/>
+		<nd ref="9051080572"/>
+		<nd ref="65374671"/>
+		<nd ref="65296867"/>
+		<nd ref="65364942"/>
+		<nd ref="65363742"/>
+		<nd ref="65319017"/>
+		<nd ref="65372489"/>
+		<nd ref="65296011"/>
+		<nd ref="65294448"/>
+		<nd ref="65298346"/>
+		<nd ref="65352108"/>
+		<nd ref="65347640"/>
+		<nd ref="65362849"/>
+		<nd ref="65307924"/>
+		<nd ref="9085480052"/>
+		<nd ref="65342302"/>
+		<nd ref="9085480061"/>
+		<nd ref="65306353"/>
+		<nd ref="65370447"/>
+		<nd ref="65345890"/>
+		<nd ref="65363331"/>
+		<nd ref="65360016"/>
+		<nd ref="65295929"/>
+		<nd ref="65374447"/>
+		<nd ref="65321886"/>
+		<nd ref="65332679"/>
+		<nd ref="65331384"/>
+		<nd ref="65362210"/>
+		<nd ref="65357190"/>
+		<nd ref="65326135"/>
+		<nd ref="65314263"/>
+		<nd ref="65304848"/>
+		<nd ref="65359978"/>
+		<nd ref="65376866"/>
+		<nd ref="65321817"/>
+		<nd ref="65378933"/>
+		<nd ref="65361555"/>
+		<nd ref="65351288"/>
+		<nd ref="65380543"/>
+		<nd ref="65290662"/>
+		<nd ref="65305855"/>
+		<nd ref="65376130"/>
+		<nd ref="65350381"/>
+		<nd ref="8321055883"/>
+		<nd ref="65366075"/>
+		<nd ref="65380025"/>
+		<nd ref="65342421"/>
+		<nd ref="65363922"/>
+		<nd ref="65375029"/>
+		<nd ref="65335993"/>
+		<nd ref="65368897"/>
+		<nd ref="65349341"/>
+		<nd ref="65360775"/>
+		<nd ref="65374312"/>
+		<nd ref="65376524"/>
+		<nd ref="65317225"/>
+		<nd ref="65310911"/>
+		<nd ref="65373241"/>
+		<nd ref="65373092"/>
+		<nd ref="65348039"/>
+		<nd ref="65377775"/>
+		<nd ref="65302112"/>
+		<nd ref="65316057"/>
+		<nd ref="65322279"/>
+		<nd ref="9397410013"/>
+		<nd ref="65365823"/>
+		<nd ref="65307030"/>
+		<nd ref="65307071"/>
+		<nd ref="65343308"/>
+		<nd ref="65368957"/>
+		<nd ref="65378829"/>
+		<nd ref="65369892"/>
+		<nd ref="65366234"/>
+		<nd ref="65368432"/>
+		<nd ref="65311736"/>
+		<nd ref="65353726"/>
+		<nd ref="65344797"/>
+		<nd ref="65371420"/>
+		<nd ref="65360741"/>
+		<nd ref="65371410"/>
+		<nd ref="65362107"/>
+		<nd ref="65353060"/>
+		<nd ref="65370400"/>
+		<nd ref="65309546"/>
+		<nd ref="65380153"/>
+		<nd ref="65332894"/>
+		<nd ref="65367957"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175731"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102519"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="9643692">
+		<nd ref="65367957"/>
+		<nd ref="75298924"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="bridge:name" v="Bardswell's Ferry Bridge"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="heritage" v="2"/>
+		<tag k="heritage:operator" v="nrhp"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="historic" v="yes"/>
+		<tag k="lanes" v="1"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="maxheight" v="12'0&quot;"/>
+		<tag k="maxweight" v="20000 lbs"/>
+		<tag k="motor_vehicle" v="no"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="ref:nrhp" v="00000076"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="start_date" v="1882"/>
+		<tag k="surface" v="wood"/>
+		<tag k="width" v="15.2"/>
+		<tag k="wikidata" v="Q4860234"/>
+	</way>
+<way id="9643694">
+		<nd ref="75318495"/>
+		<nd ref="75288254"/>
+		<nd ref="75303352"/>
+		<nd ref="75293526"/>
+		<nd ref="75295555"/>
+		<nd ref="75287423"/>
+		<nd ref="75287297"/>
+		<nd ref="75297175"/>
+		<nd ref="75287547"/>
+		<nd ref="75292437"/>
+		<nd ref="75309812"/>
+		<nd ref="75305993"/>
+		<nd ref="75307966"/>
+		<nd ref="75284098"/>
+		<nd ref="75323702"/>
+		<nd ref="75316848"/>
+		<nd ref="75331092"/>
+		<nd ref="75303856"/>
+		<nd ref="75291295"/>
+		<nd ref="75313091"/>
+		<nd ref="75307228"/>
+		<nd ref="75314058"/>
+		<nd ref="75313510"/>
+		<nd ref="75306894"/>
+		<nd ref="75332832"/>
+		<nd ref="9055264966"/>
+		<nd ref="75303712"/>
+		<nd ref="75316146"/>
+		<nd ref="75314472"/>
+		<nd ref="75308600"/>
+		<nd ref="75301817"/>
+		<nd ref="75332457"/>
+		<nd ref="75319671"/>
+		<nd ref="75311415"/>
+		<nd ref="75287410"/>
+		<nd ref="75298869"/>
+		<nd ref="75322043"/>
+		<nd ref="75306853"/>
+		<nd ref="75297044"/>
+		<nd ref="75301001"/>
+		<nd ref="75281183"/>
+		<nd ref="75295450"/>
+		<nd ref="75290912"/>
+		<nd ref="75327864"/>
+		<nd ref="75289919"/>
+		<nd ref="75307149"/>
+		<nd ref="75285267"/>
+		<nd ref="75333839"/>
+		<nd ref="75292003"/>
+		<nd ref="75307200"/>
+		<nd ref="75323602"/>
+		<nd ref="75280092"/>
+		<nd ref="75328454"/>
+		<nd ref="75290104"/>
+		<nd ref="75320301"/>
+		<nd ref="75282207"/>
+		<nd ref="13290255965"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9643721">
+		<nd ref="75281429"/>
+		<nd ref="75328570"/>
+		<nd ref="75298345"/>
+		<nd ref="75301356"/>
+		<nd ref="75291940"/>
+		<nd ref="75284394"/>
+		<nd ref="75291835"/>
+		<nd ref="75307384"/>
+		<nd ref="75303811"/>
+		<nd ref="75326114"/>
+		<nd ref="75281801"/>
+		<nd ref="75313292"/>
+		<nd ref="75300338"/>
+		<nd ref="75288868"/>
+		<nd ref="75325267"/>
+		<nd ref="75325082"/>
+		<nd ref="75284146"/>
+		<nd ref="75325113"/>
+		<nd ref="75311764"/>
+		<nd ref="75309161"/>
+		<nd ref="75307177"/>
+		<nd ref="75333884"/>
+		<nd ref="75318887"/>
+		<nd ref="75309595"/>
+		<nd ref="75287881"/>
+		<nd ref="75288108"/>
+		<nd ref="75329236"/>
+		<nd ref="75302730"/>
+		<nd ref="75319839"/>
+		<nd ref="75323813"/>
+		<nd ref="75317468"/>
+		<nd ref="75311907"/>
+		<nd ref="75301573"/>
+		<nd ref="75328739"/>
+		<nd ref="75305150"/>
+		<nd ref="75323930"/>
+		<nd ref="75301162"/>
+		<nd ref="75282160"/>
+		<nd ref="75292346"/>
+		<nd ref="75299886"/>
+		<nd ref="75299707"/>
+		<nd ref="75283486"/>
+		<nd ref="75329472"/>
+		<nd ref="75295365"/>
+		<nd ref="75321055"/>
+		<nd ref="75315931"/>
+		<nd ref="8320917401"/>
+		<nd ref="75302160"/>
+		<nd ref="75301331"/>
+		<nd ref="75313575"/>
+		<nd ref="75325022"/>
+		<nd ref="75318495"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9643784">
+		<nd ref="75318806"/>
+		<nd ref="75287961"/>
+		<nd ref="75304468"/>
+		<nd ref="75309110"/>
+		<nd ref="75312272"/>
+		<nd ref="75282486"/>
+		<nd ref="75330891"/>
+		<nd ref="75312785"/>
+		<nd ref="75296778"/>
+		<nd ref="75306673"/>
+		<nd ref="75292266"/>
+		<nd ref="75320852"/>
+		<nd ref="75288517"/>
+		<nd ref="75279386"/>
+		<nd ref="75296382"/>
+		<nd ref="75327772"/>
+		<nd ref="75306865"/>
+		<nd ref="75299220"/>
+		<nd ref="75323935"/>
+		<nd ref="75322407"/>
+		<nd ref="75285590"/>
+		<nd ref="75309990"/>
+		<nd ref="75309657"/>
+		<nd ref="75306710"/>
+		<nd ref="75284140"/>
+		<nd ref="75309106"/>
+		<nd ref="75287786"/>
+		<nd ref="75310822"/>
+		<nd ref="75306948"/>
+		<nd ref="75334622"/>
+		<nd ref="75281700"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="248723402">
+		<nd ref="75320613"/>
+		<nd ref="75333417"/>
+		<nd ref="75301858"/>
+		<nd ref="75333520"/>
+		<nd ref="75333413"/>
+		<nd ref="75304629"/>
+		<nd ref="75326832"/>
+		<nd ref="75330748"/>
+		<nd ref="75307889"/>
+		<nd ref="75301902"/>
+		<nd ref="75289080"/>
+		<nd ref="75311653"/>
+		<nd ref="75325355"/>
+		<nd ref="75304114"/>
+		<nd ref="75287705"/>
+		<nd ref="75280301"/>
+		<nd ref="75331539"/>
+		<nd ref="75321030"/>
+		<nd ref="75298951"/>
+		<nd ref="75297181"/>
+		<nd ref="75299638"/>
+		<nd ref="75298696"/>
+		<nd ref="75282454"/>
+		<nd ref="75311720"/>
+		<nd ref="75314538"/>
+		<nd ref="75292568"/>
+		<nd ref="75326695"/>
+		<nd ref="75324994"/>
+		<nd ref="75305816"/>
+		<nd ref="75288737"/>
+		<nd ref="75302937"/>
+		<nd ref="75324494"/>
+		<nd ref="75282764"/>
+		<nd ref="75285698"/>
+		<nd ref="75332654"/>
+		<nd ref="75290499"/>
+		<nd ref="75299817"/>
+		<nd ref="75301394"/>
+		<nd ref="75299030"/>
+		<nd ref="75296326"/>
+		<nd ref="75301619"/>
+		<nd ref="75288820"/>
+		<nd ref="75290571"/>
+		<nd ref="75313549"/>
+		<nd ref="75310050"/>
+		<nd ref="75282262"/>
+		<nd ref="75324540"/>
+		<nd ref="75318573"/>
+		<nd ref="75326243"/>
+		<nd ref="75286648"/>
+		<nd ref="75308042"/>
+		<nd ref="75334390"/>
+		<nd ref="75315592"/>
+		<nd ref="75309003"/>
+		<nd ref="9085643851"/>
+		<nd ref="75281429"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="859134520">
+		<nd ref="75286053"/>
+		<nd ref="9055434171"/>
+		<nd ref="75303554"/>
+		<nd ref="75320157"/>
+		<nd ref="75305475"/>
+		<nd ref="75301879"/>
+		<nd ref="75300791"/>
+		<nd ref="75310238"/>
+		<nd ref="75316160"/>
+		<nd ref="75330816"/>
+		<nd ref="75310661"/>
+		<nd ref="75332472"/>
+		<nd ref="75296410"/>
+		<nd ref="9052210498"/>
+		<nd ref="75317946"/>
+		<nd ref="75303932"/>
+		<nd ref="75316031"/>
+		<nd ref="75305672"/>
+		<nd ref="75307944"/>
+		<nd ref="75286184"/>
+		<nd ref="75320725"/>
+		<nd ref="75308779"/>
+		<nd ref="75330707"/>
+		<nd ref="75285396"/>
+		<nd ref="75288831"/>
+		<nd ref="75302265"/>
+		<nd ref="75292993"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="859134521">
+		<nd ref="75281700"/>
+		<nd ref="75286053"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="859134522">
+		<nd ref="75295837"/>
+		<nd ref="75318806"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="859134523">
+		<nd ref="75322938"/>
+		<nd ref="75328783"/>
+		<nd ref="75330287"/>
+		<nd ref="75330079"/>
+		<nd ref="75330457"/>
+		<nd ref="75328028"/>
+		<nd ref="75312643"/>
+		<nd ref="75323482"/>
+		<nd ref="75309313"/>
+		<nd ref="75285010"/>
+		<nd ref="75301972"/>
+		<nd ref="75326882"/>
+		<nd ref="75308809"/>
+		<nd ref="75289933"/>
+		<nd ref="75311638"/>
+		<nd ref="75293049"/>
+		<nd ref="75321089"/>
+		<nd ref="75293077"/>
+		<nd ref="75290066"/>
+		<nd ref="75297578"/>
+		<nd ref="75322357"/>
+		<nd ref="75290901"/>
+		<nd ref="75327552"/>
+		<nd ref="75284009"/>
+		<nd ref="75326194"/>
+		<nd ref="75297441"/>
+		<nd ref="75289185"/>
+		<nd ref="75308225"/>
+		<nd ref="75287368"/>
+		<nd ref="75309901"/>
+		<nd ref="75305083"/>
+		<nd ref="75296948"/>
+		<nd ref="75287428"/>
+		<nd ref="75300389"/>
+		<nd ref="75313255"/>
+		<nd ref="75312444"/>
+		<nd ref="75316832"/>
+		<nd ref="75306049"/>
+		<nd ref="75286032"/>
+		<nd ref="75284553"/>
+		<nd ref="75299772"/>
+		<nd ref="75309052"/>
+		<nd ref="75328074"/>
+		<nd ref="75309730"/>
+		<nd ref="75304546"/>
+		<nd ref="75321546"/>
+		<nd ref="75317952"/>
+		<nd ref="75305137"/>
+		<nd ref="75333793"/>
+		<nd ref="75316616"/>
+		<nd ref="75304212"/>
+		<nd ref="75289497"/>
+		<nd ref="75328657"/>
+		<nd ref="75310539"/>
+		<nd ref="75318966"/>
+		<nd ref="75296868"/>
+		<nd ref="75295837"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1336916677">
+		<nd ref="75298924"/>
+		<nd ref="2554702147"/>
+		<nd ref="75320696"/>
+		<nd ref="75300199"/>
+		<nd ref="75309821"/>
+		<nd ref="75322982"/>
+		<nd ref="75312794"/>
+		<nd ref="75284604"/>
+		<nd ref="75310444"/>
+		<nd ref="75306679"/>
+		<nd ref="2554702162"/>
+		<nd ref="2554702163"/>
+		<nd ref="75317506"/>
+		<nd ref="2554702165"/>
+		<nd ref="75309023"/>
+		<nd ref="75313653"/>
+		<nd ref="75295029"/>
+		<nd ref="75304036"/>
+		<nd ref="2554702169"/>
+		<nd ref="75309674"/>
+		<nd ref="2554702167"/>
+		<nd ref="75287261"/>
+		<nd ref="75315014"/>
+		<nd ref="75294715"/>
+		<nd ref="75288909"/>
+		<nd ref="75328733"/>
+		<nd ref="75323520"/>
+		<nd ref="75315824"/>
+		<nd ref="75308909"/>
+		<nd ref="75302439"/>
+		<nd ref="75314431"/>
+		<nd ref="75285718"/>
+		<nd ref="75295177"/>
+		<nd ref="75325502"/>
+		<nd ref="75327151"/>
+		<nd ref="75313593"/>
+		<nd ref="75284106"/>
+		<nd ref="75307190"/>
+		<nd ref="75334407"/>
+		<nd ref="75312847"/>
+		<nd ref="75306430"/>
+		<nd ref="75296041"/>
+		<nd ref="75294254"/>
+		<nd ref="75320613"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1448553926">
+		<nd ref="13290255964"/>
+		<nd ref="75296119"/>
+		<nd ref="75301130"/>
+		<nd ref="75294368"/>
+		<nd ref="75319593"/>
+		<nd ref="75298451"/>
+		<nd ref="75322938"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1448553927">
+		<nd ref="13290255965"/>
+		<nd ref="13290255964"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="193531"/>
+		<tag k="name" v="Bardwells Ferry Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093208"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>
