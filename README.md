@@ -24,3 +24,15 @@ Run that container so that it's ready to serve traffic with
 It will typically take a while to start. Check its status with
 
     curl http://localhost:8082/ors/v2/health
+
+## Troubleshooting
+
+If the build is failing, and you're unsure what's causing it, try running each stage separately.
+
+- `docker build --target data-builder -t ors-data .`
+- `docker build --target graph-builder -t ors-graphs .`
+- `docker build --target runtime -t ors .`
+
+If there is a problem with changesets being applied, try regenerating them using the following in the `scripts` directory
+
+- `bash generate_changeset.sh -f "filters.txt"`
