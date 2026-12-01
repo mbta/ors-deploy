@@ -1,0 +1,582 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="9342954">
+		<nd ref="70563773"/>
+		<nd ref="5891575991"/>
+		<nd ref="70593504"/>
+		<nd ref="70574600"/>
+		<nd ref="10133926345"/>
+		<nd ref="70583061"/>
+		<nd ref="70568381"/>
+		<nd ref="10133926346"/>
+		<nd ref="70577898"/>
+		<nd ref="70586882"/>
+		<nd ref="10133926347"/>
+		<nd ref="1619742446"/>
+		<nd ref="5891575990"/>
+		<nd ref="70579491"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9342969">
+		<nd ref="70590006"/>
+		<nd ref="10134061041"/>
+		<nd ref="5891575276"/>
+		<nd ref="5891575275"/>
+		<nd ref="10134061040"/>
+		<nd ref="70587465"/>
+		<nd ref="10134061048"/>
+		<nd ref="5891575274"/>
+		<nd ref="70574579"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9343241">
+		<nd ref="70580177"/>
+		<nd ref="10134061006"/>
+		<nd ref="10134061005"/>
+		<nd ref="1477406654"/>
+		<nd ref="10134061004"/>
+		<nd ref="1477406650"/>
+		<nd ref="1477406651"/>
+		<nd ref="70570964"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9343512">
+		<nd ref="70553692"/>
+		<nd ref="10134480904"/>
+		<nd ref="10134480879"/>
+		<nd ref="1765364281"/>
+		<nd ref="70578411"/>
+		<nd ref="70590691"/>
+		<nd ref="5552798686"/>
+		<nd ref="1765364279"/>
+		<nd ref="70593585"/>
+		<nd ref="70562755"/>
+		<nd ref="70574111"/>
+		<nd ref="70556420"/>
+		<nd ref="1765364278"/>
+		<nd ref="10134481618"/>
+		<nd ref="13198148686"/>
+		<nd ref="70578902"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9343538">
+		<nd ref="70574579"/>
+		<nd ref="10134061064"/>
+		<nd ref="10134061063"/>
+		<nd ref="70583238"/>
+		<nd ref="10134061062"/>
+		<nd ref="70585897"/>
+		<nd ref="10134061061"/>
+		<nd ref="10134061060"/>
+		<nd ref="70565038"/>
+		<nd ref="10134061059"/>
+		<nd ref="70560520"/>
+		<nd ref="10134061058"/>
+		<nd ref="10134060840"/>
+		<nd ref="10134060839"/>
+		<nd ref="70575884"/>
+		<nd ref="10134060838"/>
+		<nd ref="10134060837"/>
+		<nd ref="70555078"/>
+		<nd ref="10134060836"/>
+		<nd ref="10134060835"/>
+		<nd ref="70568664"/>
+		<nd ref="10134060834"/>
+		<nd ref="70562840"/>
+		<nd ref="10134060833"/>
+		<nd ref="10134060832"/>
+		<nd ref="70592857"/>
+		<nd ref="10134060831"/>
+		<nd ref="70573898"/>
+		<nd ref="10134060830"/>
+		<nd ref="70574339"/>
+		<nd ref="1765364079"/>
+		<nd ref="70583571"/>
+		<nd ref="1765364080"/>
+		<nd ref="70561369"/>
+		<nd ref="1765364081"/>
+		<nd ref="70576341"/>
+		<nd ref="1765364083"/>
+		<nd ref="70553747"/>
+		<nd ref="1765364084"/>
+		<nd ref="70579804"/>
+		<nd ref="10134060934"/>
+		<nd ref="1765364087"/>
+		<nd ref="10134060931"/>
+		<nd ref="70570460"/>
+		<nd ref="1765364090"/>
+		<nd ref="10134060930"/>
+		<nd ref="70565073"/>
+		<nd ref="1765364106"/>
+		<nd ref="70580584"/>
+		<nd ref="1765364113"/>
+		<nd ref="10134060928"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="59013041">
+		<nd ref="70590006"/>
+		<nd ref="70562695"/>
+		<nd ref="10134061043"/>
+		<nd ref="5891575277"/>
+		<nd ref="10134061042"/>
+		<nd ref="10134061044"/>
+		<nd ref="1477406668"/>
+		<nd ref="5891575278"/>
+		<nd ref="70572619"/>
+		<nd ref="5891575279"/>
+		<nd ref="1477406661"/>
+		<nd ref="5891575280"/>
+		<nd ref="70556146"/>
+		<nd ref="5891575281"/>
+		<nd ref="5891575282"/>
+		<nd ref="5891575283"/>
+		<nd ref="70578451"/>
+		<nd ref="5891575284"/>
+		<nd ref="5891575985"/>
+		<nd ref="70579879"/>
+		<nd ref="5891575986"/>
+		<nd ref="70568501"/>
+		<nd ref="70575379"/>
+		<nd ref="70568016"/>
+		<nd ref="832284923"/>
+		<nd ref="832285238"/>
+		<nd ref="832284925"/>
+		<nd ref="4163395192"/>
+		<nd ref="70591074"/>
+		<nd ref="5891575987"/>
+		<nd ref="10134482025"/>
+		<nd ref="70589729"/>
+		<nd ref="5891575988"/>
+		<nd ref="70553857"/>
+		<nd ref="70580735"/>
+		<nd ref="5891575989"/>
+		<nd ref="70582515"/>
+		<nd ref="70585031"/>
+		<nd ref="70572461"/>
+		<nd ref="70560240"/>
+		<nd ref="10134482026"/>
+		<nd ref="70579491"/>
+		<nd ref="12797209269"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="no"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="59013042">
+		<nd ref="70574579"/>
+		<nd ref="10134061012"/>
+		<nd ref="10134061010"/>
+		<nd ref="10134061009"/>
+		<nd ref="10134061011"/>
+		<nd ref="70579710"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="59013043">
+		<nd ref="70556995"/>
+		<nd ref="10134481625"/>
+		<nd ref="70587569"/>
+		<nd ref="10134481624"/>
+		<nd ref="1765364269"/>
+		<nd ref="1765364266"/>
+		<nd ref="70591891"/>
+		<nd ref="1765364260"/>
+		<nd ref="1765364259"/>
+		<nd ref="70552942"/>
+		<nd ref="70559797"/>
+		<nd ref="1765364249"/>
+		<nd ref="70558584"/>
+		<nd ref="1765364218"/>
+		<nd ref="70590476"/>
+		<nd ref="1765364200"/>
+		<nd ref="70582816"/>
+		<nd ref="1765364186"/>
+		<nd ref="70589366"/>
+		<nd ref="1765364171"/>
+		<nd ref="10134060924"/>
+		<nd ref="70580084"/>
+		<nd ref="1765364160"/>
+		<nd ref="70584191"/>
+		<nd ref="1765364151"/>
+		<nd ref="1765364149"/>
+		<nd ref="70592793"/>
+		<nd ref="1765364129"/>
+		<nd ref="70563566"/>
+		<nd ref="1765364115"/>
+		<nd ref="70554859"/>
+		<nd ref="1765364108"/>
+		<nd ref="10134060828"/>
+		<nd ref="70563707"/>
+		<nd ref="1765364094"/>
+		<nd ref="1765364091"/>
+		<nd ref="70584561"/>
+		<nd ref="1765364088"/>
+		<nd ref="10134060933"/>
+		<nd ref="70587505"/>
+		<nd ref="1765364086"/>
+		<nd ref="10134060932"/>
+		<nd ref="1765364085"/>
+		<nd ref="70559865"/>
+		<nd ref="1765364082"/>
+		<nd ref="10134060935"/>
+		<nd ref="70586574"/>
+		<nd ref="10134060936"/>
+		<nd ref="70558977"/>
+		<nd ref="10134060937"/>
+		<nd ref="70554188"/>
+		<nd ref="70577128"/>
+		<nd ref="10134060938"/>
+		<nd ref="70582781"/>
+		<nd ref="10134060939"/>
+		<nd ref="70563509"/>
+		<nd ref="10134060940"/>
+		<nd ref="70578868"/>
+		<nd ref="10134060941"/>
+		<nd ref="70583944"/>
+		<nd ref="10134060942"/>
+		<nd ref="70591175"/>
+		<nd ref="70580036"/>
+		<nd ref="10134060943"/>
+		<nd ref="70563545"/>
+		<nd ref="10134060944"/>
+		<nd ref="70595275"/>
+		<nd ref="10134061057"/>
+		<nd ref="10134061056"/>
+		<nd ref="70557230"/>
+		<nd ref="10134061055"/>
+		<nd ref="10134061054"/>
+		<nd ref="10134061053"/>
+		<nd ref="70595171"/>
+		<nd ref="10134061052"/>
+		<nd ref="10134061051"/>
+		<nd ref="70561508"/>
+		<nd ref="10134061050"/>
+		<nd ref="70579710"/>
+		<nd ref="10134061013"/>
+		<nd ref="10134061049"/>
+		<nd ref="10134061008"/>
+		<nd ref="70580177"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="69706457">
+		<nd ref="70570964"/>
+		<nd ref="5891575273"/>
+		<nd ref="5891575272"/>
+		<nd ref="70591962"/>
+		<nd ref="1477406664"/>
+		<nd ref="10134061033"/>
+		<nd ref="10134061034"/>
+		<nd ref="10134061035"/>
+		<nd ref="70590006"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="81002959">
+		<nd ref="70562346"/>
+		<nd ref="10134060889"/>
+		<nd ref="1765364254"/>
+		<nd ref="10134060890"/>
+		<nd ref="70569897"/>
+		<nd ref="1765364258"/>
+		<nd ref="70584585"/>
+		<nd ref="10134060888"/>
+		<nd ref="10134060887"/>
+		<nd ref="1765364267"/>
+		<nd ref="70553526"/>
+		<nd ref="1765364270"/>
+		<nd ref="1765364271"/>
+		<nd ref="70586276"/>
+		<nd ref="1765364273"/>
+		<nd ref="10134481626"/>
+		<nd ref="10134481614"/>
+		<nd ref="5552798689"/>
+		<nd ref="10134481612"/>
+		<nd ref="10134481611"/>
+		<nd ref="10134481610"/>
+		<nd ref="10134481608"/>
+		<nd ref="10134481609"/>
+		<nd ref="70578902"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway" v="lane"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="81002962">
+		<nd ref="944342324"/>
+		<nd ref="70560418"/>
+		<nd ref="1765364140"/>
+		<nd ref="1765364147"/>
+		<nd ref="70564870"/>
+		<nd ref="1765364159"/>
+		<nd ref="70566569"/>
+		<nd ref="10134060927"/>
+		<nd ref="10134060926"/>
+		<nd ref="1765364172"/>
+		<nd ref="10134060925"/>
+		<nd ref="70595204"/>
+		<nd ref="1765364189"/>
+		<nd ref="70568059"/>
+		<nd ref="1765364208"/>
+		<nd ref="1765364216"/>
+		<nd ref="10134060897"/>
+		<nd ref="70570014"/>
+		<nd ref="1765364229"/>
+		<nd ref="1765364240"/>
+		<nd ref="10134060896"/>
+		<nd ref="70562346"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="627079905">
+		<nd ref="61340269"/>
+		<nd ref="61340266"/>
+		<nd ref="8642975533"/>
+		<nd ref="8642975534"/>
+		<nd ref="61340277"/>
+		<nd ref="8642975535"/>
+		<nd ref="61340275"/>
+		<nd ref="8642975536"/>
+		<nd ref="12981555602"/>
+		<nd ref="12981555603"/>
+		<nd ref="12981555604"/>
+		<nd ref="12981555605"/>
+		<nd ref="12981555606"/>
+		<nd ref="12981555607"/>
+		<nd ref="12981555608"/>
+		<nd ref="12981555614"/>
+		<nd ref="12981555609"/>
+		<nd ref="12981555615"/>
+		<nd ref="12981555613"/>
+		<nd ref="12981555610"/>
+		<nd ref="12981555612"/>
+		<nd ref="12981555611"/>
+		<nd ref="12981568564"/>
+		<nd ref="12981568565"/>
+		<nd ref="12981568566"/>
+		<nd ref="12981568568"/>
+		<tag k="alt_name" v="Pond Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="foot" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="massgis:ref" v="0 N411"/>
+		<tag k="massgis:way_id" v="211114"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="665209991">
+		<nd ref="67482751"/>
+		<nd ref="67491535"/>
+		<nd ref="67488064"/>
+		<nd ref="67484300"/>
+		<nd ref="67476317"/>
+		<nd ref="67488635"/>
+		<nd ref="6226234080"/>
+		<nd ref="6226234487"/>
+		<nd ref="67485971"/>
+		<nd ref="6226234486"/>
+		<nd ref="6226234081"/>
+		<nd ref="67489344"/>
+		<nd ref="6226234082"/>
+		<nd ref="67495687"/>
+		<nd ref="6226234083"/>
+		<nd ref="67493652"/>
+		<nd ref="6226234084"/>
+		<nd ref="6605068104"/>
+		<nd ref="67489940"/>
+		<nd ref="6226234485"/>
+		<nd ref="67478955"/>
+		<nd ref="67490414"/>
+		<nd ref="67475965"/>
+		<nd ref="6226234079"/>
+		<nd ref="67493656"/>
+		<nd ref="6226234078"/>
+		<nd ref="67492072"/>
+		<nd ref="6226234071"/>
+		<nd ref="67493940"/>
+		<nd ref="6226234072"/>
+		<nd ref="67486613"/>
+		<nd ref="6226234074"/>
+		<nd ref="6226234073"/>
+		<nd ref="7831647525"/>
+		<nd ref="67479894"/>
+		<nd ref="8337090230"/>
+		<nd ref="8437509312"/>
+		<nd ref="67491080"/>
+		<nd ref="67480791"/>
+		<nd ref="6226234075"/>
+		<nd ref="67493423"/>
+		<nd ref="67485256"/>
+		<nd ref="67494549"/>
+		<nd ref="67485285"/>
+		<nd ref="6226234077"/>
+		<nd ref="67489685"/>
+		<nd ref="6225565335"/>
+		<nd ref="9951838219"/>
+		<nd ref="6225565336"/>
+		<nd ref="67479317"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151431"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100931"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1107574077">
+		<nd ref="10134060928"/>
+		<nd ref="70567536"/>
+		<nd ref="944342324"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1107614444">
+		<nd ref="70578902"/>
+		<nd ref="1765364276"/>
+		<nd ref="1765364275"/>
+		<nd ref="1765364274"/>
+		<nd ref="14121037821"/>
+		<nd ref="70556995"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1382221523">
+		<nd ref="12797209269"/>
+		<nd ref="833657739"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="lit" v="no"/>
+		<tag k="massgis:way_id" v="138058"/>
+		<tag k="name" v="Pond Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="left|none"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>
