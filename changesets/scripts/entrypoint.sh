@@ -66,7 +66,7 @@ if [[ -z "$search_value" && -z "$config" ]]; then
   exit 1
 fi
 
-if [[ -z "$config" ]]; then
+if [[ -z "$config" && -z "$search_key" ]]; then
   echo "Search config not found. Please provide in the format of -f \"<config file>\" or lookup by key and value"
   exit 1
 fi

@@ -102,6 +102,7 @@ name=Park\ Street OR
 name=Pine\ Nook\ Road OR
 name=Pine\ Street OR
 name=Pine\ Tops\ Road OR
+name=Pond\ Street OR
 name=Porter\ Street OR
 name=Prospect\ Street OR
 name=Prospect\ Street\ Extension OR
