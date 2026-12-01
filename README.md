@@ -36,3 +36,8 @@ If the build is failing, and you're unsure what's causing it, try running each s
 If there is a problem with changesets being applied, try regenerating them using the following in the `scripts` directory
 
 - `bash generate_changeset.sh -f "filters.txt"`
+
+If it would be helpful to actually look up height or hgv restrictions, or would like to see all properties by way id, use https://overpass-turbo.eu/
+
+Zoom in on the area of interest and use the "Wizard" to generate with simple filters like `hgv=no` or `name=Devine Road` or `massgis:way_id=208556`.
+
