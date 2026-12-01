@@ -1,0 +1,1430 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8604746">
+		<nd ref="10253623740"/>
+		<nd ref="10253623736"/>
+		<nd ref="14319647519"/>
+		<nd ref="14319647520"/>
+		<nd ref="14319647521"/>
+		<nd ref="14319647518"/>
+		<nd ref="14319647522"/>
+		<nd ref="10253623735"/>
+		<nd ref="14319647517"/>
+		<nd ref="14319647525"/>
+		<nd ref="61171505"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193222"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008141127"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8614585">
+		<nd ref="61321308"/>
+		<nd ref="6594977061"/>
+		<nd ref="6594977060"/>
+		<nd ref="6594977062"/>
+		<nd ref="4258949895"/>
+		<nd ref="6594977064"/>
+		<nd ref="5035889430"/>
+		<nd ref="6594977063"/>
+		<nd ref="4258949896"/>
+		<nd ref="6594977065"/>
+		<nd ref="7884019466"/>
+		<nd ref="61327087"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="8615975">
+		<nd ref="14319647528"/>
+		<nd ref="7894108707"/>
+		<nd ref="61317459"/>
+		<nd ref="1708499237"/>
+		<nd ref="1708499249"/>
+		<nd ref="14319647527"/>
+		<nd ref="1708499265"/>
+		<nd ref="14319647526"/>
+		<nd ref="61317455"/>
+		<nd ref="5458235192"/>
+		<nd ref="11741911167"/>
+		<nd ref="61171565"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="8635231">
+		<nd ref="61449896"/>
+		<nd ref="12920074442"/>
+		<nd ref="5466499772"/>
+		<nd ref="12920074443"/>
+		<nd ref="61452385"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176302"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151626"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8767417">
+		<nd ref="62963689"/>
+		<nd ref="62963707"/>
+		<nd ref="62951155"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="171120"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085127"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8814525">
+		<nd ref="63522569"/>
+		<nd ref="63561715"/>
+		<nd ref="3329290841"/>
+		<nd ref="63587253"/>
+		<nd ref="12796423997"/>
+		<nd ref="63554165"/>
+		<nd ref="9188117348"/>
+		<nd ref="63546460"/>
+		<nd ref="8812300394"/>
+		<nd ref="2056703657"/>
+		<nd ref="8812300396"/>
+		<nd ref="63591072"/>
+		<nd ref="12796371842"/>
+		<nd ref="63528616"/>
+		<nd ref="63540574"/>
+		<nd ref="8812300391"/>
+		<nd ref="63567055"/>
+		<nd ref="63536860"/>
+		<nd ref="63579726"/>
+		<nd ref="8812300392"/>
+		<nd ref="63573178"/>
+		<nd ref="63530769"/>
+		<nd ref="63550650"/>
+		<nd ref="63549559"/>
+		<nd ref="63589833"/>
+		<nd ref="63529457"/>
+		<nd ref="63549794"/>
+		<nd ref="8645372781"/>
+		<nd ref="63560346"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178805"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101959"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8860306">
+		<nd ref="64326795"/>
+		<nd ref="11345877026"/>
+		<nd ref="64064394"/>
+		<nd ref="64217347"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196580"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8862091">
+		<nd ref="64370760"/>
+		<nd ref="64371126"/>
+		<nd ref="64347613"/>
+		<nd ref="64338036"/>
+		<nd ref="64386389"/>
+		<nd ref="64392543"/>
+		<nd ref="64383730"/>
+		<nd ref="64378198"/>
+		<nd ref="64382121"/>
+		<nd ref="64320358"/>
+		<nd ref="64340729"/>
+		<nd ref="64312722"/>
+		<nd ref="64396695"/>
+		<nd ref="64328819"/>
+		<nd ref="64344848"/>
+		<nd ref="64343406"/>
+		<nd ref="64394425"/>
+		<nd ref="64380718"/>
+		<nd ref="64330941"/>
+		<nd ref="64384636"/>
+		<nd ref="64318687"/>
+		<nd ref="64350017"/>
+		<nd ref="8844600467"/>
+		<nd ref="64334914"/>
+		<nd ref="64362315"/>
+		<nd ref="64346537"/>
+		<nd ref="64339005"/>
+		<nd ref="64386649"/>
+		<nd ref="64348627"/>
+		<nd ref="64386003"/>
+		<nd ref="64327886"/>
+		<nd ref="64341444"/>
+		<nd ref="64331429"/>
+		<nd ref="64368655"/>
+		<nd ref="64319919"/>
+		<nd ref="64388230"/>
+		<nd ref="64331622"/>
+		<nd ref="64369748"/>
+		<nd ref="64334953"/>
+		<nd ref="64381810"/>
+		<nd ref="64352429"/>
+		<nd ref="64340671"/>
+		<nd ref="64379525"/>
+		<nd ref="64312682"/>
+		<nd ref="64346238"/>
+		<nd ref="64377283"/>
+		<nd ref="64388673"/>
+		<nd ref="64347185"/>
+		<nd ref="64336119"/>
+		<nd ref="10143191189"/>
+		<nd ref="64389418"/>
+		<nd ref="64343229"/>
+		<nd ref="64342457"/>
+		<nd ref="64383537"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185593"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:right" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085402"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8873400">
+		<nd ref="64615362"/>
+		<nd ref="2330169835"/>
+		<nd ref="2330169972"/>
+		<nd ref="13505026086"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="4"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="ref" v="MA 8"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="width" v="20.1"/>
+	</way>
+<way id="8873405">
+		<nd ref="64599996"/>
+		<nd ref="2332620010"/>
+		<nd ref="382594903"/>
+		<nd ref="64599489"/>
+		<nd ref="64608195"/>
+		<nd ref="2332619901"/>
+		<nd ref="2332619870"/>
+		<nd ref="2332620048"/>
+		<nd ref="64587238"/>
+		<nd ref="13505079600"/>
+		<nd ref="2332619837"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="ref" v="MA 8"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="width" v="20.1"/>
+	</way>
+<way id="8873851">
+		<nd ref="64595514"/>
+		<nd ref="5000903599"/>
+		<nd ref="13449392831"/>
+		<nd ref="13449392844"/>
+		<nd ref="13449382234"/>
+		<nd ref="8814777240"/>
+		<nd ref="64606008"/>
+		<nd ref="13484695161"/>
+		<nd ref="64602493"/>
+		<nd ref="13449392830"/>
+		<nd ref="64620420"/>
+		<nd ref="13449392829"/>
+		<nd ref="64624401"/>
+		<nd ref="64620868"/>
+		<nd ref="12037786642"/>
+		<nd ref="64616512"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="205048"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="8890041">
+		<nd ref="64926336"/>
+		<nd ref="64825339"/>
+		<nd ref="8218186463"/>
+		<nd ref="8218186465"/>
+		<nd ref="64908926"/>
+		<nd ref="64910546"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="191843"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8911000">
+		<nd ref="65156367"/>
+		<nd ref="65171067"/>
+		<nd ref="65223622"/>
+		<nd ref="65253078"/>
+		<nd ref="65261585"/>
+		<nd ref="65149965"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8922371">
+		<nd ref="65351485"/>
+		<nd ref="65365027"/>
+		<nd ref="65345363"/>
+		<nd ref="1672358626"/>
+		<nd ref="1672358628"/>
+		<nd ref="65358034"/>
+		<nd ref="65350010"/>
+		<nd ref="65346467"/>
+		<nd ref="65370459"/>
+		<nd ref="65366178"/>
+		<nd ref="65366388"/>
+		<nd ref="65339426"/>
+		<nd ref="1563326300"/>
+		<nd ref="1563326304"/>
+		<nd ref="65339937"/>
+		<nd ref="65370655"/>
+		<nd ref="65359088"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="152473"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8923439">
+		<nd ref="65351485"/>
+		<nd ref="65335112"/>
+		<nd ref="65339981"/>
+		<nd ref="1672846503"/>
+		<nd ref="65344915"/>
+		<nd ref="9556511283"/>
+		<nd ref="65353501"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="152473"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9082977">
+		<nd ref="66933979"/>
+		<nd ref="66995548"/>
+		<nd ref="66975935"/>
+		<nd ref="66967184"/>
+		<nd ref="67029464"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="174381"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="9101901">
+		<nd ref="67196774"/>
+		<nd ref="13377526946"/>
+		<nd ref="13377526999"/>
+		<nd ref="7260046641"/>
+		<nd ref="67192510"/>
+		<nd ref="67213782"/>
+		<nd ref="67226683"/>
+		<nd ref="7864142299"/>
+		<nd ref="67181466"/>
+		<nd ref="67166764"/>
+		<nd ref="7864142288"/>
+		<nd ref="67163971"/>
+		<nd ref="5477145884"/>
+		<nd ref="67112289"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183198"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9187763">
+		<nd ref="68394705"/>
+		<nd ref="68372415"/>
+		<nd ref="68386056"/>
+		<nd ref="68395010"/>
+		<nd ref="68372927"/>
+		<nd ref="12064220842"/>
+		<nd ref="68390290"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124079"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100936"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9188087">
+		<nd ref="68396768"/>
+		<nd ref="9244479538"/>
+		<nd ref="9501900877"/>
+		<nd ref="9501900876"/>
+		<nd ref="68394705"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124079"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100936"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9199169">
+		<nd ref="68550811"/>
+		<nd ref="68582837"/>
+		<nd ref="68572990"/>
+		<nd ref="68543183"/>
+		<nd ref="68589059"/>
+		<nd ref="68539117"/>
+		<nd ref="68556456"/>
+		<nd ref="68528264"/>
+		<nd ref="68558299"/>
+		<nd ref="68550936"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202774"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091743"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9214913">
+		<nd ref="65261816"/>
+		<nd ref="5461889015"/>
+		<nd ref="68746693"/>
+		<nd ref="5461889821"/>
+		<nd ref="68770578"/>
+		<nd ref="68751774"/>
+		<nd ref="68770650"/>
+		<nd ref="68753819"/>
+		<nd ref="68762853"/>
+		<nd ref="68749882"/>
+		<nd ref="705443498"/>
+		<nd ref="68758237"/>
+		<nd ref="68754589"/>
+		<nd ref="9571964822"/>
+		<nd ref="705443518"/>
+		<nd ref="68771699"/>
+		<nd ref="68752158"/>
+		<nd ref="68774591"/>
+		<nd ref="68756220"/>
+		<nd ref="68782127"/>
+		<nd ref="68757688"/>
+		<nd ref="68773504"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="149758"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093654"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9297081">
+		<nd ref="69727503"/>
+		<nd ref="69906947"/>
+		<nd ref="69799958"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183640"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094203"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="9317234">
+		<nd ref="70223431"/>
+		<nd ref="7868248701"/>
+		<nd ref="7868248703"/>
+		<nd ref="70254153"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="210926"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9317587">
+		<nd ref="70210375"/>
+		<nd ref="7843516227"/>
+		<nd ref="2652990758"/>
+		<nd ref="2652990768"/>
+		<nd ref="7843516204"/>
+		<nd ref="70211867"/>
+		<nd ref="7868248965"/>
+		<nd ref="12716559274"/>
+		<nd ref="70223431"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="210926"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9335351">
+		<nd ref="70434443"/>
+		<nd ref="4813846879"/>
+		<nd ref="4813846877"/>
+		<nd ref="12721963591"/>
+		<nd ref="12721963589"/>
+		<nd ref="7998093721"/>
+		<nd ref="7998093723"/>
+		<nd ref="70484406"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159144"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094329"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="9350734">
+		<nd ref="70728411"/>
+		<nd ref="13734859918"/>
+		<nd ref="11070579099"/>
+		<nd ref="70655333"/>
+		<nd ref="70699063"/>
+		<nd ref="70665027"/>
+		<nd ref="70692367"/>
+		<nd ref="70614456"/>
+		<nd ref="70640266"/>
+		<nd ref="70727361"/>
+		<nd ref="70723949"/>
+		<nd ref="70637435"/>
+		<nd ref="70665241"/>
+		<nd ref="70696773"/>
+		<nd ref="70651985"/>
+		<nd ref="70648500"/>
+		<nd ref="7911686400"/>
+		<nd ref="13686231494"/>
+		<nd ref="70674492"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="127312"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9431579">
+		<nd ref="71869107"/>
+		<nd ref="12302413888"/>
+		<nd ref="8530830241"/>
+		<nd ref="7190920791"/>
+		<nd ref="7190920795"/>
+		<nd ref="71977118"/>
+		<nd ref="71981042"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="132251"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094509"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="9441901">
+		<nd ref="72053353"/>
+		<nd ref="71982594"/>
+		<nd ref="71980662"/>
+		<nd ref="72039249"/>
+		<nd ref="72068559"/>
+		<nd ref="72046126"/>
+		<nd ref="72093220"/>
+		<nd ref="11866790227"/>
+		<nd ref="72084102"/>
+		<nd ref="72051360"/>
+		<nd ref="71973476"/>
+		<nd ref="71965485"/>
+		<nd ref="72030690"/>
+		<nd ref="71999647"/>
+		<nd ref="72001485"/>
+		<nd ref="71971705"/>
+		<nd ref="11755753370"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="171358"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093322"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9463337">
+		<nd ref="72429051"/>
+		<nd ref="72361086"/>
+		<nd ref="72435093"/>
+		<nd ref="72410999"/>
+		<nd ref="72408273"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166188"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093349"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9506478">
+		<nd ref="73131634"/>
+		<nd ref="5070824726"/>
+		<nd ref="5070820699"/>
+		<nd ref="5070820689"/>
+		<nd ref="8371889165"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133557"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9557158">
+		<nd ref="73891698"/>
+		<nd ref="73914817"/>
+		<nd ref="73878816"/>
+		<nd ref="73919751"/>
+		<nd ref="73893305"/>
+		<nd ref="73853942"/>
+		<nd ref="73857022"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202556"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094745"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9603311">
+		<nd ref="74491085"/>
+		<nd ref="12390470522"/>
+		<nd ref="74752619"/>
+		<nd ref="74650129"/>
+		<nd ref="74709727"/>
+		<nd ref="74673175"/>
+		<nd ref="74461460"/>
+		<nd ref="74712675"/>
+		<nd ref="74497467"/>
+		<nd ref="12426515523"/>
+		<nd ref="74511775"/>
+		<nd ref="74671936"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="159800"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9607100">
+		<nd ref="74641247"/>
+		<nd ref="5659505155"/>
+		<nd ref="74598299"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="153928"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="24054355">
+		<nd ref="61321308"/>
+		<nd ref="13007568703"/>
+		<nd ref="13007568704"/>
+		<nd ref="13007568705"/>
+		<nd ref="6594977059"/>
+		<nd ref="13007568707"/>
+		<nd ref="13007568706"/>
+		<nd ref="4258949894"/>
+		<nd ref="5035889429"/>
+		<nd ref="61321277"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="lane"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="massgis:ref" v="0 N323"/>
+		<tag k="massgis:way_id" v="147645"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="maxspeed:type" v="sign"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="through|right"/>
+		<tag k="width" v="21.3"/>
+	</way>
+<way id="30637317">
+		<nd ref="338843259"/>
+		<nd ref="338843310"/>
+		<nd ref="687818068"/>
+		<nd ref="5626539695"/>
+		<nd ref="687818069"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Columbia Street"/>
+	</way>
+<way id="131944985">
+		<nd ref="73123978"/>
+		<nd ref="10153013083"/>
+		<nd ref="4621207960"/>
+		<nd ref="12573183404"/>
+		<nd ref="5364257290"/>
+		<nd ref="3222772475"/>
+		<nd ref="3222772476"/>
+		<nd ref="3222772477"/>
+		<nd ref="3222772478"/>
+		<nd ref="5364257283"/>
+		<nd ref="3222772479"/>
+		<nd ref="5364257277"/>
+		<nd ref="73129179"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133557"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="131944989">
+		<nd ref="73060173"/>
+		<nd ref="73085773"/>
+		<nd ref="1451654371"/>
+		<nd ref="3222772462"/>
+		<nd ref="73066401"/>
+		<nd ref="73123978"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133557"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="244756201">
+		<nd ref="64597337"/>
+		<nd ref="2332620091"/>
+		<nd ref="380330751"/>
+		<nd ref="13505096104"/>
+		<nd ref="2332619843"/>
+		<nd ref="13505079595"/>
+		<nd ref="64612911"/>
+		<nd ref="2332619842"/>
+		<nd ref="2339167196"/>
+		<nd ref="2332620039"/>
+		<nd ref="2332620087"/>
+		<nd ref="2339167183"/>
+		<nd ref="382607150"/>
+		<nd ref="64615330"/>
+		<nd ref="64598440"/>
+		<nd ref="2332620076"/>
+		<nd ref="64591445"/>
+		<nd ref="64607165"/>
+		<nd ref="2332619978"/>
+		<nd ref="14341079630"/>
+		<nd ref="14341079633"/>
+		<nd ref="64601837"/>
+		<nd ref="64590883"/>
+		<nd ref="64601569"/>
+		<nd ref="2332620024"/>
+		<nd ref="64591560"/>
+		<nd ref="13505096113"/>
+		<nd ref="64608489"/>
+		<nd ref="13505096116"/>
+		<nd ref="64599325"/>
+		<nd ref="13505096119"/>
+		<nd ref="2332619795"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="ref" v="MA 8"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="width" v="20.1"/>
+	</way>
+<way id="244756235">
+		<nd ref="64597337"/>
+		<nd ref="2332619837"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="ref" v="MA 8"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="width" v="20.1"/>
+	</way>
+<way id="489109940">
+		<nd ref="4813846878"/>
+		<nd ref="5459083869"/>
+		<nd ref="5459083854"/>
+		<nd ref="10015009859"/>
+		<nd ref="70426950"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="159144"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094329"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="489109941">
+		<nd ref="70484406"/>
+		<nd ref="7998093722"/>
+		<nd ref="7998093720"/>
+		<nd ref="4813842988"/>
+		<nd ref="4813846878"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="159144"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094329"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="507869712">
+		<nd ref="61318060"/>
+		<nd ref="7884019427"/>
+		<nd ref="4972938306"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="yes"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="507869714">
+		<nd ref="61327087"/>
+		<nd ref="7884019469"/>
+		<nd ref="7505423259"/>
+		<nd ref="7505423252"/>
+		<nd ref="61317523"/>
+		<nd ref="61318059"/>
+		<nd ref="12230555430"/>
+		<nd ref="7884019425"/>
+		<nd ref="61318060"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:right" v="yes"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="507869716">
+		<nd ref="4972938306"/>
+		<nd ref="61323500"/>
+		<nd ref="61322648"/>
+		<nd ref="61327350"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:right" v="yes"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="507869717">
+		<nd ref="61327350"/>
+		<nd ref="7895635430"/>
+		<nd ref="61327356"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="lane"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="507869719">
+		<nd ref="10253623753"/>
+		<nd ref="7895635389"/>
+		<nd ref="61322493"/>
+		<nd ref="7896357290"/>
+		<nd ref="61325452"/>
+		<nd ref="1881894726"/>
+		<nd ref="1881894731"/>
+		<nd ref="1881894735"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="lane"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="591217340">
+		<nd ref="61326592"/>
+		<nd ref="7896061609"/>
+		<nd ref="6358000497"/>
+		<nd ref="7896061596"/>
+		<nd ref="61321209"/>
+		<nd ref="7896061592"/>
+		<nd ref="61322524"/>
+		<nd ref="5244281082"/>
+		<nd ref="11106989926"/>
+		<nd ref="61322522"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+		<tag k="width:carriageway" v="9"/>
+		<tag k="width:lanes" v="3|3"/>
+	</way>
+<way id="665470575">
+		<nd ref="67112289"/>
+		<nd ref="5477145845"/>
+		<nd ref="67213220"/>
+		<nd ref="67188187"/>
+		<nd ref="67265840"/>
+		<nd ref="67257048"/>
+		<nd ref="67165638"/>
+		<nd ref="67238299"/>
+		<nd ref="67132122"/>
+		<nd ref="67210701"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183198"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="830668908">
+		<nd ref="7756034100"/>
+		<nd ref="7756034095"/>
+		<nd ref="7756034093"/>
+		<nd ref="7756034091"/>
+		<nd ref="7755931349"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 8"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+	</way>
+<way id="830682770">
+		<nd ref="2332619795"/>
+		<nd ref="7756034097"/>
+		<nd ref="7756002881"/>
+		<nd ref="7756034101"/>
+		<nd ref="7755931365"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 8"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+	</way>
+<way id="830682771">
+		<nd ref="7755931336"/>
+		<nd ref="7756034092"/>
+		<nd ref="7756034094"/>
+		<nd ref="7756034090"/>
+		<nd ref="2332619795"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 8"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+	</way>
+<way id="830682774">
+		<nd ref="7756034100"/>
+		<nd ref="2332619798"/>
+		<nd ref="2332619969"/>
+		<nd ref="7755939170"/>
+		<nd ref="2332620045"/>
+		<nd ref="64603148"/>
+		<nd ref="64597141"/>
+		<nd ref="2332619784"/>
+		<nd ref="64594587"/>
+		<nd ref="64599420"/>
+		<nd ref="2332619958"/>
+		<nd ref="2330169994"/>
+		<nd ref="2330170054"/>
+		<nd ref="2330169798"/>
+		<nd ref="64615362"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="ref" v="MA 8"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="width" v="20.1"/>
+	</way>
+<way id="830682775">
+		<nd ref="7755931340"/>
+		<nd ref="7756034085"/>
+		<nd ref="7756002882"/>
+		<nd ref="7756002879"/>
+		<nd ref="7756034100"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="highway" v="trunk"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 8"/>
+	</way>
+<way id="1081025702">
+		<nd ref="61327356"/>
+		<nd ref="7895635403"/>
+		<nd ref="61329687"/>
+		<nd ref="7895635484"/>
+		<nd ref="61326592"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="street_side"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+		<tag k="width:carriageway" v="8"/>
+	</way>
+<way id="1121040920">
+		<nd ref="10253623752"/>
+		<nd ref="12414028150"/>
+		<nd ref="1881894944"/>
+		<nd ref="61321635"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="1121040921">
+		<nd ref="1881894763"/>
+		<nd ref="1881894770"/>
+		<nd ref="1881894829"/>
+		<nd ref="61322508"/>
+		<nd ref="1881894847"/>
+		<nd ref="10253623752"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:access" v="permit"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="1121040922">
+		<nd ref="1881894735"/>
+		<nd ref="1881894751"/>
+		<nd ref="1881894763"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="1121040923">
+		<nd ref="61326728"/>
+		<nd ref="10253623753"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="1121040924">
+		<nd ref="61322522"/>
+		<nd ref="11106981192"/>
+		<nd ref="5244281079"/>
+		<nd ref="10253623754"/>
+		<nd ref="61326728"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204646"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.9"/>
+	</way>
+<way id="1210425484">
+		<nd ref="61171565"/>
+		<nd ref="61171566"/>
+		<nd ref="10253623740"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193222"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008141127"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1210425486">
+		<nd ref="61171505"/>
+		<nd ref="14319647523"/>
+		<nd ref="14319647524"/>
+		<nd ref="10186491021"/>
+		<nd ref="10253584195"/>
+		<nd ref="61171615"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="193222"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="yes"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008141127"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1341965307">
+		<nd ref="12414011760"/>
+		<nd ref="12413970592"/>
+		<nd ref="12413970591"/>
+		<nd ref="61171505"/>
+		<tag k="highway" v="cycleway"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="concrete"/>
+		<tag k="width" v="5'0&quot;"/>
+	</way>
+<way id="1361878672">
+		<nd ref="64318348"/>
+		<nd ref="64396328"/>
+		<nd ref="64330724"/>
+		<nd ref="64391301"/>
+		<nd ref="64383980"/>
+		<nd ref="64315836"/>
+		<nd ref="64328001"/>
+		<nd ref="64394730"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185593"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:right" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085402"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="1361878674">
+		<nd ref="64383537"/>
+		<nd ref="64361891"/>
+		<nd ref="64394454"/>
+		<nd ref="64368313"/>
+		<nd ref="64396747"/>
+		<nd ref="64332606"/>
+		<nd ref="64351995"/>
+		<nd ref="64377262"/>
+		<nd ref="64345721"/>
+		<nd ref="64326441"/>
+		<nd ref="64358779"/>
+		<nd ref="64326349"/>
+		<nd ref="64330316"/>
+		<nd ref="64358084"/>
+		<nd ref="64318348"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185593"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085402"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="1431639009">
+		<nd ref="8371889165"/>
+		<nd ref="1451669802"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133557"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1431639016">
+		<nd ref="1451669802"/>
+		<nd ref="3222770348"/>
+		<nd ref="73092458"/>
+		<nd ref="3222772292"/>
+		<nd ref="3222772392"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133557"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1476366911">
+		<nd ref="3222772392"/>
+		<nd ref="3222772413"/>
+		<nd ref="10153013053"/>
+		<nd ref="73060173"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="133557"/>
+		<tag k="name" v="Columbia Street"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1482896298">
+		<nd ref="70655333"/>
+		<nd ref="13734859919"/>
+		<nd ref="13598155562"/>
+		<nd ref="70695832"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Columbia Street"/>
+	</way>
+  </modify>
+</osmChange>

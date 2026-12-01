@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8751287">
+		<nd ref="62803045"/>
+		<nd ref="62770644"/>
+		<nd ref="8047545884"/>
+		<nd ref="62811589"/>
+		<nd ref="62745973"/>
+		<nd ref="62782135"/>
+		<nd ref="62770541"/>
+		<nd ref="62767117"/>
+		<nd ref="62790728"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Springdale Road"/>
+	</way>
+<way id="8876101">
+		<nd ref="64647532"/>
+		<nd ref="64653302"/>
+		<nd ref="64640113"/>
+		<nd ref="64648048"/>
+		<nd ref="64639364"/>
+		<nd ref="64652480"/>
+		<nd ref="64646427"/>
+		<nd ref="64656038"/>
+		<nd ref="64643546"/>
+		<nd ref="64644589"/>
+		<nd ref="64649557"/>
+		<nd ref="64639068"/>
+		<nd ref="64658141"/>
+		<nd ref="64642558"/>
+		<nd ref="64641114"/>
+		<nd ref="64652025"/>
+		<nd ref="64645874"/>
+		<nd ref="64653147"/>
+		<nd ref="64639505"/>
+		<nd ref="64660113"/>
+		<nd ref="64639364"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="170884"/>
+		<tag k="name" v="Springdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090041"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8876102">
+		<nd ref="64653302"/>
+		<nd ref="64645796"/>
+		<nd ref="64641738"/>
+		<nd ref="64653405"/>
+		<nd ref="64650715"/>
+		<nd ref="64651348"/>
+		<nd ref="64641085"/>
+		<nd ref="64654247"/>
+		<nd ref="64656688"/>
+		<nd ref="64655070"/>
+		<nd ref="64654907"/>
+		<nd ref="64640608"/>
+		<nd ref="64659559"/>
+		<nd ref="64648778"/>
+		<nd ref="64654869"/>
+		<nd ref="64645836"/>
+		<nd ref="64659217"/>
+		<nd ref="64660664"/>
+		<nd ref="64656205"/>
+		<nd ref="64641085"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="170884"/>
+		<tag k="name" v="Springdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090041"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9039883">
+		<nd ref="66450795"/>
+		<nd ref="66509922"/>
+		<nd ref="66418276"/>
+		<nd ref="66434679"/>
+		<nd ref="66456956"/>
+		<nd ref="66463331"/>
+		<nd ref="66452204"/>
+		<nd ref="66479602"/>
+		<nd ref="66430252"/>
+		<nd ref="66420260"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Springdale Road"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9185251">
+		<nd ref="68307845"/>
+		<nd ref="68357476"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="130751"/>
+		<tag k="name" v="Springdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091501"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9431406">
+		<nd ref="71938128"/>
+		<nd ref="9059572197"/>
+		<nd ref="71868316"/>
+		<nd ref="9059572205"/>
+		<nd ref="71810900"/>
+		<nd ref="71970626"/>
+		<tag k="access" v="no"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168712"/>
+		<tag k="name" v="Springdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094509"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9433349">
+		<nd ref="71814932"/>
+		<nd ref="71923610"/>
+		<nd ref="9076157979"/>
+		<nd ref="71971892"/>
+		<nd ref="71829686"/>
+		<nd ref="71815757"/>
+		<nd ref="71959557"/>
+		<nd ref="71961101"/>
+		<nd ref="71795312"/>
+		<nd ref="71928969"/>
+		<nd ref="71911954"/>
+		<nd ref="71889291"/>
+		<nd ref="71835431"/>
+		<nd ref="71833766"/>
+		<nd ref="71781796"/>
+		<nd ref="71899568"/>
+		<nd ref="71899277"/>
+		<nd ref="71776748"/>
+		<nd ref="71812847"/>
+		<nd ref="71969160"/>
+		<nd ref="71906843"/>
+		<nd ref="71872052"/>
+		<nd ref="71955397"/>
+		<nd ref="71802785"/>
+		<nd ref="71922229"/>
+		<nd ref="71825252"/>
+		<nd ref="71960551"/>
+		<nd ref="71837818"/>
+		<nd ref="71961271"/>
+		<nd ref="71982337"/>
+		<nd ref="71962253"/>
+		<nd ref="71842599"/>
+		<nd ref="71877212"/>
+		<nd ref="71812435"/>
+		<nd ref="71776270"/>
+		<nd ref="71971375"/>
+		<nd ref="71935051"/>
+		<nd ref="71886581"/>
+		<nd ref="71869462"/>
+		<nd ref="71755416"/>
+		<nd ref="71957087"/>
+		<nd ref="71965270"/>
+		<nd ref="71850918"/>
+		<nd ref="71776183"/>
+		<nd ref="71782201"/>
+		<nd ref="71989574"/>
+		<nd ref="71758029"/>
+		<nd ref="71819843"/>
+		<nd ref="71844391"/>
+		<nd ref="71892197"/>
+		<nd ref="71931393"/>
+		<nd ref="71920115"/>
+		<nd ref="71762521"/>
+		<nd ref="71874086"/>
+		<nd ref="71832346"/>
+		<nd ref="71851733"/>
+		<nd ref="71759873"/>
+		<nd ref="71908627"/>
+		<nd ref="71832678"/>
+		<nd ref="71933504"/>
+		<nd ref="71840531"/>
+		<nd ref="71879841"/>
+		<nd ref="71918539"/>
+		<nd ref="13253380897"/>
+		<nd ref="71898821"/>
+		<nd ref="13253380898"/>
+		<nd ref="71907320"/>
+		<nd ref="71918770"/>
+		<nd ref="71824180"/>
+		<nd ref="71968520"/>
+		<nd ref="71915041"/>
+		<nd ref="71935212"/>
+		<nd ref="71788054"/>
+		<nd ref="71891406"/>
+		<nd ref="71780183"/>
+		<nd ref="71859778"/>
+		<nd ref="71841307"/>
+		<nd ref="71856891"/>
+		<nd ref="71840152"/>
+		<nd ref="71777440"/>
+		<nd ref="71952107"/>
+		<nd ref="71802458"/>
+		<nd ref="71798445"/>
+		<nd ref="71946588"/>
+		<nd ref="71805800"/>
+		<nd ref="71859016"/>
+		<nd ref="71862954"/>
+		<nd ref="71893165"/>
+		<nd ref="71947694"/>
+		<nd ref="71809620"/>
+		<nd ref="71881924"/>
+		<nd ref="9050069648"/>
+		<nd ref="71949273"/>
+		<nd ref="71940107"/>
+		<nd ref="71829982"/>
+		<nd ref="71904762"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168712"/>
+		<tag k="name" v="Springdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094509"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1529461222">
+		<nd ref="71904762"/>
+		<nd ref="7028922275"/>
+		<nd ref="71873284"/>
+		<nd ref="7161911682"/>
+		<nd ref="71938128"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168712"/>
+		<tag k="name" v="Springdale Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094509"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>

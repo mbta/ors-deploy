@@ -1,0 +1,2243 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615295">
+		<nd ref="61328201"/>
+		<nd ref="7629494134"/>
+		<nd ref="61328508"/>
+		<nd ref="7629494117"/>
+		<nd ref="61321110"/>
+		<nd ref="7629493913"/>
+		<nd ref="7655472146"/>
+		<nd ref="7629493914"/>
+		<nd ref="61321106"/>
+		<nd ref="7629493784"/>
+		<nd ref="7629493759"/>
+		<nd ref="61321200"/>
+		<nd ref="7631668822"/>
+		<nd ref="7631668818"/>
+		<nd ref="11166117386"/>
+		<nd ref="61321202"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="8615409">
+		<nd ref="2742595194"/>
+		<nd ref="6868606381"/>
+		<nd ref="61327169"/>
+		<nd ref="4257906296"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="lane"/>
+		<tag k="cycleway:both:buffer" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="8617304">
+		<nd ref="61359109"/>
+		<nd ref="14223763143"/>
+		<nd ref="61360711"/>
+		<nd ref="14223763144"/>
+		<nd ref="61359903"/>
+		<nd ref="5967202960"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="152776"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="8617382">
+		<nd ref="61356680"/>
+		<nd ref="61360314"/>
+		<nd ref="61356317"/>
+		<nd ref="9222616391"/>
+		<nd ref="642879853"/>
+		<nd ref="2932289717"/>
+		<nd ref="9222616393"/>
+		<nd ref="4503544262"/>
+		<nd ref="5317613959"/>
+		<nd ref="61356491"/>
+		<nd ref="61357182"/>
+		<nd ref="61358080"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="151147"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008150341"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8632996">
+		<nd ref="61437500"/>
+		<nd ref="13569020978"/>
+		<nd ref="1623218211"/>
+		<nd ref="1623218207"/>
+		<nd ref="1623218202"/>
+		<nd ref="1623218186"/>
+		<nd ref="61433556"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="153092"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151626"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="8646693">
+		<nd ref="61428227"/>
+		<nd ref="7868723323"/>
+		<nd ref="7613091036"/>
+		<nd ref="11738497313"/>
+		<nd ref="61428184"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="motor_vehicle" v="permissive"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8653845">
+		<nd ref="61693563"/>
+		<nd ref="61690646"/>
+		<nd ref="61688527"/>
+		<nd ref="61690278"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="110093"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008144750"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8657983">
+		<nd ref="61751670"/>
+		<nd ref="9055038986"/>
+		<nd ref="61757354"/>
+		<nd ref="61750653"/>
+		<nd ref="61757166"/>
+		<nd ref="61762763"/>
+		<nd ref="61761872"/>
+		<nd ref="61752708"/>
+		<nd ref="61763369"/>
+		<nd ref="61763905"/>
+		<nd ref="61750627"/>
+		<nd ref="61756252"/>
+		<nd ref="61757021"/>
+		<nd ref="61762899"/>
+		<nd ref="61757045"/>
+		<nd ref="61759555"/>
+		<nd ref="61752478"/>
+		<nd ref="61754260"/>
+		<nd ref="61752880"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166946"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151851"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8709148">
+		<nd ref="62307601"/>
+		<nd ref="62285708"/>
+		<nd ref="62342271"/>
+		<nd ref="62343549"/>
+		<nd ref="62273829"/>
+		<nd ref="62319063"/>
+		<nd ref="62314340"/>
+		<nd ref="62319158"/>
+		<nd ref="62317104"/>
+		<nd ref="62306759"/>
+		<nd ref="62296291"/>
+		<nd ref="62351561"/>
+		<nd ref="62319051"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8809277">
+		<nd ref="63444022"/>
+		<nd ref="63483885"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109816"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085231"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8811816">
+		<nd ref="63539218"/>
+		<nd ref="63528787"/>
+		<nd ref="63530810"/>
+		<nd ref="63547839"/>
+		<nd ref="63551142"/>
+		<nd ref="63547873"/>
+		<nd ref="63519743"/>
+		<nd ref="63524561"/>
+		<nd ref="63533508"/>
+		<nd ref="63523067"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="171433"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085243"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="8839024">
+		<nd ref="63948947"/>
+		<nd ref="63986037"/>
+		<nd ref="63924851"/>
+		<nd ref="63968217"/>
+		<nd ref="63993772"/>
+		<nd ref="63932352"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Third Street"/>
+	</way>
+<way id="8859863">
+		<nd ref="64168275"/>
+		<nd ref="64162096"/>
+		<nd ref="64216127"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="206577"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8862204">
+		<nd ref="64372498"/>
+		<nd ref="64396308"/>
+		<nd ref="64386876"/>
+		<nd ref="64392905"/>
+		<nd ref="64365092"/>
+		<tag k="access" v="private"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Third Street"/>
+	</way>
+<way id="8862519">
+		<nd ref="64315026"/>
+		<nd ref="64328844"/>
+		<nd ref="64331827"/>
+		<nd ref="64331685"/>
+		<nd ref="64352916"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="150"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085402"/>
+	</way>
+<way id="8873916">
+		<nd ref="13537283986"/>
+		<nd ref="5000831555"/>
+		<nd ref="13537283939"/>
+		<nd ref="13537283940"/>
+		<nd ref="5002173182"/>
+		<nd ref="8212239745"/>
+		<nd ref="5002190219"/>
+		<nd ref="13537283955"/>
+		<nd ref="5002190218"/>
+		<nd ref="5002190214"/>
+		<nd ref="5002190212"/>
+		<nd ref="5002190210"/>
+		<nd ref="5002190208"/>
+		<nd ref="12038293042"/>
+		<nd ref="64615512"/>
+		<nd ref="4980990429"/>
+		<nd ref="5002190203"/>
+		<nd ref="5002190206"/>
+		<nd ref="5002190199"/>
+		<nd ref="4980990427"/>
+		<nd ref="5002190194"/>
+		<nd ref="4980990425"/>
+		<nd ref="5002190192"/>
+		<nd ref="5002190188"/>
+		<nd ref="4980964887"/>
+		<nd ref="64623558"/>
+		<nd ref="4980964883"/>
+		<nd ref="5002190186"/>
+		<nd ref="5002190184"/>
+		<nd ref="5002190182"/>
+		<nd ref="5002190180"/>
+		<nd ref="5002190177"/>
+		<nd ref="5002190174"/>
+		<nd ref="5002190171"/>
+		<nd ref="5002190166"/>
+		<nd ref="5002190168"/>
+		<nd ref="5002190163"/>
+		<nd ref="12038046769"/>
+		<nd ref="64616535"/>
+		<nd ref="12038023964"/>
+		<nd ref="64624576"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="190481"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="14.3"/>
+	</way>
+<way id="8875619">
+		<nd ref="64646881"/>
+		<nd ref="64646692"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183358"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090041"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8878146">
+		<nd ref="64705251"/>
+		<nd ref="64710802"/>
+		<nd ref="64703970"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="158"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090120"/>
+	</way>
+<way id="8890154">
+		<nd ref="64913261"/>
+		<nd ref="64810966"/>
+		<nd ref="64907466"/>
+		<nd ref="64821821"/>
+		<nd ref="64832270"/>
+		<nd ref="64828103"/>
+		<nd ref="64859362"/>
+		<nd ref="8212036966"/>
+		<nd ref="64856305"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="190555"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="8891272">
+		<nd ref="64898310"/>
+		<nd ref="64833306"/>
+		<nd ref="64854919"/>
+		<nd ref="64861428"/>
+		<nd ref="8585055614"/>
+		<nd ref="64921268"/>
+		<nd ref="64857605"/>
+		<nd ref="64842759"/>
+		<nd ref="64860965"/>
+		<nd ref="64895268"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="190555"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8911772">
+		<nd ref="65231725"/>
+		<nd ref="65171007"/>
+		<nd ref="65156176"/>
+		<nd ref="65229871"/>
+		<nd ref="65246489"/>
+		<nd ref="65149540"/>
+		<nd ref="65261231"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125399"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102326"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8940531">
+		<nd ref="65509903"/>
+		<nd ref="9740531364"/>
+		<nd ref="65500204"/>
+		<nd ref="65475404"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="8955879">
+		<nd ref="65572937"/>
+		<nd ref="65545966"/>
+		<nd ref="65529651"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="71"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+	</way>
+<way id="8979133">
+		<nd ref="65743636"/>
+		<nd ref="12093911000"/>
+		<nd ref="65656560"/>
+		<nd ref="65722196"/>
+		<nd ref="65738965"/>
+		<nd ref="65696974"/>
+		<nd ref="65702452"/>
+		<nd ref="65691864"/>
+		<nd ref="65673236"/>
+		<nd ref="65651185"/>
+		<nd ref="65662553"/>
+		<nd ref="65733921"/>
+		<nd ref="65651029"/>
+		<nd ref="12182704797"/>
+		<nd ref="65664753"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="165500"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100855"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9018349">
+		<nd ref="66227899"/>
+		<nd ref="66111563"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9027747">
+		<nd ref="66261791"/>
+		<nd ref="66317115"/>
+		<nd ref="66317868"/>
+		<nd ref="66298269"/>
+		<nd ref="66294327"/>
+		<nd ref="66301347"/>
+		<nd ref="8954100321"/>
+		<nd ref="8954100323"/>
+		<nd ref="66260330"/>
+		<nd ref="66310587"/>
+		<nd ref="66318902"/>
+		<nd ref="66277572"/>
+		<nd ref="66317587"/>
+		<nd ref="66315518"/>
+		<nd ref="66274813"/>
+		<nd ref="66277025"/>
+		<nd ref="66334214"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="173"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090834"/>
+	</way>
+<way id="9030511">
+		<nd ref="66354893"/>
+		<nd ref="66364329"/>
+		<nd ref="66341117"/>
+		<nd ref="66360557"/>
+		<nd ref="66363500"/>
+		<nd ref="66360345"/>
+		<nd ref="66345847"/>
+		<nd ref="66361774"/>
+		<nd ref="66372075"/>
+		<nd ref="66342265"/>
+		<nd ref="66367783"/>
+		<nd ref="66358403"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="200074"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090853"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="9038324">
+		<nd ref="6524969191"/>
+		<nd ref="1729919741"/>
+		<nd ref="1492440094"/>
+		<nd ref="66486134"/>
+		<nd ref="10085909667"/>
+		<nd ref="66421686"/>
+		<nd ref="987350643"/>
+		<nd ref="66421825"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131203"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9039095">
+		<nd ref="66421825"/>
+		<nd ref="987350312"/>
+		<nd ref="66454162"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131203"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9039784">
+		<nd ref="66430306"/>
+		<nd ref="66419420"/>
+		<nd ref="66485687"/>
+		<nd ref="66435761"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="149925"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9039847">
+		<nd ref="66479519"/>
+		<nd ref="66430306"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="149925"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9045780">
+		<nd ref="66540595"/>
+		<nd ref="66526090"/>
+		<nd ref="66553687"/>
+		<nd ref="66572942"/>
+		<nd ref="66528883"/>
+		<nd ref="66542871"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="width" v="7.9"/>
+	</way>
+<way id="9046589">
+		<nd ref="66523788"/>
+		<nd ref="66540595"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9080206">
+		<nd ref="61358080"/>
+		<nd ref="8620199823"/>
+		<nd ref="8620199831"/>
+		<nd ref="67002866"/>
+		<nd ref="5456607159"/>
+		<nd ref="66999819"/>
+		<nd ref="9906198133"/>
+		<nd ref="67023009"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="132443"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9099460">
+		<nd ref="67228955"/>
+		<nd ref="12167626694"/>
+		<nd ref="67198266"/>
+		<nd ref="67245465"/>
+		<nd ref="67183018"/>
+		<nd ref="67245846"/>
+		<nd ref="67132307"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9101143">
+		<nd ref="67132307"/>
+		<nd ref="67258882"/>
+		<nd ref="5479462652"/>
+		<nd ref="5479462651"/>
+		<nd ref="67130980"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9102385">
+		<nd ref="67266163"/>
+		<nd ref="67250207"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9133328">
+		<nd ref="67660111"/>
+		<nd ref="67644720"/>
+		<nd ref="67657198"/>
+		<nd ref="67696036"/>
+		<nd ref="67712885"/>
+		<nd ref="67639665"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109119"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="16.8"/>
+	</way>
+<way id="9133433">
+		<nd ref="67684068"/>
+		<nd ref="67645564"/>
+		<nd ref="67647212"/>
+		<nd ref="67660677"/>
+		<nd ref="8320648406"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109119"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9133585">
+		<nd ref="67632573"/>
+		<nd ref="67626923"/>
+		<nd ref="9076567021"/>
+		<nd ref="67636511"/>
+		<nd ref="67697023"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109119"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="21.3"/>
+	</way>
+<way id="9136456">
+		<nd ref="67636376"/>
+		<nd ref="12030677734"/>
+		<nd ref="67579269"/>
+		<nd ref="9579623339"/>
+		<nd ref="67561719"/>
+		<nd ref="67610675"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="169710"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9175190">
+		<nd ref="68254015"/>
+		<nd ref="12066621420"/>
+		<nd ref="68256247"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131465"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091440"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9188001">
+		<nd ref="68390544"/>
+		<nd ref="68387276"/>
+		<nd ref="68400875"/>
+		<nd ref="68382756"/>
+		<nd ref="68379566"/>
+		<nd ref="68393816"/>
+		<nd ref="68386742"/>
+		<nd ref="68379461"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="123657"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100936"/>
+		<tag k="surface" v="gravel"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9188050">
+		<nd ref="68391028"/>
+		<nd ref="68391563"/>
+		<nd ref="68378469"/>
+		<nd ref="68381000"/>
+		<nd ref="12050115617"/>
+		<nd ref="68384566"/>
+		<nd ref="6774279108"/>
+		<nd ref="12070714176"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="123657"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100936"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9188144">
+		<nd ref="68386704"/>
+		<nd ref="12050105781"/>
+		<nd ref="68388278"/>
+		<nd ref="68373276"/>
+		<nd ref="68390544"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="123657"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100936"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9192666">
+		<nd ref="68335987"/>
+		<nd ref="68451272"/>
+		<nd ref="68449664"/>
+		<nd ref="68416933"/>
+		<nd ref="68396407"/>
+		<nd ref="68346399"/>
+		<nd ref="5473419893"/>
+		<nd ref="5471945721"/>
+		<nd ref="68338427"/>
+		<nd ref="68369094"/>
+		<nd ref="68425739"/>
+		<nd ref="8433606392"/>
+		<nd ref="68347165"/>
+		<nd ref="5464445629"/>
+		<nd ref="5471852249"/>
+		<nd ref="68449609"/>
+		<nd ref="68409409"/>
+		<nd ref="5471851589"/>
+		<nd ref="68385134"/>
+		<nd ref="68432576"/>
+		<nd ref="68355998"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9206208">
+		<nd ref="68650006"/>
+		<nd ref="68651336"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="132203"/>
+		<tag k="maxspeed" v="15 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9221433">
+		<nd ref="68858884"/>
+		<nd ref="68840788"/>
+		<nd ref="68792736"/>
+		<nd ref="68868138"/>
+		<nd ref="68844609"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="148695"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093703"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9232333">
+		<nd ref="69055215"/>
+		<nd ref="69052104"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="187713"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094037"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9236914">
+		<nd ref="68887410"/>
+		<nd ref="69006700"/>
+		<nd ref="69087092"/>
+		<nd ref="69046752"/>
+		<nd ref="6774285650"/>
+		<nd ref="5477913535"/>
+		<nd ref="69084417"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129279"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9248635">
+		<nd ref="69194284"/>
+		<nd ref="69220648"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="123110"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093746"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9256194">
+		<nd ref="2838436717"/>
+		<nd ref="12999598285"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="116987"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093756"/>
+		<tag k="tracktype" v="grade2"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9279740">
+		<nd ref="69685463"/>
+		<nd ref="69668798"/>
+		<nd ref="69671453"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202969"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091915"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9297353">
+		<nd ref="69746287"/>
+		<nd ref="69682733"/>
+		<nd ref="69644813"/>
+		<nd ref="69607748"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142465"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094203"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="9299808">
+		<nd ref="69585731"/>
+		<nd ref="69950768"/>
+		<nd ref="69768832"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="200350"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094203"/>
+		<tag k="width" v="7.3"/>
+	</way>
+<way id="9324978">
+		<nd ref="70235456"/>
+		<nd ref="70209544"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="153429"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9325627">
+		<nd ref="70135317"/>
+		<nd ref="70307959"/>
+		<nd ref="70133335"/>
+		<nd ref="70221541"/>
+		<nd ref="69988619"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="281"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9328642">
+		<nd ref="70346151"/>
+		<nd ref="7054085560"/>
+		<nd ref="70318612"/>
+		<nd ref="2558815378"/>
+		<nd ref="70370366"/>
+		<nd ref="70332364"/>
+		<nd ref="2558815354"/>
+		<nd ref="70378745"/>
+		<nd ref="2558815306"/>
+		<nd ref="70320996"/>
+		<nd ref="2558815277"/>
+		<nd ref="2558815262"/>
+		<nd ref="2558815241"/>
+		<nd ref="70359650"/>
+		<nd ref="70336257"/>
+		<nd ref="70304360"/>
+		<nd ref="70305678"/>
+		<nd ref="70326505"/>
+		<nd ref="70339784"/>
+		<nd ref="70362035"/>
+		<nd ref="70340551"/>
+		<nd ref="70391931"/>
+		<nd ref="70316149"/>
+		<nd ref="70346140"/>
+		<nd ref="70352218"/>
+		<nd ref="70362087"/>
+		<nd ref="70328452"/>
+		<nd ref="70366661"/>
+		<nd ref="2558815225"/>
+		<nd ref="70378253"/>
+		<nd ref="70376847"/>
+		<nd ref="70334018"/>
+		<nd ref="70295358"/>
+		<nd ref="70331322"/>
+		<nd ref="70297674"/>
+		<nd ref="70327637"/>
+		<nd ref="70348071"/>
+		<nd ref="70299332"/>
+		<nd ref="70349782"/>
+		<nd ref="9090566384"/>
+		<nd ref="70337328"/>
+		<nd ref="70324512"/>
+		<nd ref="70343567"/>
+		<nd ref="70295970"/>
+		<nd ref="70394795"/>
+		<nd ref="70376886"/>
+		<nd ref="70397021"/>
+		<nd ref="70329595"/>
+		<nd ref="70392179"/>
+		<nd ref="70349799"/>
+		<nd ref="70348872"/>
+		<nd ref="70336888"/>
+		<nd ref="70352875"/>
+		<nd ref="70378654"/>
+		<nd ref="9241005494"/>
+		<nd ref="70355942"/>
+		<nd ref="70357308"/>
+		<nd ref="70394306"/>
+		<nd ref="70372281"/>
+		<nd ref="70293216"/>
+		<nd ref="70307914"/>
+		<nd ref="70326933"/>
+		<nd ref="70371555"/>
+		<nd ref="70346001"/>
+		<nd ref="70336369"/>
+		<nd ref="70351867"/>
+		<nd ref="70384232"/>
+		<nd ref="70400504"/>
+		<nd ref="70382756"/>
+		<nd ref="70395884"/>
+		<nd ref="70379092"/>
+		<nd ref="70383919"/>
+		<nd ref="2558815235"/>
+		<nd ref="70378948"/>
+		<nd ref="70329699"/>
+		<nd ref="70365847"/>
+		<nd ref="70324512"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="205083;227"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092036"/>
+	</way>
+<way id="9329647">
+		<nd ref="70343143"/>
+		<nd ref="70381381"/>
+		<nd ref="70381349"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="154537"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094315"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9329864">
+		<nd ref="70381349"/>
+		<nd ref="70412994"/>
+		<nd ref="70345336"/>
+		<nd ref="70352903"/>
+		<nd ref="70365798"/>
+		<nd ref="6871167677"/>
+		<nd ref="70347221"/>
+		<nd ref="6871167679"/>
+		<nd ref="70408955"/>
+		<nd ref="6871167682"/>
+		<nd ref="70409463"/>
+		<nd ref="70389790"/>
+		<nd ref="70382753"/>
+		<nd ref="70340018"/>
+		<nd ref="70349354"/>
+		<nd ref="70349075"/>
+		<nd ref="70372488"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="154537"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094315"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9349909">
+		<nd ref="70608699"/>
+		<nd ref="70679072"/>
+		<nd ref="8397365578"/>
+		<nd ref="70609015"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195451"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9351118">
+		<nd ref="70710459"/>
+		<nd ref="11068811833"/>
+		<nd ref="8397365597"/>
+		<nd ref="8397365598"/>
+		<nd ref="70662048"/>
+		<nd ref="70609968"/>
+		<nd ref="70715515"/>
+		<nd ref="70723741"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195930"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9408457">
+		<nd ref="71488244"/>
+		<nd ref="11538552556"/>
+		<nd ref="71623648"/>
+		<nd ref="71446392"/>
+		<nd ref="71473225"/>
+		<nd ref="71526819"/>
+		<nd ref="71576269"/>
+		<nd ref="71508507"/>
+		<nd ref="71473312"/>
+		<nd ref="71603690"/>
+		<nd ref="71523794"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178181"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092147"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="9426206">
+		<nd ref="71891911"/>
+		<nd ref="71889579"/>
+		<nd ref="71895896"/>
+		<nd ref="71895806"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203581"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093248"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9468074">
+		<nd ref="72467001"/>
+		<nd ref="72552826"/>
+		<nd ref="72463332"/>
+		<nd ref="72467067"/>
+		<nd ref="72524897"/>
+		<nd ref="9079477534"/>
+		<nd ref="72566410"/>
+		<nd ref="72545563"/>
+		<nd ref="72549248"/>
+		<nd ref="72496656"/>
+		<nd ref="72482317"/>
+		<nd ref="72554526"/>
+		<nd ref="72487723"/>
+		<nd ref="72548042"/>
+		<nd ref="72468711"/>
+		<nd ref="72482988"/>
+		<nd ref="72547890"/>
+		<nd ref="72478035"/>
+		<nd ref="72483605"/>
+		<nd ref="72487812"/>
+		<nd ref="72519947"/>
+		<nd ref="72548402"/>
+		<nd ref="72521853"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="intolerable"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="154255"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093358"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9468429">
+		<nd ref="72313665"/>
+		<nd ref="72352945"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="170419"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094535"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9477466">
+		<nd ref="72466072"/>
+		<nd ref="72469752"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="intolerable"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="126742"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092227"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9500672">
+		<nd ref="9892347120"/>
+		<nd ref="9892347121"/>
+		<nd ref="9892347122"/>
+		<nd ref="9892347123"/>
+		<nd ref="9892347124"/>
+		<nd ref="9892347125"/>
+		<nd ref="9892347126"/>
+		<nd ref="9892347127"/>
+		<nd ref="73021095"/>
+		<nd ref="72922852"/>
+		<nd ref="72925033"/>
+		<nd ref="73001173"/>
+		<nd ref="72953550"/>
+		<nd ref="72959185"/>
+		<nd ref="73013012"/>
+		<nd ref="72918758"/>
+		<nd ref="72972746"/>
+		<nd ref="72980414"/>
+		<nd ref="72992534"/>
+		<nd ref="72922980"/>
+		<nd ref="73006967"/>
+		<nd ref="73066777"/>
+		<nd ref="72932399"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="intolerable"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="334;124261"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094622"/>
+		<tag k="surface" v="compacted"/>
+		<tag k="width" v="11.3"/>
+	</way>
+<way id="9511505">
+		<nd ref="73187180"/>
+		<nd ref="5548882915"/>
+		<nd ref="5548883728"/>
+		<nd ref="73155853"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129181"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094650"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9531722">
+		<nd ref="11551860083"/>
+		<nd ref="73597073"/>
+		<nd ref="9668354864"/>
+		<nd ref="73591847"/>
+		<nd ref="73591238"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="check_date" v="2026-08-24"/>
+		<tag k="highway" v="construction"/>
+		<tag k="massgis:way_id" v="248"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+	</way>
+<way id="9574325">
+		<nd ref="73926330"/>
+		<nd ref="74099288"/>
+		<nd ref="74003136"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9596555">
+		<nd ref="74594048"/>
+		<nd ref="74608487"/>
+		<nd ref="74608493"/>
+		<nd ref="74601112"/>
+		<nd ref="74584640"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9602261">
+		<nd ref="74526027"/>
+		<nd ref="74541607"/>
+		<nd ref="74603699"/>
+		<nd ref="12396718806"/>
+		<nd ref="74696270"/>
+		<nd ref="12312751836"/>
+		<nd ref="74681364"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119004"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9616161">
+		<nd ref="74911988"/>
+		<nd ref="74936652"/>
+		<nd ref="74935889"/>
+		<nd ref="74957250"/>
+		<nd ref="74948544"/>
+		<nd ref="74924484"/>
+		<nd ref="74914669"/>
+		<nd ref="74957378"/>
+		<nd ref="74952848"/>
+		<nd ref="74949191"/>
+		<nd ref="74928762"/>
+		<nd ref="74931935"/>
+		<nd ref="74944360"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="181128"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="131282764">
+		<nd ref="74934902"/>
+		<nd ref="1445181123"/>
+		<nd ref="1445181118"/>
+		<nd ref="67861448"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="350"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103210;massgis_import_v0.1_20071009095153"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="426496456">
+		<nd ref="4257906296"/>
+		<nd ref="6868606384"/>
+		<nd ref="12032284556"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="lane"/>
+		<tag k="cycleway:both" v="lane"/>
+		<tag k="cycleway:both:buffer" v="no"/>
+		<tag k="cycleway:both:lane" v="exclusive"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="left;through|right"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="426496459">
+		<nd ref="1053541778"/>
+		<nd ref="1053541773"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="426496461">
+		<nd ref="1052761909"/>
+		<nd ref="12032284557"/>
+		<nd ref="9307445580"/>
+		<nd ref="4248838247"/>
+		<nd ref="9307445579"/>
+		<nd ref="9307445578"/>
+		<nd ref="9307445575"/>
+		<nd ref="3620902830"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle:lanes" v="designated|yes|designated|yes|yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="track"/>
+		<tag k="cycleway:left:oneway" v="-1"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="oneway" v="no"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="smoothness" v="intermediate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:backward" v="left;through|through|right|right"/>
+		<tag k="vehicle:lanes" v="no|yes|no|yes|yes"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="426649111">
+		<nd ref="61329262"/>
+		<nd ref="7631664251"/>
+		<nd ref="4259270975"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:backward" v="left|through;right"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="426649115">
+		<nd ref="11178142876"/>
+		<nd ref="7890150607"/>
+		<nd ref="61325511"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="570151746">
+		<nd ref="12032284553"/>
+		<nd ref="6868617287"/>
+		<nd ref="7628787296"/>
+		<nd ref="61327333"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="street_side"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="587463375">
+		<nd ref="61582674"/>
+		<nd ref="61582684"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="motor_vehicle" v="permissive"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="591295035">
+		<nd ref="11227897761"/>
+		<nd ref="11227897787"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:backward" v="left|left;through;right"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="617644833">
+		<nd ref="65354426"/>
+		<nd ref="65346680"/>
+		<nd ref="65363760"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="212141"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="620289037">
+		<nd ref="67266163"/>
+		<nd ref="67127341"/>
+		<nd ref="67166288"/>
+		<nd ref="67129435"/>
+		<nd ref="67158753"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="664542516">
+		<nd ref="67697023"/>
+		<nd ref="8531026989"/>
+		<nd ref="67676575"/>
+		<nd ref="8375294362"/>
+		<nd ref="8320648392"/>
+		<nd ref="8375294359"/>
+		<nd ref="8320648400"/>
+		<nd ref="11876774663"/>
+		<nd ref="67681470"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109119"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="21.3"/>
+	</way>
+<way id="666217181">
+		<nd ref="64898310"/>
+		<nd ref="64858836"/>
+		<nd ref="64825292"/>
+		<nd ref="64913351"/>
+		<nd ref="64904504"/>
+		<nd ref="64812147"/>
+		<nd ref="64913261"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="190555"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="695508412">
+		<nd ref="6530540232"/>
+		<nd ref="6530540231"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Third Street"/>
+	</way>
+<way id="704282343">
+		<nd ref="6612897385"/>
+		<nd ref="6612881784"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Third Street"/>
+	</way>
+<way id="776160087">
+		<nd ref="67130980"/>
+		<nd ref="67202206"/>
+		<nd ref="67158753"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="816533752">
+		<nd ref="7626171458"/>
+		<nd ref="6868606376"/>
+		<nd ref="7626171601"/>
+		<tag k="crossing" v="marked"/>
+		<tag k="crossing:markings" v="zebra"/>
+		<tag k="footway" v="crossing"/>
+		<tag k="highway" v="footway"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="smoothness" v="intermediate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="816533755">
+		<nd ref="7626171450"/>
+		<nd ref="6868606382"/>
+		<nd ref="7628787397"/>
+		<tag k="crossing" v="marked"/>
+		<tag k="crossing:markings" v="zebra"/>
+		<tag k="footway" v="crossing"/>
+		<tag k="highway" v="footway"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="816533758">
+		<nd ref="12303087608"/>
+		<nd ref="6868617285"/>
+		<nd ref="6868617286"/>
+		<nd ref="12303087607"/>
+		<tag k="crossing" v="traffic_signals"/>
+		<tag k="crossing:markings" v="zebra"/>
+		<tag k="crossing:signals" v="yes"/>
+		<tag k="footway" v="crossing"/>
+		<tag k="highway" v="footway"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="816533759">
+		<nd ref="7628787397"/>
+		<nd ref="7626171474"/>
+		<nd ref="7626171473"/>
+		<nd ref="7628787396"/>
+		<nd ref="7626171472"/>
+		<nd ref="7626171471"/>
+		<nd ref="7626171470"/>
+		<nd ref="7626171469"/>
+		<nd ref="7626171468"/>
+		<nd ref="7626171467"/>
+		<nd ref="7626171466"/>
+		<tag k="footway" v="sidewalk"/>
+		<tag k="highway" v="footway"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="smoothness" v="excellent"/>
+		<tag k="surface" v="concrete"/>
+	</way>
+<way id="845699702">
+		<nd ref="7628787154"/>
+		<nd ref="7628787315"/>
+		<nd ref="7628787153"/>
+		<nd ref="7628787156"/>
+		<nd ref="7628787326"/>
+		<nd ref="7628787334"/>
+		<nd ref="7628787333"/>
+		<tag k="footway" v="sidewalk"/>
+		<tag k="highway" v="footway"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="smoothness" v="excellent"/>
+		<tag k="surface" v="concrete"/>
+	</way>
+<way id="845699722">
+		<nd ref="7890150595"/>
+		<nd ref="7890150594"/>
+		<nd ref="7890150593"/>
+		<nd ref="12387443065"/>
+		<nd ref="11628032318"/>
+		<nd ref="12387443064"/>
+		<nd ref="12387443066"/>
+		<nd ref="7890150592"/>
+		<nd ref="12387443067"/>
+		<nd ref="12813272037"/>
+		<tag k="footway" v="sidewalk"/>
+		<tag k="highway" v="footway"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="surface" v="concrete"/>
+	</way>
+<way id="845699723">
+		<nd ref="12813272038"/>
+		<nd ref="12813272039"/>
+		<nd ref="12813272040"/>
+		<nd ref="11160127881"/>
+		<nd ref="12813272041"/>
+		<nd ref="12387443073"/>
+		<nd ref="12813272042"/>
+		<nd ref="7890150597"/>
+		<nd ref="12813272043"/>
+		<nd ref="11160127882"/>
+		<nd ref="7875917749"/>
+		<tag k="footway" v="sidewalk"/>
+		<tag k="highway" v="footway"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="surface" v="concrete"/>
+	</way>
+<way id="860982727">
+		<nd ref="67610675"/>
+		<nd ref="67738656"/>
+		<nd ref="67620389"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="169710"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="918591322">
+		<nd ref="8531266054"/>
+		<nd ref="67627771"/>
+		<nd ref="67650576"/>
+		<nd ref="67681470"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109119"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="918591323">
+		<nd ref="8320648406"/>
+		<nd ref="8531266054"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109119"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="946744618">
+		<nd ref="67639665"/>
+		<nd ref="67637615"/>
+		<nd ref="67663279"/>
+		<nd ref="67651526"/>
+		<nd ref="67648248"/>
+		<nd ref="67678398"/>
+		<nd ref="67706385"/>
+		<nd ref="67682840"/>
+		<nd ref="67693332"/>
+		<nd ref="67649840"/>
+		<nd ref="67691151"/>
+		<nd ref="67643695"/>
+		<nd ref="67716702"/>
+		<nd ref="67645124"/>
+		<nd ref="67685166"/>
+		<nd ref="67698755"/>
+		<nd ref="67650781"/>
+		<nd ref="67625131"/>
+		<nd ref="67665115"/>
+		<nd ref="67649609"/>
+		<nd ref="67627341"/>
+		<nd ref="67635607"/>
+		<nd ref="67644934"/>
+		<nd ref="67712809"/>
+		<nd ref="67714130"/>
+		<nd ref="67674911"/>
+		<nd ref="67656808"/>
+		<nd ref="67634772"/>
+		<nd ref="67631589"/>
+		<nd ref="67698313"/>
+		<nd ref="67626011"/>
+		<nd ref="67629347"/>
+		<nd ref="67717623"/>
+		<nd ref="67661677"/>
+		<nd ref="67676346"/>
+		<nd ref="67639496"/>
+		<nd ref="67695944"/>
+		<nd ref="67632573"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109119"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091316"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="16.8"/>
+	</way>
+<way id="1008749537">
+		<nd ref="9307445583"/>
+		<nd ref="11162082613"/>
+		<nd ref="61318626"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="lane"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="1008749540">
+		<nd ref="3620902830"/>
+		<nd ref="9307445577"/>
+		<nd ref="9307445576"/>
+		<nd ref="9307445583"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle:lanes" v="designated|yes|designated|yes|yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="track"/>
+		<tag k="cycleway:left:oneway" v="-1"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="oneway" v="no"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="smoothness" v="intermediate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="vehicle:lanes" v="no|yes|no|yes|yes"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="1126024385">
+		<nd ref="10296719609"/>
+		<nd ref="61582674"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="motor_vehicle" v="permissive"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1132181347">
+		<nd ref="61318626"/>
+		<nd ref="12201999989"/>
+		<nd ref="61318627"/>
+		<nd ref="1548095784"/>
+		<nd ref="6868606378"/>
+		<nd ref="10556810811"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="lane"/>
+		<tag k="cycleway:both:buffer" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="1164309055">
+		<nd ref="10556810811"/>
+		<nd ref="6868606379"/>
+		<nd ref="2742595194"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="lane"/>
+		<tag k="cycleway:both:buffer" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:left" v="street_side"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="1204453979">
+		<nd ref="61321202"/>
+		<nd ref="7631668798"/>
+		<nd ref="7631668777"/>
+		<nd ref="61329262"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1204796014">
+		<nd ref="61327333"/>
+		<nd ref="7628787169"/>
+		<nd ref="1705293710"/>
+		<nd ref="7628787160"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:left" v="lane"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1233933446">
+		<nd ref="66480560"/>
+		<nd ref="1492440095"/>
+		<nd ref="6524969191"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131203"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1263414144">
+		<nd ref="61582666"/>
+		<nd ref="11738497311"/>
+		<nd ref="11738497312"/>
+		<nd ref="11738455850"/>
+		<nd ref="10296719609"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="massgis:way_id" v="35"/>
+		<tag k="motor_vehicle" v="permissive"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1284209605">
+		<nd ref="61582684"/>
+		<nd ref="10296893109"/>
+		<nd ref="11914134966"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="motor_vehicle" v="permissive"/>
+		<tag k="name" v="Third Street"/>
+	</way>
+<way id="1301639969">
+		<nd ref="12302336348"/>
+		<nd ref="12056325770"/>
+		<nd ref="9251082046"/>
+		<nd ref="12056325771"/>
+		<nd ref="12056325772"/>
+		<nd ref="12056325773"/>
+		<nd ref="12056325774"/>
+		<nd ref="12056325775"/>
+		<nd ref="12056325776"/>
+		<nd ref="12056325777"/>
+		<nd ref="61318626"/>
+		<tag k="highway" v="cycleway"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source:width" v="ARCore"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="5'0&quot;"/>
+	</way>
+<way id="1303371913">
+		<nd ref="12070714176"/>
+		<nd ref="6774279102"/>
+		<nd ref="68386704"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="123657"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="sidewalk" v="right"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100936"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1319858975">
+		<nd ref="12032284556"/>
+		<nd ref="1053541778"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="lane"/>
+		<tag k="cycleway:both" v="lane"/>
+		<tag k="cycleway:both:lane" v="exclusive"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="left;through|right"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="1319858976">
+		<nd ref="1053541773"/>
+		<nd ref="12032284553"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="street_side"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.6"/>
+	</way>
+<way id="1329759664">
+		<nd ref="7626171466"/>
+		<nd ref="12303087608"/>
+		<tag k="footway" v="sidewalk"/>
+		<tag k="highway" v="footway"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1329759665">
+		<nd ref="12303087607"/>
+		<nd ref="7626171461"/>
+		<tag k="footway" v="sidewalk"/>
+		<tag k="highway" v="footway"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1363230730">
+		<nd ref="61325511"/>
+		<nd ref="7634162221"/>
+		<nd ref="4259270975"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1377433754">
+		<nd ref="12754236453"/>
+		<nd ref="11178142876"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1490287790">
+		<nd ref="7628787160"/>
+		<nd ref="2390755485"/>
+		<nd ref="61327328"/>
+		<nd ref="7628787015"/>
+		<nd ref="61328203"/>
+		<nd ref="1705293723"/>
+		<nd ref="61328204"/>
+		<nd ref="6755536519"/>
+		<nd ref="1705293724"/>
+		<nd ref="1705293725"/>
+		<nd ref="61328199"/>
+		<nd ref="7628787163"/>
+		<nd ref="61328201"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="1552160135">
+		<nd ref="9668354862"/>
+		<nd ref="11551860083"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="248"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092815"/>
+	</way>
+<way id="1560658868">
+		<nd ref="11227897787"/>
+		<nd ref="7890150587"/>
+		<nd ref="61317360"/>
+		<nd ref="12754236453"/>
+		<tag k="alt_name" v="3rd Street"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="182982"/>
+		<tag k="name" v="Third Street"/>
+		<tag k="name:wam" v="neeshwe taꝏmâôk"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:backward" v="left|left;through;right"/>
+		<tag k="width" v="14.6"/>
+	</way>
+  </modify>
+</osmChange>

@@ -1,0 +1,742 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615007">
+		<nd ref="61324445"/>
+		<nd ref="7894108749"/>
+		<nd ref="61324447"/>
+		<nd ref="5458235185"/>
+		<nd ref="61324456"/>
+		<nd ref="1708499270"/>
+		<nd ref="61324458"/>
+		<nd ref="61324453"/>
+		<nd ref="61181192"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="parking:left" v="lane"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8615280">
+		<nd ref="61331824"/>
+		<nd ref="5737576852"/>
+		<nd ref="9634429754"/>
+		<nd ref="61333698"/>
+		<nd ref="7703039105"/>
+		<nd ref="9634429755"/>
+		<nd ref="61321378"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8615945">
+		<nd ref="61323088"/>
+		<nd ref="7895629683"/>
+		<nd ref="61329294"/>
+		<nd ref="11229037690"/>
+		<nd ref="5244281085"/>
+		<nd ref="10837661275"/>
+		<nd ref="11106981187"/>
+		<nd ref="11229037687"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8616012">
+		<nd ref="61323791"/>
+		<nd ref="473944935"/>
+		<nd ref="6595183009"/>
+		<nd ref="473944778"/>
+		<nd ref="575433990"/>
+		<nd ref="8251166267"/>
+		<nd ref="7896061683"/>
+		<nd ref="61318520"/>
+		<nd ref="7895635436"/>
+		<nd ref="61318521"/>
+		<nd ref="4531877122"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="parking:left" v="lane"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8652326">
+		<nd ref="61371943"/>
+		<nd ref="7802718885"/>
+		<nd ref="1410174184"/>
+		<nd ref="3053929127"/>
+		<nd ref="61371919"/>
+		<nd ref="8338302923"/>
+		<nd ref="8338302921"/>
+		<nd ref="7752002115"/>
+		<nd ref="61371928"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="143942"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.9"/>
+	</way>
+<way id="8654362">
+		<nd ref="61694028"/>
+		<nd ref="61691105"/>
+		<nd ref="10774035727"/>
+		<nd ref="61695298"/>
+		<nd ref="61690854"/>
+		<nd ref="61689221"/>
+		<nd ref="61691445"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="131531"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008144750"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="8882440">
+		<nd ref="64810974"/>
+		<nd ref="64804468"/>
+		<nd ref="13875705192"/>
+		<nd ref="64742375"/>
+		<nd ref="64795536"/>
+		<nd ref="64789240"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147665"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102359"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8889825">
+		<nd ref="64867412"/>
+		<nd ref="64913592"/>
+		<nd ref="9506736023"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="177225"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8912995">
+		<nd ref="65157697"/>
+		<nd ref="65226379"/>
+		<nd ref="65168920"/>
+		<nd ref="65205742"/>
+		<nd ref="65185331"/>
+		<nd ref="65151331"/>
+		<nd ref="65235655"/>
+		<nd ref="65211698"/>
+		<nd ref="65153524"/>
+		<nd ref="65254189"/>
+		<nd ref="65255517"/>
+		<nd ref="65211445"/>
+		<nd ref="65205662"/>
+		<nd ref="65207773"/>
+		<nd ref="65172687"/>
+		<nd ref="65181832"/>
+		<nd ref="65180429"/>
+		<nd ref="65207156"/>
+		<nd ref="65210026"/>
+		<nd ref="65200391"/>
+		<nd ref="65195751"/>
+		<nd ref="65180849"/>
+		<nd ref="65183043"/>
+		<nd ref="65198377"/>
+		<nd ref="65210058"/>
+		<nd ref="65205534"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8995244">
+		<nd ref="65866179"/>
+		<nd ref="11352771218"/>
+		<nd ref="5472082646"/>
+		<nd ref="5472082641"/>
+		<nd ref="65784308"/>
+		<nd ref="11352771428"/>
+		<nd ref="65892689"/>
+		<nd ref="65813907"/>
+		<nd ref="65762090"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="123479"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090609"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9044978">
+		<nd ref="66554562"/>
+		<nd ref="3933298277"/>
+		<nd ref="66570984"/>
+		<nd ref="3933298278"/>
+		<nd ref="3933298279"/>
+		<nd ref="66579140"/>
+		<nd ref="66583461"/>
+		<nd ref="3933298331"/>
+		<nd ref="3933298332"/>
+		<nd ref="66559474"/>
+		<nd ref="3933298333"/>
+		<nd ref="3933298334"/>
+		<nd ref="66571773"/>
+		<nd ref="66570714"/>
+		<nd ref="66579287"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Windsor Street"/>
+	</way>
+<way id="9045289">
+		<nd ref="66579287"/>
+		<nd ref="66551541"/>
+		<nd ref="66555051"/>
+		<nd ref="66564475"/>
+		<nd ref="66584469"/>
+		<nd ref="66567274"/>
+		<nd ref="66571788"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Windsor Street"/>
+	</way>
+<way id="9071339">
+		<nd ref="66794773"/>
+		<nd ref="66862208"/>
+		<nd ref="66824565"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130223"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091057"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9080077">
+		<nd ref="67003327"/>
+		<nd ref="9654742927"/>
+		<nd ref="9654995071"/>
+		<nd ref="9654995070"/>
+		<nd ref="67013190"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158975"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9101472">
+		<nd ref="67183661"/>
+		<nd ref="67174771"/>
+		<nd ref="67130154"/>
+		<nd ref="67220867"/>
+		<nd ref="67248766"/>
+		<nd ref="67121126"/>
+		<nd ref="67259137"/>
+		<nd ref="67183210"/>
+		<nd ref="67216347"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="168659"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9159375">
+		<nd ref="68028306"/>
+		<nd ref="13136554798"/>
+		<nd ref="68001000"/>
+		<nd ref="5153763493"/>
+		<nd ref="68048328"/>
+		<nd ref="6181721903"/>
+		<nd ref="67974150"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="162120"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100704"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9323820">
+		<nd ref="70039784"/>
+		<nd ref="69963930"/>
+		<nd ref="70051570"/>
+		<nd ref="70258230"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="139038"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9389824">
+		<nd ref="71339662"/>
+		<nd ref="7189258044"/>
+		<nd ref="7892532703"/>
+		<nd ref="7144689604"/>
+		<nd ref="71294417"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="196602"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094422"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9429879">
+		<nd ref="1708499516"/>
+		<nd ref="61181210"/>
+		<nd ref="7669948641"/>
+		<nd ref="1708499569"/>
+		<nd ref="1708499579"/>
+		<nd ref="61181207"/>
+		<nd ref="1708499588"/>
+		<nd ref="61181205"/>
+		<nd ref="7890239391"/>
+		<nd ref="61181228"/>
+		<nd ref="1708499840"/>
+		<nd ref="61181225"/>
+		<nd ref="7894108714"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="208432"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9603742">
+		<nd ref="74663978"/>
+		<nd ref="12420535236"/>
+		<nd ref="74717731"/>
+		<nd ref="74715254"/>
+		<nd ref="12420535260"/>
+		<nd ref="74718853"/>
+		<nd ref="12420535261"/>
+		<nd ref="74442018"/>
+		<nd ref="74563172"/>
+		<nd ref="74482773"/>
+		<nd ref="12420598531"/>
+		<nd ref="74658123"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195271"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9607564">
+		<nd ref="74437643"/>
+		<nd ref="12100736339"/>
+		<nd ref="12333507802"/>
+		<nd ref="74568418"/>
+		<nd ref="12333507796"/>
+		<nd ref="74672005"/>
+		<nd ref="74736087"/>
+		<nd ref="74667955"/>
+		<nd ref="5647961503"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195271"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="30005495">
+		<nd ref="330317793"/>
+		<nd ref="330322092"/>
+		<nd ref="330322620"/>
+		<nd ref="330309619"/>
+		<nd ref="330317259"/>
+		<nd ref="330311704"/>
+		<nd ref="330301464"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176373"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="30007012">
+		<nd ref="330301464"/>
+		<nd ref="330295711"/>
+		<nd ref="330321843"/>
+		<nd ref="330289812"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176373"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="459634743">
+		<nd ref="61328530"/>
+		<nd ref="11229037689"/>
+		<nd ref="11986885329"/>
+		<nd ref="11106989932"/>
+		<nd ref="11229037687"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="459651675">
+		<nd ref="4531877122"/>
+		<nd ref="7895635424"/>
+		<nd ref="61318534"/>
+		<nd ref="7895635410"/>
+		<nd ref="9714503335"/>
+		<nd ref="9714503334"/>
+		<nd ref="9714503420"/>
+		<nd ref="9714503336"/>
+		<nd ref="9714503331"/>
+		<nd ref="9714503337"/>
+		<nd ref="9714503338"/>
+		<nd ref="9714503333"/>
+		<nd ref="9714503339"/>
+		<nd ref="9714503332"/>
+		<nd ref="7706090728"/>
+		<nd ref="7631026769"/>
+		<nd ref="61326649"/>
+		<nd ref="7896061612"/>
+		<nd ref="4554490261"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="459651678">
+		<nd ref="4554490261"/>
+		<nd ref="7896061599"/>
+		<nd ref="61326821"/>
+		<nd ref="7896061586"/>
+		<nd ref="61328530"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="627468519">
+		<nd ref="61321378"/>
+		<nd ref="7641829757"/>
+		<nd ref="1068396416"/>
+		<nd ref="61327121"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="825975911">
+		<nd ref="74469550"/>
+		<nd ref="12288708937"/>
+		<nd ref="74657749"/>
+		<nd ref="74445881"/>
+		<nd ref="74466968"/>
+		<nd ref="74521652"/>
+		<nd ref="74471280"/>
+		<nd ref="74636504"/>
+		<nd ref="74620120"/>
+		<nd ref="74697322"/>
+		<nd ref="12377076145"/>
+		<nd ref="74755706"/>
+		<nd ref="12377076169"/>
+		<nd ref="74466699"/>
+		<nd ref="12377076163"/>
+		<nd ref="74536694"/>
+		<nd ref="12377076162"/>
+		<nd ref="74625324"/>
+		<nd ref="74663978"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195271"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="825975931">
+		<nd ref="5647961503"/>
+		<nd ref="74469550"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195271"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1096522362">
+		<nd ref="67013190"/>
+		<nd ref="9654995072"/>
+		<nd ref="67026546"/>
+		<nd ref="9655078381"/>
+		<nd ref="9655078380"/>
+		<nd ref="67008286"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="158975"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1192508717">
+		<nd ref="61181192"/>
+		<nd ref="61181213"/>
+		<nd ref="1708499507"/>
+		<nd ref="1708499512"/>
+		<nd ref="1708499516"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="208432"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1208017434">
+		<nd ref="61327121"/>
+		<nd ref="61327111"/>
+		<nd ref="575435135"/>
+		<nd ref="1068396446"/>
+		<nd ref="61323791"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1212689405">
+		<nd ref="61324445"/>
+		<nd ref="7894108747"/>
+		<nd ref="1881894890"/>
+		<nd ref="61325463"/>
+		<nd ref="1881894551"/>
+		<nd ref="61323090"/>
+		<nd ref="1881894502"/>
+		<nd ref="61323093"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="lane"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1212689406">
+		<nd ref="61323093"/>
+		<nd ref="1881894500"/>
+		<nd ref="61323088"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="157207"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1305485474">
+		<nd ref="12091186098"/>
+		<nd ref="61171880"/>
+		<tag k="highway" v="cycleway"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1305485475">
+		<nd ref="12091186098"/>
+		<nd ref="12091186100"/>
+		<nd ref="12091186101"/>
+		<nd ref="12091186102"/>
+		<nd ref="12327776477"/>
+		<nd ref="12091186103"/>
+		<nd ref="61181091"/>
+		<tag k="highway" v="cycleway"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="5'0&quot;"/>
+	</way>
+<way id="1305485477">
+		<nd ref="61181091"/>
+		<nd ref="12091186108"/>
+		<nd ref="12091186110"/>
+		<nd ref="12091186109"/>
+		<nd ref="7894108714"/>
+		<tag k="highway" v="cycleway"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="5'0&quot;"/>
+	</way>
+<way id="1305485483">
+		<nd ref="7894108714"/>
+		<nd ref="12091186113"/>
+		<nd ref="61171880"/>
+		<nd ref="61181091"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway" v="separate"/>
+		<tag k="highway" v="unclassified"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="208432"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Windsor Street"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

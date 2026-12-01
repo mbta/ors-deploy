@@ -1,0 +1,1014 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8891350">
+		<nd ref="64873358"/>
+		<nd ref="64825526"/>
+		<nd ref="64810759"/>
+		<nd ref="64861548"/>
+		<nd ref="11927282572"/>
+		<nd ref="64924365"/>
+		<nd ref="11927282639"/>
+		<nd ref="11929564865"/>
+		<nd ref="69343075"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8891592">
+		<nd ref="64931639"/>
+		<nd ref="13121392887"/>
+		<nd ref="328284340"/>
+		<nd ref="8213423443"/>
+		<nd ref="8659220387"/>
+		<nd ref="64846034"/>
+		<nd ref="11510246197"/>
+		<nd ref="64930434"/>
+		<nd ref="11510246214"/>
+		<nd ref="64838953"/>
+		<nd ref="64840771"/>
+		<nd ref="64873358"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182399"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8951384">
+		<nd ref="65533279"/>
+		<nd ref="65536487"/>
+		<nd ref="65562815"/>
+		<nd ref="6620377750"/>
+		<nd ref="65554478"/>
+		<nd ref="6881489096"/>
+		<nd ref="65539329"/>
+		<nd ref="6881489093"/>
+		<nd ref="65566678"/>
+		<nd ref="65569216"/>
+		<nd ref="65555415"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203638"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="8951628">
+		<nd ref="65572871"/>
+		<nd ref="65567126"/>
+		<nd ref="65534703"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203638"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="8951837">
+		<nd ref="65550467"/>
+		<nd ref="65534069"/>
+		<nd ref="65528684"/>
+		<nd ref="65573966"/>
+		<nd ref="65567496"/>
+		<nd ref="65529630"/>
+		<nd ref="65559298"/>
+		<nd ref="65553616"/>
+		<nd ref="65538361"/>
+		<nd ref="65547729"/>
+		<nd ref="65538110"/>
+		<nd ref="1081320700"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203638"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="8951928">
+		<nd ref="65555415"/>
+		<nd ref="65539442"/>
+		<nd ref="65572871"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203638"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="8959942">
+		<nd ref="65552290"/>
+		<nd ref="11728812671"/>
+		<nd ref="14168684732"/>
+		<nd ref="65603641"/>
+		<nd ref="14168684739"/>
+		<nd ref="11890772701"/>
+		<nd ref="65568570"/>
+		<nd ref="65582656"/>
+		<nd ref="65583927"/>
+		<nd ref="65577376"/>
+		<nd ref="65607535"/>
+		<nd ref="65604532"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107347"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102743"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9034858">
+		<nd ref="66370556"/>
+		<nd ref="66376562"/>
+		<nd ref="66360869"/>
+		<nd ref="66399703"/>
+		<nd ref="66324565"/>
+		<nd ref="66394011"/>
+		<nd ref="66350691"/>
+		<nd ref="66390583"/>
+		<nd ref="66398119"/>
+		<nd ref="66404362"/>
+		<nd ref="5895525918"/>
+		<nd ref="66404964"/>
+		<nd ref="66338690"/>
+		<nd ref="66348329"/>
+		<nd ref="7912733259"/>
+		<nd ref="66402301"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147049"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102854"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9041792">
+		<nd ref="66526530"/>
+		<nd ref="9877626810"/>
+		<nd ref="66517393"/>
+		<nd ref="66517723"/>
+		<nd ref="66527856"/>
+		<nd ref="66529222"/>
+		<nd ref="66538304"/>
+		<nd ref="66521174"/>
+		<nd ref="66515756"/>
+		<nd ref="66522096"/>
+		<nd ref="66517211"/>
+		<nd ref="66514774"/>
+		<nd ref="66544604"/>
+		<nd ref="66516582"/>
+		<nd ref="66521195"/>
+		<nd ref="66533475"/>
+		<nd ref="7536907089"/>
+		<nd ref="5890305943"/>
+		<nd ref="66517946"/>
+		<nd ref="66538683"/>
+		<nd ref="66513285"/>
+		<nd ref="66512735"/>
+		<nd ref="66508398"/>
+		<nd ref="66515538"/>
+		<nd ref="66528294"/>
+		<nd ref="66521386"/>
+		<nd ref="66542217"/>
+		<nd ref="66509578"/>
+		<nd ref="66512677"/>
+		<nd ref="66518611"/>
+		<nd ref="66509714"/>
+		<nd ref="66511671"/>
+		<nd ref="66516250"/>
+		<nd ref="7440590489"/>
+		<nd ref="66521943"/>
+		<nd ref="66532537"/>
+		<nd ref="66528779"/>
+		<nd ref="9933969794"/>
+		<nd ref="66511560"/>
+		<nd ref="66512756"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9041926">
+		<nd ref="66515036"/>
+		<nd ref="66539426"/>
+		<nd ref="5472952483"/>
+		<nd ref="66538440"/>
+		<nd ref="5472952475"/>
+		<nd ref="9877626807"/>
+		<nd ref="66512300"/>
+		<nd ref="5472952477"/>
+		<nd ref="9877626806"/>
+		<nd ref="8620958493"/>
+		<nd ref="66531156"/>
+		<nd ref="7911571614"/>
+		<nd ref="66541869"/>
+		<nd ref="9877626805"/>
+		<nd ref="66515292"/>
+		<nd ref="66518778"/>
+		<nd ref="66532346"/>
+		<nd ref="66544708"/>
+		<nd ref="66528714"/>
+		<nd ref="66538559"/>
+		<nd ref="66524673"/>
+		<nd ref="7911571616"/>
+		<nd ref="66504207"/>
+		<nd ref="7911571624"/>
+		<nd ref="66542439"/>
+		<nd ref="66521275"/>
+		<nd ref="66514552"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9042001">
+		<nd ref="66516874"/>
+		<nd ref="66532854"/>
+		<nd ref="66509740"/>
+		<nd ref="66540751"/>
+		<nd ref="66527552"/>
+		<nd ref="5477530199"/>
+		<nd ref="66520526"/>
+		<nd ref="66520853"/>
+		<nd ref="66541027"/>
+		<nd ref="7513641909"/>
+		<nd ref="7513641917"/>
+		<nd ref="66530501"/>
+		<nd ref="10032454670"/>
+		<nd ref="66539144"/>
+		<nd ref="6759511253"/>
+		<nd ref="6759511248"/>
+		<nd ref="66512759"/>
+		<nd ref="66525678"/>
+		<nd ref="5477530202"/>
+		<nd ref="5477530207"/>
+		<nd ref="66535216"/>
+		<nd ref="66519595"/>
+		<nd ref="6769092330"/>
+		<nd ref="66531135"/>
+		<nd ref="66504250"/>
+		<nd ref="66509210"/>
+		<nd ref="66516117"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9042003">
+		<nd ref="66514552"/>
+		<nd ref="66527628"/>
+		<nd ref="4474513647"/>
+		<nd ref="66516627"/>
+		<nd ref="6878170923"/>
+		<nd ref="66545087"/>
+		<nd ref="66525621"/>
+		<nd ref="66507902"/>
+		<nd ref="66535059"/>
+		<nd ref="66504538"/>
+		<nd ref="66501625"/>
+		<nd ref="66535530"/>
+		<nd ref="66524577"/>
+		<nd ref="6771718950"/>
+		<nd ref="13938348141"/>
+		<nd ref="66544322"/>
+		<nd ref="6869264674"/>
+		<nd ref="66510966"/>
+		<nd ref="66516124"/>
+		<nd ref="6869284985"/>
+		<nd ref="66502529"/>
+		<nd ref="66516407"/>
+		<nd ref="6869264664"/>
+		<nd ref="6869264673"/>
+		<nd ref="66534544"/>
+		<nd ref="66518650"/>
+		<nd ref="7539474382"/>
+		<nd ref="66528185"/>
+		<nd ref="66544160"/>
+		<nd ref="66506309"/>
+		<nd ref="66510278"/>
+		<nd ref="66539069"/>
+		<nd ref="66540427"/>
+		<nd ref="66524086"/>
+		<nd ref="66526594"/>
+		<nd ref="66536534"/>
+		<nd ref="66517088"/>
+		<nd ref="66537096"/>
+		<nd ref="6772321974"/>
+		<nd ref="66524572"/>
+		<nd ref="66532667"/>
+		<nd ref="66532703"/>
+		<nd ref="66538065"/>
+		<nd ref="66523046"/>
+		<nd ref="66525728"/>
+		<nd ref="66516799"/>
+		<nd ref="66516083"/>
+		<nd ref="66517635"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9042263">
+		<nd ref="66516117"/>
+		<nd ref="66516606"/>
+		<nd ref="66534919"/>
+		<nd ref="66517160"/>
+		<nd ref="66543845"/>
+		<nd ref="13714829494"/>
+		<nd ref="10003352351"/>
+		<nd ref="10003397733"/>
+		<nd ref="66534483"/>
+		<nd ref="66517880"/>
+		<nd ref="66540621"/>
+		<nd ref="66518786"/>
+		<nd ref="6580851818"/>
+		<nd ref="66507754"/>
+		<nd ref="6580851819"/>
+		<nd ref="7907348374"/>
+		<nd ref="66534150"/>
+		<nd ref="66543436"/>
+		<nd ref="66543821"/>
+		<nd ref="10032454555"/>
+		<nd ref="66539681"/>
+		<nd ref="66522710"/>
+		<nd ref="66508286"/>
+		<nd ref="66516444"/>
+		<nd ref="9877626808"/>
+		<nd ref="66534825"/>
+		<nd ref="66515791"/>
+		<nd ref="6773789139"/>
+		<nd ref="66515601"/>
+		<nd ref="7520673503"/>
+		<nd ref="66524483"/>
+		<nd ref="66526190"/>
+		<nd ref="66528669"/>
+		<nd ref="66533047"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9109107">
+		<nd ref="67378509"/>
+		<nd ref="67386231"/>
+		<nd ref="67388810"/>
+		<nd ref="8582433969"/>
+		<nd ref="67376851"/>
+		<nd ref="67390108"/>
+		<nd ref="67374182"/>
+		<nd ref="67383454"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119809"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="ref" v="MA 115"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9109135">
+		<nd ref="66517635"/>
+		<nd ref="67382410"/>
+		<nd ref="67379965"/>
+		<nd ref="67384910"/>
+		<nd ref="67379888"/>
+		<nd ref="67378430"/>
+		<nd ref="67390118"/>
+		<nd ref="67376948"/>
+		<nd ref="67373754"/>
+		<nd ref="67384453"/>
+		<nd ref="67372735"/>
+		<nd ref="67379124"/>
+		<nd ref="7911557115"/>
+		<nd ref="67385506"/>
+		<nd ref="67388462"/>
+		<nd ref="7602054298"/>
+		<nd ref="67387041"/>
+		<nd ref="327937639"/>
+		<nd ref="7425395500"/>
+		<nd ref="67391123"/>
+		<nd ref="8543014946"/>
+		<nd ref="8543014989"/>
+		<nd ref="67376781"/>
+		<nd ref="8543014988"/>
+		<nd ref="2715690114"/>
+		<nd ref="67384496"/>
+		<nd ref="67391519"/>
+		<nd ref="6869557759"/>
+		<nd ref="5887330701"/>
+		<nd ref="67385985"/>
+		<nd ref="67374253"/>
+		<nd ref="67376277"/>
+		<nd ref="67386223"/>
+		<nd ref="2715690131"/>
+		<nd ref="67378469"/>
+		<nd ref="6755777656"/>
+		<nd ref="67372529"/>
+		<nd ref="8624533540"/>
+		<nd ref="67372703"/>
+		<nd ref="6755777669"/>
+		<nd ref="67387668"/>
+		<nd ref="6755777674"/>
+		<nd ref="6755777683"/>
+		<nd ref="67374852"/>
+		<nd ref="2715690138"/>
+		<nd ref="67371698"/>
+		<nd ref="5895934298"/>
+		<nd ref="2715690139"/>
+		<nd ref="7187323743"/>
+		<nd ref="8582407351"/>
+		<nd ref="7229545654"/>
+		<nd ref="67372317"/>
+		<nd ref="67384969"/>
+		<nd ref="67386977"/>
+		<nd ref="67392261"/>
+		<nd ref="8370406887"/>
+		<nd ref="67387784"/>
+		<nd ref="8370406889"/>
+		<nd ref="6866193066"/>
+		<nd ref="6757301109"/>
+		<nd ref="67380789"/>
+		<nd ref="67382075"/>
+		<nd ref="67377917"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119809"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9109136">
+		<nd ref="67383454"/>
+		<nd ref="67371706"/>
+		<nd ref="8522863657"/>
+		<nd ref="8620605963"/>
+		<nd ref="8620605950"/>
+		<nd ref="67375795"/>
+		<nd ref="67382323"/>
+		<nd ref="67377747"/>
+		<nd ref="67371809"/>
+		<nd ref="67390261"/>
+		<nd ref="67375079"/>
+		<nd ref="67385025"/>
+		<nd ref="6756022699"/>
+		<nd ref="6756022700"/>
+		<nd ref="67390604"/>
+		<nd ref="67381020"/>
+		<nd ref="67385445"/>
+		<nd ref="67390295"/>
+		<nd ref="67377089"/>
+		<nd ref="9535974455"/>
+		<nd ref="6756022702"/>
+		<nd ref="6871181738"/>
+		<nd ref="67389072"/>
+		<nd ref="67374011"/>
+		<nd ref="67372685"/>
+		<nd ref="67376891"/>
+		<nd ref="67374084"/>
+		<nd ref="67376817"/>
+		<nd ref="67378296"/>
+		<nd ref="67385895"/>
+		<nd ref="67371293"/>
+		<nd ref="6598066108"/>
+		<nd ref="10302188460"/>
+		<nd ref="67380716"/>
+		<nd ref="67377412"/>
+		<nd ref="67371864"/>
+		<nd ref="67374834"/>
+		<nd ref="67388846"/>
+		<nd ref="67383600"/>
+		<nd ref="67381987"/>
+		<nd ref="67380956"/>
+		<nd ref="8538045409"/>
+		<nd ref="67386342"/>
+		<nd ref="8538045408"/>
+		<nd ref="8538045410"/>
+		<nd ref="8538045407"/>
+		<nd ref="67382986"/>
+		<nd ref="8538045406"/>
+		<nd ref="8538045411"/>
+		<nd ref="8538045413"/>
+		<nd ref="8538045412"/>
+		<nd ref="67386958"/>
+		<nd ref="67371027"/>
+		<nd ref="7907946891"/>
+		<nd ref="67392021"/>
+		<nd ref="8538045416"/>
+		<nd ref="8538045417"/>
+		<nd ref="8538045415"/>
+		<nd ref="67378236"/>
+		<nd ref="8538045418"/>
+		<nd ref="8538045419"/>
+		<nd ref="67373273"/>
+		<nd ref="67390078"/>
+		<nd ref="67391361"/>
+		<nd ref="67382120"/>
+		<nd ref="8538045414"/>
+		<nd ref="6877414584"/>
+		<nd ref="67381582"/>
+		<nd ref="67390329"/>
+		<nd ref="7204963886"/>
+		<nd ref="6598060835"/>
+		<nd ref="67381455"/>
+		<nd ref="67371504"/>
+		<nd ref="67388362"/>
+		<nd ref="67372090"/>
+		<nd ref="67375770"/>
+		<nd ref="67391442"/>
+		<nd ref="67371454"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119809"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9429708">
+		<nd ref="61170988"/>
+		<nd ref="1036547203"/>
+		<nd ref="7890532729"/>
+		<nd ref="71915250"/>
+		<nd ref="5244908159"/>
+		<nd ref="71947575"/>
+		<nd ref="7890532692"/>
+		<nd ref="71929272"/>
+		<nd ref="71952831"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="motor_vehicle:conditional" v="private @ (Mo-Su 07:00-09:00,16:00-18:00)"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.9"/>
+	</way>
+<way id="9522088">
+		<nd ref="73424160"/>
+		<nd ref="9625344408"/>
+		<nd ref="9625344409"/>
+		<nd ref="73418863"/>
+		<nd ref="73425632"/>
+		<nd ref="5912912268"/>
+		<nd ref="73396642"/>
+		<nd ref="73433903"/>
+		<nd ref="73429636"/>
+		<nd ref="5914904225"/>
+		<nd ref="73384382"/>
+		<nd ref="5914904224"/>
+		<nd ref="5914904223"/>
+		<nd ref="5914904226"/>
+		<nd ref="73379214"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Village Street"/>
+	</way>
+<way id="9522383">
+		<nd ref="73446545"/>
+		<nd ref="5912749032"/>
+		<nd ref="5912749030"/>
+		<nd ref="73418608"/>
+		<nd ref="5912749029"/>
+		<nd ref="73444098"/>
+		<nd ref="73436266"/>
+		<nd ref="10574449078"/>
+		<nd ref="73362915"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9588498">
+		<nd ref="74405136"/>
+		<nd ref="74367767"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="197910"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094832"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9605366">
+		<nd ref="74474655"/>
+		<nd ref="12583066210"/>
+		<nd ref="74459611"/>
+		<nd ref="12583066211"/>
+		<nd ref="74476447"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="181949"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="265969058">
+		<nd ref="67378509"/>
+		<nd ref="8296271999"/>
+		<nd ref="67387298"/>
+		<nd ref="12097477952"/>
+		<nd ref="67373122"/>
+		<nd ref="67377034"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119809"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="511255850">
+		<nd ref="73378540"/>
+		<nd ref="5001452444"/>
+		<nd ref="13545090415"/>
+		<nd ref="5891466201"/>
+		<nd ref="73365288"/>
+		<nd ref="5001452439"/>
+		<nd ref="5912742481"/>
+		<nd ref="73362915"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="511255875">
+		<nd ref="73362915"/>
+		<nd ref="5912742482"/>
+		<nd ref="5001452493"/>
+		<nd ref="5001455428"/>
+		<nd ref="13545090416"/>
+		<nd ref="5912742480"/>
+		<nd ref="73378540"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="570962755">
+		<nd ref="66533047"/>
+		<nd ref="6616053918"/>
+		<nd ref="66506609"/>
+		<nd ref="66514890"/>
+		<nd ref="66512953"/>
+		<nd ref="7440733431"/>
+		<nd ref="7440733421"/>
+		<nd ref="66532683"/>
+		<nd ref="7260301892"/>
+		<nd ref="7908024664"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="595400978">
+		<nd ref="65569519"/>
+		<nd ref="65555448"/>
+		<nd ref="65561811"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="203638"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="595400985">
+		<nd ref="65561811"/>
+		<nd ref="65568152"/>
+		<nd ref="65536440"/>
+		<nd ref="65550467"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203638"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="624592518">
+		<nd ref="66417128"/>
+		<nd ref="66327648"/>
+		<nd ref="66407846"/>
+		<nd ref="66389218"/>
+		<nd ref="66361278"/>
+		<nd ref="66368124"/>
+		<nd ref="66392625"/>
+		<nd ref="66401306"/>
+		<nd ref="66341453"/>
+		<nd ref="66419816"/>
+		<nd ref="66343740"/>
+		<nd ref="66365800"/>
+		<nd ref="6877903784"/>
+		<nd ref="5895525914"/>
+		<nd ref="66405502"/>
+		<nd ref="66363437"/>
+		<nd ref="5895525911"/>
+		<nd ref="66333631"/>
+		<nd ref="66364462"/>
+		<nd ref="66318819"/>
+		<nd ref="66326366"/>
+		<nd ref="66319141"/>
+		<nd ref="66386021"/>
+		<nd ref="66381453"/>
+		<nd ref="66376172"/>
+		<nd ref="66357079"/>
+		<nd ref="66332241"/>
+		<nd ref="66324746"/>
+		<nd ref="66402640"/>
+		<nd ref="66376138"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147049"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102854"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="634554176">
+		<nd ref="67371454"/>
+		<nd ref="67383019"/>
+		<nd ref="67372853"/>
+		<nd ref="67382924"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119809"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="634554177">
+		<nd ref="67374890"/>
+		<nd ref="5987988848"/>
+		<nd ref="67371454"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="665939183">
+		<nd ref="67377917"/>
+		<nd ref="67376263"/>
+		<nd ref="67373946"/>
+		<nd ref="67376764"/>
+		<nd ref="67392382"/>
+		<nd ref="67379394"/>
+		<nd ref="67382970"/>
+		<nd ref="67391141"/>
+		<nd ref="67383532"/>
+		<nd ref="67376618"/>
+		<nd ref="8109285598"/>
+		<nd ref="67375409"/>
+		<nd ref="67372277"/>
+		<nd ref="67376981"/>
+		<nd ref="67386769"/>
+		<nd ref="67371459"/>
+		<nd ref="67387698"/>
+		<nd ref="67371396"/>
+		<nd ref="67387010"/>
+		<nd ref="8310483247"/>
+		<nd ref="67370934"/>
+		<nd ref="67391836"/>
+		<nd ref="6605260578"/>
+		<nd ref="7218253385"/>
+		<nd ref="67390278"/>
+		<nd ref="67377463"/>
+		<nd ref="2572275089"/>
+		<nd ref="67372478"/>
+		<nd ref="67391420"/>
+		<nd ref="67388786"/>
+		<nd ref="67371549"/>
+		<nd ref="8522863654"/>
+		<nd ref="67390842"/>
+		<nd ref="67381744"/>
+		<nd ref="2572275079"/>
+		<nd ref="67371898"/>
+		<nd ref="67387001"/>
+		<nd ref="67388999"/>
+		<nd ref="67377034"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="814408592">
+		<nd ref="65534703"/>
+		<nd ref="65538331"/>
+		<nd ref="65528954"/>
+		<nd ref="65544165"/>
+		<nd ref="6908061600"/>
+		<nd ref="65531945"/>
+		<nd ref="65544023"/>
+		<nd ref="65539050"/>
+		<nd ref="65538495"/>
+		<nd ref="65544741"/>
+		<nd ref="65569519"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203638"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="937342825">
+		<nd ref="8685060461"/>
+		<nd ref="66516874"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="937342826">
+		<nd ref="66512756"/>
+		<nd ref="66522931"/>
+		<nd ref="9933969795"/>
+		<nd ref="66510558"/>
+		<nd ref="66514718"/>
+		<nd ref="66517324"/>
+		<nd ref="66517745"/>
+		<nd ref="66532800"/>
+		<nd ref="66536070"/>
+		<nd ref="66537141"/>
+		<nd ref="66518568"/>
+		<nd ref="66542415"/>
+		<nd ref="66519073"/>
+		<nd ref="66507438"/>
+		<nd ref="66514017"/>
+		<nd ref="9877626809"/>
+		<nd ref="5477486662"/>
+		<nd ref="66539056"/>
+		<nd ref="66515920"/>
+		<nd ref="6877988583"/>
+		<nd ref="66517110"/>
+		<nd ref="7733512288"/>
+		<nd ref="66530523"/>
+		<nd ref="66503497"/>
+		<nd ref="8685060461"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="1232754146">
+		<nd ref="61321377"/>
+		<nd ref="11435634627"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="pedestrian"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="153864"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="5.2"/>
+	</way>
+<way id="1264038751">
+		<nd ref="73446545"/>
+		<nd ref="5912749034"/>
+		<nd ref="5912749035"/>
+		<nd ref="5912749031"/>
+		<nd ref="73388968"/>
+		<nd ref="5912749036"/>
+		<nd ref="5912749037"/>
+		<nd ref="5912749038"/>
+		<nd ref="5912749039"/>
+		<nd ref="73380587"/>
+		<nd ref="73424160"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Village Street"/>
+	</way>
+<way id="1321711310">
+		<nd ref="11435634627"/>
+		<nd ref="12230555442"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="pedestrian"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="153864"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="5.2"/>
+	</way>
+<way id="1476779449">
+		<nd ref="7908024664"/>
+		<nd ref="66514763"/>
+		<nd ref="66514372"/>
+		<nd ref="7908024669"/>
+		<nd ref="66508457"/>
+		<nd ref="66536418"/>
+		<nd ref="66515036"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="120873"/>
+		<tag k="name" v="Village Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090954"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>

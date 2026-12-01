@@ -1,0 +1,553 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615716">
+		<nd ref="61326852"/>
+		<nd ref="61326387"/>
+		<nd ref="61326394"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="49"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+	</way>
+<way id="8884597">
+		<nd ref="64810073"/>
+		<nd ref="7144868324"/>
+		<nd ref="64740696"/>
+		<nd ref="64761188"/>
+		<nd ref="64740194"/>
+		<nd ref="64768028"/>
+		<nd ref="64739738"/>
+		<nd ref="64790041"/>
+		<nd ref="64782872"/>
+		<nd ref="64791910"/>
+		<nd ref="64755929"/>
+		<nd ref="64785643"/>
+		<nd ref="64796080"/>
+		<nd ref="64760597"/>
+		<nd ref="64787841"/>
+		<nd ref="64746288"/>
+		<nd ref="64761136"/>
+		<nd ref="64740194"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176232"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102359"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8990531">
+		<nd ref="65695827"/>
+		<nd ref="65681460"/>
+		<nd ref="65686534"/>
+		<nd ref="65663174"/>
+		<nd ref="65617265"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="112066"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102548"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9044629">
+		<nd ref="66569422"/>
+		<nd ref="1489274681"/>
+		<nd ref="1922527082"/>
+		<nd ref="1922527060"/>
+		<nd ref="66568015"/>
+		<nd ref="66559356"/>
+		<nd ref="66554250"/>
+		<nd ref="66553206"/>
+		<nd ref="66582386"/>
+		<nd ref="66564463"/>
+		<nd ref="66553903"/>
+		<nd ref="66563486"/>
+		<nd ref="66551763"/>
+		<nd ref="66561821"/>
+		<nd ref="66576953"/>
+		<nd ref="66580916"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="178"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091015"/>
+	</way>
+<way id="9389463">
+		<nd ref="71210898"/>
+		<nd ref="71302236"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="8.6"/>
+	</way>
+<way id="9389567">
+		<nd ref="71240899"/>
+		<nd ref="2469040383"/>
+		<nd ref="11184197098"/>
+		<nd ref="11218175766"/>
+		<nd ref="71266891"/>
+		<nd ref="71333535"/>
+		<nd ref="71331480"/>
+		<nd ref="71240146"/>
+		<nd ref="71358864"/>
+		<nd ref="71221591"/>
+		<nd ref="71260576"/>
+		<nd ref="71352119"/>
+		<nd ref="71240962"/>
+		<nd ref="71315755"/>
+		<nd ref="71250465"/>
+		<nd ref="71372161"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="9389568">
+		<nd ref="71366320"/>
+		<nd ref="7161775948"/>
+		<nd ref="71343784"/>
+		<nd ref="7161775958"/>
+		<nd ref="71330194"/>
+		<nd ref="8277090315"/>
+		<nd ref="71258201"/>
+		<nd ref="71288411"/>
+		<nd ref="71287547"/>
+		<nd ref="71318868"/>
+		<nd ref="71257947"/>
+		<nd ref="8277090307"/>
+		<nd ref="71284819"/>
+		<nd ref="71314276"/>
+		<nd ref="71370150"/>
+		<nd ref="71326863"/>
+		<nd ref="71300833"/>
+		<nd ref="71360654"/>
+		<nd ref="7071571981"/>
+		<nd ref="7071595187"/>
+		<nd ref="71351013"/>
+		<nd ref="7979747159"/>
+		<nd ref="12573807557"/>
+		<nd ref="71319550"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="9389855">
+		<nd ref="71298990"/>
+		<nd ref="71322241"/>
+		<nd ref="71315633"/>
+		<nd ref="71308740"/>
+		<nd ref="71331689"/>
+		<nd ref="71256455"/>
+		<nd ref="9050546575"/>
+		<nd ref="71252719"/>
+		<nd ref="71263188"/>
+		<nd ref="71320330"/>
+		<nd ref="71310235"/>
+		<nd ref="71253243"/>
+		<nd ref="71267324"/>
+		<nd ref="71344402"/>
+		<nd ref="71321329"/>
+		<nd ref="71258873"/>
+		<nd ref="71244643"/>
+		<nd ref="71317221"/>
+		<nd ref="71240876"/>
+		<nd ref="71301999"/>
+		<nd ref="71325905"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="9389858">
+		<nd ref="71372161"/>
+		<nd ref="71323061"/>
+		<nd ref="71266083"/>
+		<nd ref="71283114"/>
+		<nd ref="71371218"/>
+		<nd ref="71261345"/>
+		<nd ref="71292305"/>
+		<nd ref="71273640"/>
+		<nd ref="71306595"/>
+		<nd ref="71340629"/>
+		<nd ref="71288050"/>
+		<nd ref="71249992"/>
+		<nd ref="71277163"/>
+		<nd ref="71257119"/>
+		<nd ref="71375124"/>
+		<nd ref="71298443"/>
+		<nd ref="71241096"/>
+		<nd ref="11218175765"/>
+		<nd ref="11184197099"/>
+		<nd ref="71240899"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="9389914">
+		<nd ref="71270044"/>
+		<nd ref="71278476"/>
+		<nd ref="71241243"/>
+		<nd ref="71302565"/>
+		<nd ref="71263508"/>
+		<nd ref="71308751"/>
+		<nd ref="71305365"/>
+		<nd ref="71261994"/>
+		<nd ref="8790796895"/>
+		<nd ref="71371385"/>
+		<nd ref="8790796894"/>
+		<nd ref="71219836"/>
+		<nd ref="71250551"/>
+		<nd ref="71290734"/>
+		<nd ref="71210898"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="8.6"/>
+	</way>
+<way id="9390758">
+		<nd ref="71325905"/>
+		<nd ref="71258794"/>
+		<nd ref="71262348"/>
+		<nd ref="71341670"/>
+		<nd ref="71354595"/>
+		<nd ref="71284207"/>
+		<nd ref="71259857"/>
+		<nd ref="7145392510"/>
+		<nd ref="71316150"/>
+		<nd ref="2752510840"/>
+		<nd ref="71256677"/>
+		<nd ref="71359627"/>
+		<nd ref="71298990"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="9390895">
+		<nd ref="65508626"/>
+		<nd ref="71301604"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="layer" v="1"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="concrete"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="9589410">
+		<nd ref="74291703"/>
+		<nd ref="3453159711"/>
+		<nd ref="3840893247"/>
+		<nd ref="74319196"/>
+		<nd ref="74331278"/>
+		<nd ref="74301877"/>
+		<nd ref="9607705511"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="no"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="sidewalk:left" v="yes"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="91892658">
+		<nd ref="71221053"/>
+		<nd ref="14204778657"/>
+		<nd ref="13550974446"/>
+		<nd ref="14195727219"/>
+		<nd ref="71249746"/>
+		<nd ref="71316990"/>
+		<nd ref="14195727352"/>
+		<nd ref="14195727222"/>
+		<nd ref="71300310"/>
+		<nd ref="71256587"/>
+		<nd ref="71326926"/>
+		<nd ref="71225005"/>
+		<nd ref="71347432"/>
+		<nd ref="71262636"/>
+		<nd ref="71338782"/>
+		<nd ref="71242703"/>
+		<nd ref="71374935"/>
+		<nd ref="71332637"/>
+		<nd ref="71270760"/>
+		<nd ref="71342337"/>
+		<nd ref="71370775"/>
+		<nd ref="14195727332"/>
+		<nd ref="71321216"/>
+		<nd ref="71369053"/>
+		<nd ref="71261168"/>
+		<nd ref="9050056678"/>
+		<nd ref="71266069"/>
+		<nd ref="71243521"/>
+		<nd ref="71360561"/>
+		<nd ref="14195727338"/>
+		<nd ref="71357662"/>
+		<nd ref="71250482"/>
+		<nd ref="71379061"/>
+		<nd ref="71274364"/>
+		<nd ref="71258464"/>
+		<nd ref="71317009"/>
+		<nd ref="14122506733"/>
+		<nd ref="71271159"/>
+		<nd ref="7144734632"/>
+		<nd ref="71358929"/>
+		<nd ref="71348680"/>
+		<nd ref="14195727264"/>
+		<nd ref="71304546"/>
+		<nd ref="71358383"/>
+		<nd ref="13378121305"/>
+		<nd ref="13378110800"/>
+		<nd ref="13378121320"/>
+		<nd ref="7885808425"/>
+		<nd ref="71294417"/>
+		<nd ref="7885808426"/>
+		<nd ref="71263724"/>
+		<nd ref="7885808409"/>
+		<nd ref="9050546601"/>
+		<nd ref="71346996"/>
+		<nd ref="9050546576"/>
+		<nd ref="8320815885"/>
+		<nd ref="9050546579"/>
+		<nd ref="9050546581"/>
+		<nd ref="8002156017"/>
+		<nd ref="71218394"/>
+		<nd ref="71321997"/>
+		<nd ref="7144683229"/>
+		<nd ref="71329568"/>
+		<nd ref="71275702"/>
+		<nd ref="13049936423"/>
+		<nd ref="9050388776"/>
+		<nd ref="9050388782"/>
+		<nd ref="8320815898"/>
+		<nd ref="71332019"/>
+		<nd ref="71218525"/>
+		<nd ref="9050388787"/>
+		<nd ref="71245453"/>
+		<nd ref="8320815891"/>
+		<nd ref="7145392518"/>
+		<nd ref="9050388792"/>
+		<nd ref="9050388791"/>
+		<nd ref="7145392521"/>
+		<nd ref="71268065"/>
+		<nd ref="71241895"/>
+		<nd ref="7145392504"/>
+		<nd ref="71325905"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="186577117">
+		<nd ref="71301604"/>
+		<nd ref="11184197048"/>
+		<nd ref="2469040382"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="239092432">
+		<nd ref="71240899"/>
+		<nd ref="2469040382"/>
+		<tag k="cycleway:left" v="separate"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="301572410">
+		<nd ref="74268165"/>
+		<nd ref="3087384617"/>
+		<nd ref="74244538"/>
+		<nd ref="74268615"/>
+		<nd ref="74316166"/>
+		<nd ref="74307452"/>
+		<nd ref="74282554"/>
+		<nd ref="74288765"/>
+		<nd ref="3087384540"/>
+		<nd ref="3087384539"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="254"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092951"/>
+	</way>
+<way id="370202166">
+		<nd ref="70554312"/>
+		<nd ref="70577443"/>
+		<nd ref="12778466950"/>
+		<nd ref="70564064"/>
+		<nd ref="12778466951"/>
+		<nd ref="70587223"/>
+		<nd ref="12778466952"/>
+		<nd ref="70590562"/>
+		<nd ref="12778466953"/>
+		<nd ref="70590410"/>
+		<nd ref="70583458"/>
+		<nd ref="12778466954"/>
+		<nd ref="70574097"/>
+		<nd ref="12778466955"/>
+		<nd ref="70557462"/>
+		<nd ref="12778466956"/>
+		<nd ref="12778466957"/>
+		<nd ref="70569996"/>
+		<nd ref="12778466958"/>
+		<nd ref="70561563"/>
+		<nd ref="70583270"/>
+		<nd ref="70568384"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="284"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+	</way>
+<way id="662512570">
+		<nd ref="71298990"/>
+		<nd ref="71284254"/>
+		<nd ref="71351396"/>
+		<nd ref="71357481"/>
+		<nd ref="14276033108"/>
+		<nd ref="71366320"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="662512635">
+		<nd ref="71319550"/>
+		<nd ref="7071595226"/>
+		<nd ref="71235787"/>
+		<nd ref="13552276699"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="662512636">
+		<nd ref="13552276699"/>
+		<nd ref="71292982"/>
+		<nd ref="7071595202"/>
+		<nd ref="71210898"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.4"/>
+	</way>
+<way id="1070327595">
+		<nd ref="71372161"/>
+		<nd ref="71330378"/>
+		<nd ref="71221053"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="4"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="width" v="29.9"/>
+	</way>
+<way id="1232249796">
+		<nd ref="66569422"/>
+		<nd ref="1489274705"/>
+		<nd ref="1489274711"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="178"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091015"/>
+	</way>
+<way id="1560096799">
+		<nd ref="71302236"/>
+		<nd ref="71256788"/>
+		<nd ref="71295498"/>
+		<nd ref="71221003"/>
+		<nd ref="71271481"/>
+		<nd ref="71260634"/>
+		<nd ref="71259300"/>
+		<nd ref="71283557"/>
+		<nd ref="7631507632"/>
+		<nd ref="71363200"/>
+		<nd ref="71358545"/>
+		<nd ref="71374976"/>
+		<nd ref="71313493"/>
+		<nd ref="71208048"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Memorial Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 147"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source:hgv" v="MassGIS"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="8.6"/>
+	</way>
+  </modify>
+</osmChange>

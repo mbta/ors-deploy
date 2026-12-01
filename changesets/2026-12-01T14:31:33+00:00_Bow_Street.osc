@@ -1,0 +1,2200 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8615630">
+		<nd ref="61325428"/>
+		<nd ref="11729020264"/>
+		<nd ref="11729779554"/>
+		<nd ref="11729020256"/>
+		<nd ref="12132824321"/>
+		<nd ref="11729585224"/>
+		<nd ref="82799639"/>
+		<nd ref="11729585221"/>
+		<nd ref="6124523692"/>
+		<nd ref="61325523"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="mapillary" v="374829155463409"/>
+		<tag k="massgis:way_id" v="124802"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="survey:date" v="2024-03-12"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="8644903">
+		<nd ref="61366169"/>
+		<nd ref="6208588072"/>
+		<nd ref="6208588074"/>
+		<nd ref="61366168"/>
+		<nd ref="6199201773"/>
+		<nd ref="61366167"/>
+		<nd ref="6199201769"/>
+		<nd ref="61366166"/>
+		<nd ref="6199201768"/>
+		<nd ref="61366165"/>
+		<nd ref="6199201774"/>
+		<nd ref="61366164"/>
+		<nd ref="6199201775"/>
+		<nd ref="61366163"/>
+		<nd ref="6199201770"/>
+		<nd ref="61366162"/>
+		<nd ref="6199201776"/>
+		<nd ref="61366161"/>
+		<nd ref="6199201772"/>
+		<nd ref="61366160"/>
+		<nd ref="61366159"/>
+		<nd ref="6199201771"/>
+		<nd ref="61366158"/>
+		<nd ref="61366157"/>
+		<nd ref="61366156"/>
+		<nd ref="6199204671"/>
+		<nd ref="61366155"/>
+		<nd ref="6199204670"/>
+		<nd ref="61366154"/>
+		<nd ref="6199204673"/>
+		<nd ref="61366150"/>
+		<nd ref="11920238917"/>
+		<nd ref="61366151"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137020"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8653823">
+		<nd ref="61689335"/>
+		<nd ref="12293251232"/>
+		<nd ref="12293251226"/>
+		<nd ref="12293251225"/>
+		<nd ref="12293251224"/>
+		<nd ref="12293234412"/>
+		<nd ref="12293149363"/>
+		<nd ref="12293251223"/>
+		<nd ref="12293251237"/>
+		<nd ref="5933987268"/>
+		<nd ref="61690526"/>
+		<nd ref="12293234411"/>
+		<nd ref="61689515"/>
+		<nd ref="12293234419"/>
+		<nd ref="12293234409"/>
+		<nd ref="12293234410"/>
+		<nd ref="61693117"/>
+		<nd ref="12293234413"/>
+		<nd ref="12293234414"/>
+		<nd ref="12293234421"/>
+		<nd ref="61696438"/>
+		<nd ref="12293234422"/>
+		<nd ref="12293234423"/>
+		<nd ref="12293234424"/>
+		<nd ref="12293234430"/>
+		<nd ref="61690702"/>
+		<nd ref="12293234431"/>
+		<nd ref="12293234432"/>
+		<nd ref="61691848"/>
+		<nd ref="61692661"/>
+		<nd ref="61695058"/>
+		<nd ref="12293251263"/>
+		<nd ref="12293251264"/>
+		<nd ref="12293251265"/>
+		<nd ref="12293251266"/>
+		<nd ref="61693187"/>
+		<nd ref="5579308464"/>
+		<nd ref="5579308465"/>
+		<nd ref="5579308466"/>
+		<nd ref="61694685"/>
+		<nd ref="61692111"/>
+		<nd ref="5579308467"/>
+		<nd ref="5579308468"/>
+		<nd ref="61691151"/>
+		<nd ref="61693808"/>
+		<nd ref="61690691"/>
+		<nd ref="61692500"/>
+		<nd ref="1800157400"/>
+		<nd ref="61690571"/>
+		<nd ref="4174377787"/>
+		<nd ref="1800157419"/>
+		<nd ref="61693130"/>
+		<nd ref="12603499090"/>
+		<nd ref="12603499091"/>
+		<nd ref="12603499097"/>
+		<nd ref="12603499093"/>
+		<nd ref="12603499098"/>
+		<nd ref="4174378092"/>
+		<nd ref="11987635357"/>
+		<nd ref="12603499092"/>
+		<nd ref="11987635356"/>
+		<nd ref="61695794"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="154423"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008144750"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8662810">
+		<nd ref="61820725"/>
+		<nd ref="61817523"/>
+		<nd ref="61815977"/>
+		<nd ref="61816632"/>
+		<nd ref="61817979"/>
+		<nd ref="61819240"/>
+		<nd ref="61819519"/>
+		<nd ref="61820864"/>
+		<nd ref="61817565"/>
+		<nd ref="61817778"/>
+		<nd ref="61818072"/>
+		<nd ref="61817738"/>
+		<nd ref="61818843"/>
+		<nd ref="61819838"/>
+		<nd ref="61819713"/>
+		<nd ref="61816432"/>
+		<nd ref="61819532"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="186253"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009084659"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8662820">
+		<nd ref="61819725"/>
+		<nd ref="61819532"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109481"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009084659"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8875676">
+		<nd ref="64650700"/>
+		<nd ref="12294268892"/>
+		<nd ref="5458680512"/>
+		<nd ref="64657760"/>
+		<nd ref="472515822"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195259"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090041"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="8875765">
+		<nd ref="472515822"/>
+		<nd ref="3163316956"/>
+		<nd ref="3163316962"/>
+		<nd ref="64651609"/>
+		<nd ref="3163316966"/>
+		<nd ref="2954833769"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195259"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090041"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8881091">
+		<nd ref="64806504"/>
+		<nd ref="64806664"/>
+		<nd ref="64781601"/>
+		<nd ref="64803017"/>
+		<nd ref="64773907"/>
+		<nd ref="64770468"/>
+		<nd ref="64759407"/>
+		<nd ref="64798854"/>
+		<nd ref="64772195"/>
+		<nd ref="64797522"/>
+		<nd ref="64774048"/>
+		<nd ref="64790079"/>
+		<nd ref="64775446"/>
+		<nd ref="64784847"/>
+		<nd ref="64796591"/>
+		<nd ref="64779810"/>
+		<nd ref="8116272670"/>
+		<nd ref="8116272665"/>
+		<nd ref="8116272680"/>
+		<nd ref="64785675"/>
+		<nd ref="64807830"/>
+		<nd ref="64758334"/>
+		<nd ref="64765690"/>
+		<nd ref="8116272674"/>
+		<nd ref="64762002"/>
+		<nd ref="64765841"/>
+		<nd ref="64767839"/>
+		<nd ref="64797242"/>
+		<nd ref="64758651"/>
+		<nd ref="64800235"/>
+		<nd ref="64782962"/>
+		<nd ref="64770424"/>
+		<nd ref="64765306"/>
+		<nd ref="64787773"/>
+		<nd ref="64781309"/>
+		<nd ref="64797383"/>
+		<nd ref="64765894"/>
+		<nd ref="64768738"/>
+		<nd ref="64781006"/>
+		<nd ref="64804234"/>
+		<nd ref="64769114"/>
+		<nd ref="64764432"/>
+		<nd ref="64761731"/>
+		<nd ref="64764879"/>
+		<nd ref="64756908"/>
+		<nd ref="64805142"/>
+		<nd ref="64802887"/>
+		<nd ref="64774058"/>
+		<nd ref="64783009"/>
+		<nd ref="64793973"/>
+		<nd ref="64787376"/>
+		<nd ref="64788212"/>
+		<nd ref="64791425"/>
+		<nd ref="64797908"/>
+		<nd ref="64772727"/>
+		<nd ref="64802125"/>
+		<nd ref="64807508"/>
+		<nd ref="64794018"/>
+		<nd ref="64791109"/>
+		<nd ref="9058239572"/>
+		<nd ref="64779827"/>
+		<nd ref="64770208"/>
+		<nd ref="64793632"/>
+		<nd ref="64792977"/>
+		<nd ref="64783655"/>
+		<nd ref="64774434"/>
+		<nd ref="64764539"/>
+		<nd ref="9058239562"/>
+		<nd ref="64789192"/>
+		<nd ref="9058239567"/>
+		<nd ref="64755934"/>
+		<nd ref="64767521"/>
+		<nd ref="64765645"/>
+		<nd ref="64771961"/>
+		<nd ref="7803281872"/>
+		<nd ref="64766237"/>
+		<nd ref="7803326188"/>
+		<nd ref="64764377"/>
+		<nd ref="64805724"/>
+		<nd ref="8115440325"/>
+		<nd ref="64791915"/>
+		<nd ref="64760262"/>
+		<nd ref="64768244"/>
+		<nd ref="64805512"/>
+		<nd ref="64763713"/>
+		<nd ref="64802816"/>
+		<nd ref="64787600"/>
+		<nd ref="64797926"/>
+		<nd ref="64806197"/>
+		<nd ref="64790799"/>
+		<nd ref="64782068"/>
+		<nd ref="64775545"/>
+		<nd ref="64804830"/>
+		<nd ref="64774658"/>
+		<nd ref="64770669"/>
+		<nd ref="64760643"/>
+		<nd ref="64772195"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="203921"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102058"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8898140">
+		<nd ref="65064867"/>
+		<nd ref="7020642885"/>
+		<nd ref="7020642883"/>
+		<nd ref="7020642884"/>
+		<nd ref="65024651"/>
+		<nd ref="7020642886"/>
+		<nd ref="7020642887"/>
+		<nd ref="65046924"/>
+		<nd ref="7020642889"/>
+		<nd ref="7020642888"/>
+		<nd ref="7020642890"/>
+		<nd ref="65065250"/>
+		<nd ref="7020642891"/>
+		<nd ref="7020642892"/>
+		<nd ref="65031341"/>
+		<nd ref="65061561"/>
+		<nd ref="65027318"/>
+		<nd ref="65054205"/>
+		<nd ref="7020642893"/>
+		<nd ref="65018814"/>
+		<nd ref="7020642894"/>
+		<nd ref="65065471"/>
+		<nd ref="65046739"/>
+		<nd ref="65031279"/>
+		<nd ref="7020642895"/>
+		<nd ref="65020909"/>
+		<nd ref="7020642896"/>
+		<nd ref="65023467"/>
+		<nd ref="7020642897"/>
+		<nd ref="7020642898"/>
+		<nd ref="65040536"/>
+		<nd ref="8251080732"/>
+		<nd ref="7020642900"/>
+		<nd ref="7020642899"/>
+		<nd ref="7020642901"/>
+		<nd ref="65039701"/>
+		<nd ref="7020642905"/>
+		<nd ref="7020642903"/>
+		<nd ref="7020642902"/>
+		<nd ref="7020642904"/>
+		<nd ref="6129502149"/>
+		<nd ref="6129502148"/>
+		<nd ref="7020642909"/>
+		<nd ref="7020642907"/>
+		<nd ref="7020642908"/>
+		<nd ref="7020642915"/>
+		<nd ref="7020642906"/>
+		<nd ref="65065940"/>
+		<nd ref="7020642910"/>
+		<nd ref="7020642911"/>
+		<nd ref="7020642914"/>
+		<nd ref="7020642912"/>
+		<nd ref="65028558"/>
+		<nd ref="7020642913"/>
+		<nd ref="6129502151"/>
+		<nd ref="7020642916"/>
+		<nd ref="6129502150"/>
+		<nd ref="7020642919"/>
+		<nd ref="7020642917"/>
+		<nd ref="6907864366"/>
+		<nd ref="7020642918"/>
+		<nd ref="7020642879"/>
+		<nd ref="7020642880"/>
+		<nd ref="7020642882"/>
+		<nd ref="7020642881"/>
+		<nd ref="65025021"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Bow Street"/>
+	</way>
+<way id="8915447">
+		<nd ref="65219001"/>
+		<nd ref="65239533"/>
+		<nd ref="65214324"/>
+		<nd ref="65213881"/>
+		<nd ref="65261770"/>
+		<nd ref="65275734"/>
+		<nd ref="6903617629"/>
+		<nd ref="65268059"/>
+		<nd ref="65245163"/>
+		<nd ref="65269986"/>
+		<nd ref="65249783"/>
+		<nd ref="65260878"/>
+		<nd ref="65272877"/>
+		<nd ref="2457410029"/>
+		<nd ref="65232455"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="111488"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102506"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="8923127">
+		<nd ref="65339230"/>
+		<nd ref="65356701"/>
+		<nd ref="2504514136"/>
+		<nd ref="2504514137"/>
+		<nd ref="2504514139"/>
+		<nd ref="2504514140"/>
+		<nd ref="2504514141"/>
+		<nd ref="2504514144"/>
+		<nd ref="2504514145"/>
+		<nd ref="2504514147"/>
+		<nd ref="2504514148"/>
+		<nd ref="2504514149"/>
+		<nd ref="2504514150"/>
+		<nd ref="65370095"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="198935"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="8956479">
+		<nd ref="65557794"/>
+		<nd ref="65520880"/>
+		<nd ref="65556480"/>
+		<nd ref="65568996"/>
+		<nd ref="65582392"/>
+		<nd ref="65521666"/>
+		<nd ref="65531004"/>
+		<nd ref="65528070"/>
+		<nd ref="65586062"/>
+		<nd ref="65590978"/>
+		<nd ref="65551045"/>
+		<nd ref="65528910"/>
+		<nd ref="65522824"/>
+		<nd ref="65559684"/>
+		<nd ref="65536973"/>
+		<nd ref="65522667"/>
+		<nd ref="65583390"/>
+		<nd ref="65534222"/>
+		<nd ref="65592214"/>
+		<nd ref="65585517"/>
+		<nd ref="65593152"/>
+		<nd ref="65547276"/>
+		<nd ref="65581173"/>
+		<nd ref="65539548"/>
+		<nd ref="65521272"/>
+		<nd ref="65584012"/>
+		<nd ref="65592576"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142309"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8996837">
+		<nd ref="65862334"/>
+		<nd ref="65899304"/>
+		<nd ref="6878289231"/>
+		<nd ref="65833961"/>
+		<nd ref="65866275"/>
+		<nd ref="65874774"/>
+		<nd ref="65818251"/>
+		<nd ref="65915596"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118240"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102755"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8997042">
+		<nd ref="6484508462"/>
+		<nd ref="65849119"/>
+		<nd ref="65814550"/>
+		<nd ref="65914129"/>
+		<nd ref="65833947"/>
+		<nd ref="65891133"/>
+		<nd ref="65920681"/>
+		<nd ref="65893652"/>
+		<nd ref="65817138"/>
+		<nd ref="6759036426"/>
+		<nd ref="65777898"/>
+		<nd ref="6484508406"/>
+		<nd ref="65801281"/>
+		<nd ref="6759036430"/>
+		<nd ref="65915805"/>
+		<nd ref="65847012"/>
+		<nd ref="65779552"/>
+		<nd ref="6484508461"/>
+		<nd ref="65799744"/>
+		<nd ref="6484508459"/>
+		<nd ref="10834376985"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118240"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102755"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9007247">
+		<nd ref="65966840"/>
+		<nd ref="65944439"/>
+		<nd ref="65927254"/>
+		<nd ref="66041206"/>
+		<nd ref="66001622"/>
+		<nd ref="66026928"/>
+		<nd ref="66069725"/>
+		<nd ref="66001389"/>
+		<nd ref="66030269"/>
+		<nd ref="65975733"/>
+		<nd ref="66032308"/>
+		<nd ref="66069067"/>
+		<nd ref="66017784"/>
+		<nd ref="65999422"/>
+		<nd ref="66050205"/>
+		<nd ref="66002153"/>
+		<nd ref="65921947"/>
+		<nd ref="65938212"/>
+		<nd ref="66048879"/>
+		<nd ref="65980082"/>
+		<nd ref="66043974"/>
+		<nd ref="66016576"/>
+		<nd ref="66062059"/>
+		<nd ref="66050612"/>
+		<nd ref="66022973"/>
+		<nd ref="66063592"/>
+		<nd ref="65922709"/>
+		<nd ref="66038110"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175803"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090651"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9024139">
+		<nd ref="66282188"/>
+		<nd ref="14047899354"/>
+		<nd ref="66273475"/>
+		<nd ref="66257523"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189844"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102713"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9033503">
+		<nd ref="66408550"/>
+		<nd ref="8484799429"/>
+		<nd ref="66396012"/>
+		<nd ref="66383277"/>
+		<nd ref="66407188"/>
+		<nd ref="66416883"/>
+		<nd ref="8484799431"/>
+		<nd ref="66382108"/>
+		<nd ref="8484799430"/>
+		<nd ref="8484799432"/>
+		<nd ref="8484799433"/>
+		<nd ref="66380275"/>
+		<nd ref="7588310349"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9038972">
+		<nd ref="66470443"/>
+		<nd ref="7886401486"/>
+		<nd ref="66447987"/>
+		<nd ref="66447159"/>
+		<nd ref="66435246"/>
+		<nd ref="66447200"/>
+		<nd ref="66430073"/>
+		<nd ref="7489693058"/>
+		<nd ref="7489693052"/>
+		<nd ref="66458625"/>
+		<nd ref="7886401583"/>
+		<nd ref="66474681"/>
+		<nd ref="7884206662"/>
+		<nd ref="66439604"/>
+		<nd ref="66482352"/>
+		<nd ref="66463095"/>
+		<nd ref="66467881"/>
+		<nd ref="12190985295"/>
+		<nd ref="7884206655"/>
+		<nd ref="66433662"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184770"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="9044850">
+		<nd ref="66567543"/>
+		<nd ref="3958198336"/>
+		<nd ref="3958198338"/>
+		<nd ref="3958198339"/>
+		<nd ref="3958198341"/>
+		<nd ref="3958198343"/>
+		<nd ref="3958198344"/>
+		<nd ref="3958198346"/>
+		<nd ref="3958198345"/>
+		<nd ref="3958198342"/>
+		<nd ref="3958198337"/>
+		<nd ref="66567667"/>
+		<nd ref="3958198333"/>
+		<nd ref="3958198332"/>
+		<nd ref="3958198331"/>
+		<nd ref="3958198326"/>
+		<nd ref="66574233"/>
+		<nd ref="66551362"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Bow Street"/>
+	</way>
+<way id="9080069">
+		<nd ref="67019269"/>
+		<nd ref="12032291390"/>
+		<nd ref="67003489"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="167781"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9092402">
+		<nd ref="67143779"/>
+		<nd ref="67143269"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="156062"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091204"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9109079">
+		<nd ref="67389624"/>
+		<nd ref="67376324"/>
+		<nd ref="67387187"/>
+		<nd ref="67374467"/>
+		<nd ref="4630777701"/>
+		<nd ref="67384110"/>
+		<nd ref="67389311"/>
+		<nd ref="67374718"/>
+		<nd ref="67389540"/>
+		<nd ref="67385900"/>
+		<nd ref="67375746"/>
+		<nd ref="67386385"/>
+		<nd ref="67371702"/>
+		<nd ref="67372475"/>
+		<nd ref="67383612"/>
+		<nd ref="67373102"/>
+		<nd ref="67387315"/>
+		<nd ref="67389218"/>
+		<nd ref="67376253"/>
+		<nd ref="67380966"/>
+		<nd ref="67379332"/>
+		<nd ref="67387510"/>
+		<nd ref="67382087"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117450"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091239"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9110491">
+		<nd ref="2552607483"/>
+		<nd ref="8649340649"/>
+		<nd ref="67398704"/>
+		<nd ref="8649340648"/>
+		<nd ref="67410905"/>
+		<nd ref="8649340650"/>
+		<nd ref="8649340647"/>
+		<nd ref="8649340651"/>
+		<nd ref="8649340706"/>
+		<nd ref="8649340652"/>
+		<nd ref="67406481"/>
+		<nd ref="8649340646"/>
+		<nd ref="2552607390"/>
+		<nd ref="67399709"/>
+		<nd ref="67414373"/>
+		<nd ref="67409804"/>
+		<nd ref="67413823"/>
+		<nd ref="67398851"/>
+		<nd ref="67411492"/>
+		<nd ref="67408929"/>
+		<nd ref="67396705"/>
+		<nd ref="67396012"/>
+		<nd ref="67414616"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122849"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091246"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9205913">
+		<nd ref="68654456"/>
+		<nd ref="68702792"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="190655"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9205941">
+		<nd ref="68678392"/>
+		<nd ref="68701686"/>
+		<nd ref="68650594"/>
+		<nd ref="5583001331"/>
+		<nd ref="68680276"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="114913"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9205959">
+		<nd ref="68654456"/>
+		<nd ref="68675104"/>
+		<nd ref="68669086"/>
+		<nd ref="2626624118"/>
+		<nd ref="68669905"/>
+		<nd ref="68661942"/>
+		<nd ref="68662582"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="190655"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9206130">
+		<nd ref="68688381"/>
+		<nd ref="2626624164"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="114913"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9206270">
+		<nd ref="68702792"/>
+		<nd ref="68664189"/>
+		<nd ref="5583001328"/>
+		<nd ref="68688381"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="114913"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9237968">
+		<nd ref="69066691"/>
+		<nd ref="9520623137"/>
+		<nd ref="9520623141"/>
+		<nd ref="68937127"/>
+		<nd ref="9520623147"/>
+		<nd ref="69114567"/>
+		<nd ref="69114464"/>
+		<nd ref="69037242"/>
+		<nd ref="9520623142"/>
+		<nd ref="69010604"/>
+		<nd ref="9520623143"/>
+		<nd ref="69006518"/>
+		<nd ref="9520623144"/>
+		<nd ref="68917770"/>
+		<nd ref="69034142"/>
+		<nd ref="68927284"/>
+		<nd ref="69019966"/>
+		<nd ref="9520623146"/>
+		<nd ref="9520687290"/>
+		<nd ref="9520687291"/>
+		<nd ref="69038875"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="113664"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9252206">
+		<nd ref="69236838"/>
+		<nd ref="69244114"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="177203"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094125"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9257515">
+		<nd ref="69356931"/>
+		<nd ref="69314720"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="132239"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093756"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9271944">
+		<nd ref="69524304"/>
+		<nd ref="9476529351"/>
+		<nd ref="69527384"/>
+		<nd ref="69498017"/>
+		<nd ref="69535773"/>
+		<nd ref="5458238384"/>
+		<nd ref="69478914"/>
+		<nd ref="69467912"/>
+		<nd ref="2024363079"/>
+		<nd ref="69545067"/>
+		<nd ref="2024363091"/>
+		<nd ref="69546583"/>
+		<nd ref="69488411"/>
+		<nd ref="5458238161"/>
+		<nd ref="5458238164"/>
+		<nd ref="5458238407"/>
+		<nd ref="5458238410"/>
+		<nd ref="5458238409"/>
+		<nd ref="69546179"/>
+		<nd ref="9476645862"/>
+		<nd ref="69487552"/>
+		<nd ref="9476645860"/>
+		<nd ref="7558081449"/>
+		<nd ref="2024363071"/>
+		<nd ref="2024363087"/>
+		<nd ref="7673175875"/>
+		<nd ref="69547133"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="181706"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9275474">
+		<nd ref="69600392"/>
+		<nd ref="14138781353"/>
+		<nd ref="3269864208"/>
+		<nd ref="3269864210"/>
+		<nd ref="69522874"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108414"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093901"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9335148">
+		<nd ref="70432352"/>
+		<nd ref="1340702379"/>
+		<nd ref="1340702380"/>
+		<nd ref="70464604"/>
+		<nd ref="70451873"/>
+		<nd ref="70494643"/>
+		<nd ref="70435148"/>
+		<nd ref="70476952"/>
+		<nd ref="70493034"/>
+		<nd ref="70485984"/>
+		<nd ref="70496705"/>
+		<nd ref="70453350"/>
+		<nd ref="70425746"/>
+		<nd ref="70446909"/>
+		<nd ref="70452983"/>
+		<nd ref="70486282"/>
+		<nd ref="70445277"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="125556"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094329"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9340514">
+		<nd ref="70565562"/>
+		<nd ref="70519238"/>
+		<nd ref="70527243"/>
+		<nd ref="70502901"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="144243"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9341329">
+		<nd ref="70568724"/>
+		<nd ref="70495405"/>
+		<nd ref="70530216"/>
+		<nd ref="70459672"/>
+		<nd ref="70515814"/>
+		<nd ref="70565562"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="144243"/>
+		<tag k="motor_vehicle" v="yes"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9341916">
+		<nd ref="70568724"/>
+		<nd ref="70529045"/>
+		<nd ref="7679370331"/>
+		<nd ref="70552739"/>
+		<nd ref="70491372"/>
+		<nd ref="14088133444"/>
+		<nd ref="70468077"/>
+		<nd ref="70460750"/>
+		<nd ref="70470222"/>
+		<nd ref="70563385"/>
+		<nd ref="70547327"/>
+		<nd ref="5461891466"/>
+		<nd ref="8742154444"/>
+		<nd ref="70576085"/>
+		<nd ref="70548108"/>
+		<nd ref="70513891"/>
+		<nd ref="70550160"/>
+		<nd ref="70464139"/>
+		<nd ref="70459824"/>
+		<nd ref="70541067"/>
+		<nd ref="70557992"/>
+		<nd ref="70532264"/>
+		<nd ref="70505976"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="144243"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9341918">
+		<nd ref="70512139"/>
+		<nd ref="70482744"/>
+		<nd ref="70530824"/>
+		<nd ref="70565557"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="144243"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9343344">
+		<nd ref="70583642"/>
+		<nd ref="5777708275"/>
+		<nd ref="5777708258"/>
+		<nd ref="5777708266"/>
+		<nd ref="5777708259"/>
+		<nd ref="5777708260"/>
+		<nd ref="5777708261"/>
+		<nd ref="5777708267"/>
+		<nd ref="70590825"/>
+		<nd ref="5777708262"/>
+		<nd ref="5777708263"/>
+		<nd ref="5777708264"/>
+		<nd ref="5777708265"/>
+		<nd ref="5777708268"/>
+		<nd ref="5777708269"/>
+		<nd ref="70582885"/>
+		<nd ref="70563342"/>
+		<nd ref="5777708333"/>
+		<nd ref="5777708332"/>
+		<nd ref="70558662"/>
+		<nd ref="5777708331"/>
+		<nd ref="70591103"/>
+		<nd ref="5777708330"/>
+		<nd ref="70562886"/>
+		<nd ref="5777707538"/>
+		<nd ref="70559859"/>
+		<nd ref="5777707539"/>
+		<nd ref="5777708329"/>
+		<nd ref="70585594"/>
+		<nd ref="5777708328"/>
+		<nd ref="70553551"/>
+		<nd ref="5777708327"/>
+		<nd ref="70566966"/>
+		<nd ref="5777708326"/>
+		<nd ref="70586387"/>
+		<nd ref="5777707527"/>
+		<nd ref="5777708325"/>
+		<nd ref="5777707526"/>
+		<nd ref="70573827"/>
+		<nd ref="5777707525"/>
+		<nd ref="5777708324"/>
+		<nd ref="70594181"/>
+		<nd ref="70594955"/>
+		<nd ref="70588854"/>
+		<nd ref="70587159"/>
+		<nd ref="70583437"/>
+		<nd ref="70565585"/>
+		<nd ref="5777708323"/>
+		<nd ref="70591754"/>
+		<nd ref="5777708320"/>
+		<nd ref="5777708321"/>
+		<nd ref="70589865"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9412695">
+		<nd ref="71694855"/>
+		<nd ref="71704549"/>
+		<nd ref="71699568"/>
+		<nd ref="71692559"/>
+		<nd ref="71689587"/>
+		<nd ref="71701546"/>
+		<nd ref="71687092"/>
+		<nd ref="71686678"/>
+		<nd ref="71677078"/>
+		<nd ref="71692397"/>
+		<nd ref="71684075"/>
+		<nd ref="71679096"/>
+		<nd ref="71690950"/>
+		<nd ref="71677423"/>
+		<nd ref="71693217"/>
+		<nd ref="71689759"/>
+		<nd ref="71700406"/>
+		<nd ref="71673931"/>
+		<nd ref="71672813"/>
+		<nd ref="71700590"/>
+		<nd ref="71696080"/>
+		<nd ref="71702312"/>
+		<nd ref="71673757"/>
+		<nd ref="71680229"/>
+		<nd ref="71689284"/>
+		<nd ref="71677761"/>
+		<nd ref="71694049"/>
+		<nd ref="71703858"/>
+		<nd ref="71700545"/>
+		<nd ref="71702225"/>
+		<nd ref="71689871"/>
+		<nd ref="71674122"/>
+		<nd ref="71686779"/>
+		<nd ref="71695454"/>
+		<nd ref="71699716"/>
+		<nd ref="71693238"/>
+		<nd ref="71671784"/>
+		<nd ref="71671097"/>
+		<nd ref="71696526"/>
+		<nd ref="71685566"/>
+		<nd ref="71679066"/>
+		<nd ref="9055119653"/>
+		<nd ref="71694314"/>
+		<nd ref="71687477"/>
+		<nd ref="71692329"/>
+		<nd ref="71680687"/>
+		<nd ref="71676239"/>
+		<nd ref="71702377"/>
+		<nd ref="71690647"/>
+		<nd ref="71704971"/>
+		<nd ref="71684321"/>
+		<nd ref="71690235"/>
+		<nd ref="71702524"/>
+		<nd ref="71693019"/>
+		<nd ref="71694299"/>
+		<nd ref="71691951"/>
+		<nd ref="71684711"/>
+		<nd ref="71699773"/>
+		<nd ref="71670469"/>
+		<nd ref="71684499"/>
+		<nd ref="71701009"/>
+		<nd ref="71683405"/>
+		<nd ref="71699562"/>
+		<nd ref="71701689"/>
+		<nd ref="71676526"/>
+		<nd ref="71673375"/>
+		<nd ref="71674124"/>
+		<nd ref="71699459"/>
+		<nd ref="71696220"/>
+		<nd ref="71699243"/>
+		<nd ref="71674199"/>
+		<nd ref="71672861"/>
+		<nd ref="71699823"/>
+		<nd ref="9055857829"/>
+		<nd ref="71675083"/>
+		<nd ref="71679421"/>
+		<nd ref="71701827"/>
+		<nd ref="9055857838"/>
+		<nd ref="71687987"/>
+		<nd ref="71695075"/>
+		<nd ref="71704291"/>
+		<nd ref="71696308"/>
+		<nd ref="71705178"/>
+		<nd ref="71670824"/>
+		<nd ref="71692436"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="192782"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092220"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.3"/>
+	</way>
+<way id="9415156">
+		<nd ref="71709246"/>
+		<nd ref="71731097"/>
+		<nd ref="6871158335"/>
+		<nd ref="71722425"/>
+		<nd ref="6871158341"/>
+		<nd ref="71721813"/>
+		<nd ref="71732630"/>
+		<nd ref="71734625"/>
+		<nd ref="71709885"/>
+		<nd ref="7911442067"/>
+		<nd ref="71728092"/>
+		<nd ref="71709849"/>
+		<nd ref="71729808"/>
+		<nd ref="71724838"/>
+		<nd ref="71735282"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124595"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092222"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9415633">
+		<nd ref="71709391"/>
+		<nd ref="8387494098"/>
+		<nd ref="8387494090"/>
+		<nd ref="6866151355"/>
+		<nd ref="13520527198"/>
+		<nd ref="71709246"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124595"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092222"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9416024">
+		<nd ref="71406527"/>
+		<nd ref="71623997"/>
+		<nd ref="71538852"/>
+		<nd ref="71717377"/>
+		<nd ref="71576765"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108153"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9416135">
+		<nd ref="71445322"/>
+		<nd ref="71393865"/>
+		<nd ref="71626739"/>
+		<nd ref="71406363"/>
+		<nd ref="71586281"/>
+		<nd ref="71406527"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="108153"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9589018">
+		<nd ref="74325647"/>
+		<nd ref="3847803759"/>
+		<nd ref="74368533"/>
+		<nd ref="3847803761"/>
+		<nd ref="3847803763"/>
+		<nd ref="3847803765"/>
+		<nd ref="74397323"/>
+		<nd ref="3847803766"/>
+		<nd ref="3847803773"/>
+		<nd ref="74333002"/>
+		<nd ref="8212686500"/>
+		<nd ref="74367472"/>
+		<nd ref="3847803826"/>
+		<nd ref="74332286"/>
+		<nd ref="3847803839"/>
+		<nd ref="74346930"/>
+		<nd ref="3847803856"/>
+		<nd ref="3847803859"/>
+		<nd ref="3847803863"/>
+		<nd ref="74333393"/>
+		<nd ref="74327327"/>
+		<nd ref="3847803877"/>
+		<nd ref="74396806"/>
+		<nd ref="74356818"/>
+		<nd ref="3847803882"/>
+		<nd ref="3160399043"/>
+		<nd ref="74376799"/>
+		<nd ref="3160399431"/>
+		<nd ref="14088673612"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9593915">
+		<nd ref="74574654"/>
+		<nd ref="74570117"/>
+		<nd ref="74532709"/>
+		<nd ref="74507547"/>
+		<nd ref="74547487"/>
+		<nd ref="74512928"/>
+		<nd ref="74568887"/>
+		<nd ref="74533859"/>
+		<nd ref="74545576"/>
+		<nd ref="74568816"/>
+		<nd ref="74511283"/>
+		<nd ref="74561602"/>
+		<nd ref="74532859"/>
+		<nd ref="74570793"/>
+		<nd ref="74571924"/>
+		<nd ref="74529848"/>
+		<nd ref="74555165"/>
+		<nd ref="74514764"/>
+		<nd ref="74523573"/>
+		<nd ref="74535838"/>
+		<nd ref="74565654"/>
+		<nd ref="74515140"/>
+		<nd ref="74567729"/>
+		<nd ref="74558181"/>
+		<nd ref="74530380"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="170632"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="8.5"/>
+	</way>
+<way id="9616338">
+		<nd ref="74915399"/>
+		<nd ref="12005332533"/>
+		<nd ref="74941600"/>
+		<nd ref="74915107"/>
+		<nd ref="74933634"/>
+		<nd ref="74949121"/>
+		<nd ref="74916822"/>
+		<nd ref="74953136"/>
+		<nd ref="74945471"/>
+		<nd ref="74927044"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141347"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9616779">
+		<nd ref="74927044"/>
+		<nd ref="74918601"/>
+		<nd ref="74949130"/>
+		<nd ref="74934601"/>
+		<nd ref="74952582"/>
+		<nd ref="74915168"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141347"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9616973">
+		<nd ref="74926653"/>
+		<nd ref="74961932"/>
+		<nd ref="74932628"/>
+		<nd ref="74920780"/>
+		<nd ref="74958414"/>
+		<nd ref="74928925"/>
+		<nd ref="74959979"/>
+		<nd ref="74912111"/>
+		<nd ref="74932904"/>
+		<nd ref="74917145"/>
+		<nd ref="74961236"/>
+		<nd ref="74938200"/>
+		<nd ref="74915168"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="141347"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="185856190">
+		<nd ref="71917815"/>
+		<nd ref="7672307083"/>
+		<nd ref="7672307071"/>
+		<nd ref="71948454"/>
+		<nd ref="71925583"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="designated"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="track"/>
+		<tag k="cycleway:right:oneway" v="yes"/>
+		<tag k="cycleway:right:separation" v="flex_post"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="maxspeed:type" v="US:urban"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="185856196">
+		<nd ref="71929394"/>
+		<nd ref="7672322995"/>
+		<nd ref="14196611028"/>
+		<nd ref="71938999"/>
+		<nd ref="71918774"/>
+		<nd ref="11717543627"/>
+		<nd ref="1039714851"/>
+		<nd ref="11717543626"/>
+		<nd ref="1965454548"/>
+		<nd ref="11717543625"/>
+		<nd ref="1965454587"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="designated"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="separate"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="185856197">
+		<nd ref="9908416782"/>
+		<nd ref="71923566"/>
+		<nd ref="71919135"/>
+		<nd ref="71929985"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="track"/>
+		<tag k="cycleway:right:oneway" v="yes"/>
+		<tag k="cycleway:right:separation" v="flex_post"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="source:name" v="OSM US TIGER 2012 ROADS OVERLAY"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="194654762">
+		<nd ref="1001516277"/>
+		<nd ref="8754581063"/>
+		<nd ref="7629147290"/>
+		<nd ref="8754581092"/>
+		<nd ref="8754581090"/>
+		<nd ref="8754581093"/>
+		<nd ref="8754581089"/>
+		<nd ref="8754581094"/>
+		<nd ref="8754581091"/>
+		<nd ref="8754581095"/>
+		<nd ref="365944884"/>
+		<nd ref="11729777821"/>
+		<nd ref="61329299"/>
+		<nd ref="11729777820"/>
+		<nd ref="1001516268"/>
+		<nd ref="11729777819"/>
+		<nd ref="11729777818"/>
+		<nd ref="61329308"/>
+		<nd ref="11729777817"/>
+		<nd ref="11729776343"/>
+		<nd ref="61325530"/>
+		<nd ref="61325532"/>
+		<nd ref="11729776341"/>
+		<nd ref="11729776340"/>
+		<nd ref="1001516305"/>
+		<nd ref="11729776330"/>
+		<nd ref="61325527"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="track"/>
+		<tag k="cycleway:left:oneway" v="-1"/>
+		<tag k="cycleway:left:separation" v="flex_post"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="cycleway:right:lane" v="pictogram"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="mapillary" v="1114533706665868"/>
+		<tag k="massgis:way_id" v="124802"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="oneway:bicycle" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="survey:date" v="2024-03-15"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="257046541">
+		<nd ref="68693262"/>
+		<nd ref="5583001332"/>
+		<nd ref="2626624069"/>
+		<nd ref="68688900"/>
+		<nd ref="68678392"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="114913"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="334238652">
+		<nd ref="71406527"/>
+		<nd ref="71386862"/>
+		<nd ref="8487949645"/>
+		<nd ref="71425601"/>
+		<nd ref="71720317"/>
+		<nd ref="71653055"/>
+		<nd ref="71528292"/>
+		<nd ref="71505952"/>
+		<nd ref="71581965"/>
+		<nd ref="71599372"/>
+		<nd ref="71520548"/>
+		<nd ref="71479015"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108153"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="370648261">
+		<nd ref="2954833769"/>
+		<nd ref="3163316971"/>
+		<nd ref="64658059"/>
+		<nd ref="3163316989"/>
+		<nd ref="3163316998"/>
+		<nd ref="64651815"/>
+		<nd ref="64642413"/>
+		<nd ref="64646142"/>
+		<nd ref="64644094"/>
+		<nd ref="64647847"/>
+		<nd ref="64650626"/>
+		<nd ref="5579293103"/>
+		<nd ref="5579293102"/>
+		<nd ref="64655132"/>
+		<nd ref="5579293101"/>
+		<nd ref="64658991"/>
+		<nd ref="64650971"/>
+		<nd ref="5579293100"/>
+		<nd ref="5579293099"/>
+		<nd ref="64660211"/>
+		<nd ref="5579293098"/>
+		<nd ref="5579293097"/>
+		<nd ref="64656446"/>
+		<nd ref="64651181"/>
+		<nd ref="64653100"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="195259"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="sidewalk" v="right"/>
+		<tag k="sidewalk:right:surface" v="asphalt"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090041"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="580413856">
+		<nd ref="65341308"/>
+		<nd ref="2504514142"/>
+		<nd ref="2504514143"/>
+		<nd ref="65350622"/>
+		<nd ref="65346120"/>
+		<nd ref="2504514154"/>
+		<nd ref="2504514153"/>
+		<nd ref="2504514152"/>
+		<nd ref="65370095"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="198935"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="583306495">
+		<nd ref="68678392"/>
+		<nd ref="68654980"/>
+		<nd ref="2626624152"/>
+		<nd ref="2626624156"/>
+		<nd ref="68691773"/>
+		<nd ref="2626624168"/>
+		<nd ref="2626624170"/>
+		<nd ref="2626624171"/>
+		<nd ref="68656357"/>
+		<nd ref="68698476"/>
+		<nd ref="2626624164"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="114913"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="583306496">
+		<nd ref="68654456"/>
+		<nd ref="5580705023"/>
+		<nd ref="68670928"/>
+		<nd ref="68668853"/>
+		<nd ref="2626624193"/>
+		<nd ref="2626624195"/>
+		<nd ref="2626624199"/>
+		<nd ref="68648819"/>
+		<nd ref="2626624203"/>
+		<nd ref="68690611"/>
+		<nd ref="5580828677"/>
+		<nd ref="5580828671"/>
+		<nd ref="68660759"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="190655"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="583306497">
+		<nd ref="68662749"/>
+		<nd ref="2626624104"/>
+		<nd ref="2626624106"/>
+		<nd ref="2626624110"/>
+		<nd ref="2626624112"/>
+		<nd ref="2626624115"/>
+		<nd ref="2626624117"/>
+		<nd ref="2626624119"/>
+		<nd ref="2626624121"/>
+		<nd ref="68655237"/>
+		<nd ref="68702792"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="190655"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091802"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="624730156">
+		<nd ref="70505976"/>
+		<nd ref="70508195"/>
+		<nd ref="70512139"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="144243"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092051"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="696948881">
+		<nd ref="67003489"/>
+		<nd ref="7843115760"/>
+		<nd ref="67021884"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="lane"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="167781"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="704169571">
+		<nd ref="67021884"/>
+		<nd ref="5952146542"/>
+		<nd ref="5952146543"/>
+		<nd ref="67011124"/>
+		<nd ref="67028173"/>
+		<nd ref="5952146547"/>
+		<nd ref="9634410830"/>
+		<nd ref="5952146549"/>
+		<nd ref="5952146550"/>
+		<nd ref="67027384"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:left" v="lane"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="167781"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="845268318">
+		<nd ref="71952333"/>
+		<nd ref="1039714931"/>
+		<nd ref="7672322986"/>
+		<nd ref="1815340048"/>
+		<nd ref="7672307084"/>
+		<nd ref="71917815"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="designated"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="track"/>
+		<tag k="cycleway:right:oneway" v="yes"/>
+		<tag k="cycleway:right:separation" v="flex_post"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="845268319">
+		<nd ref="71938772"/>
+		<nd ref="71932428"/>
+		<nd ref="1038907899"/>
+		<nd ref="1038908130"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="designated"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="maxspeed:type" v="US:urban"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:left" v="no"/>
+		<tag k="parking:right" v="lane"/>
+		<tag k="parking:right:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="858811411">
+		<nd ref="69522874"/>
+		<nd ref="5652133935"/>
+		<nd ref="3269864195"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108414"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093901"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="858811412">
+		<nd ref="3269864195"/>
+		<nd ref="14121396018"/>
+		<nd ref="5652133933"/>
+		<nd ref="14121396019"/>
+		<nd ref="14121396020"/>
+		<nd ref="5652133934"/>
+		<nd ref="69567199"/>
+		<nd ref="14121396021"/>
+		<nd ref="14121396022"/>
+		<nd ref="14121396023"/>
+		<nd ref="14121396024"/>
+		<nd ref="14121396027"/>
+		<nd ref="5652133930"/>
+		<nd ref="5652133932"/>
+		<nd ref="69523705"/>
+		<nd ref="5652133929"/>
+		<nd ref="5652133931"/>
+		<nd ref="69587630"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108414"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093901"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="858811414">
+		<nd ref="14121396025"/>
+		<nd ref="69551912"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108414"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093901"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="894510021">
+		<nd ref="67027384"/>
+		<nd ref="7847936538"/>
+		<nd ref="6755703248"/>
+		<nd ref="67024679"/>
+		<nd ref="9788872488"/>
+		<nd ref="67021017"/>
+		<nd ref="6755536995"/>
+		<nd ref="9634410831"/>
+		<nd ref="7843115629"/>
+		<nd ref="67008767"/>
+		<nd ref="7843115635"/>
+		<nd ref="5952479887"/>
+		<nd ref="5952478566"/>
+		<nd ref="67014457"/>
+		<nd ref="66999805"/>
+		<nd ref="5952478579"/>
+		<nd ref="5952478562"/>
+		<nd ref="5952478563"/>
+		<nd ref="945573952"/>
+		<nd ref="5955545390"/>
+		<nd ref="67003103"/>
+		<nd ref="67026112"/>
+		<nd ref="67001888"/>
+		<nd ref="66999811"/>
+		<nd ref="5952478568"/>
+		<nd ref="5952479885"/>
+		<nd ref="67015994"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="shared_lane"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="167781"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1047727991">
+		<nd ref="67015994"/>
+		<nd ref="9634410832"/>
+		<nd ref="9634410833"/>
+		<nd ref="67024290"/>
+		<nd ref="945573953"/>
+		<nd ref="5952488796"/>
+		<nd ref="5952488797"/>
+		<nd ref="5952488799"/>
+		<nd ref="5952488798"/>
+		<nd ref="5955418398"/>
+		<nd ref="12032291379"/>
+		<nd ref="67024192"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway" v="lane"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="167781"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1111935335">
+		<nd ref="61170997"/>
+		<nd ref="12027167994"/>
+		<nd ref="10172824236"/>
+		<nd ref="1039715009"/>
+		<nd ref="9908416782"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="track"/>
+		<tag k="cycleway:right:oneway" v="yes"/>
+		<tag k="cycleway:right:separation" v="flex_post"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="source:name" v="OSM US TIGER 2012 ROADS OVERLAY"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1111935337">
+		<nd ref="71948297"/>
+		<nd ref="71929394"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="designated"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="lane"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1111935338">
+		<nd ref="71929985"/>
+		<nd ref="11683586903"/>
+		<nd ref="71948297"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="designated"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="share_busway"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1256768245">
+		<nd ref="71925583"/>
+		<nd ref="11683586966"/>
+		<nd ref="71944969"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="track"/>
+		<tag k="cycleway:right:oneway" v="yes"/>
+		<tag k="cycleway:right:separation" v="flex_post"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="maxspeed:type" v="US:urban"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1298910337">
+		<nd ref="1965454587"/>
+		<nd ref="7894108821"/>
+		<nd ref="71952333"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="designated"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1317231437">
+		<nd ref="66421246"/>
+		<nd ref="12190985292"/>
+		<nd ref="12190985293"/>
+		<nd ref="66433662"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="184770"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.5"/>
+	</way>
+<way id="1334646839">
+		<nd ref="71944969"/>
+		<nd ref="71938772"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="designated"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="no"/>
+		<tag k="cycleway:right" v="separate"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="122081"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="maxspeed:type" v="US:urban"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1462396957">
+		<nd ref="65577748"/>
+		<nd ref="65557794"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142309"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1475528681">
+		<nd ref="61325527"/>
+		<nd ref="7629147292"/>
+		<nd ref="6124523694"/>
+		<nd ref="61325523"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="no"/>
+		<tag k="condition" v="fair"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="pedestrian"/>
+		<tag k="lit" v="yes"/>
+		<tag k="mapillary" v="374829155463409"/>
+		<tag k="massgis:way_id" v="124802"/>
+		<tag k="motor_vehicle" v="no"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="survey:date" v="2024-03-12"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="1548978455">
+		<nd ref="14088686154"/>
+		<nd ref="14088686155"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="parking:left" v="lane"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1548978456">
+		<nd ref="14088686155"/>
+		<nd ref="3160399669"/>
+		<nd ref="3847070123"/>
+		<nd ref="3847070125"/>
+		<nd ref="74310829"/>
+		<nd ref="3847070131"/>
+		<nd ref="3847070133"/>
+		<nd ref="74383425"/>
+		<nd ref="74302599"/>
+		<nd ref="3453159713"/>
+		<nd ref="74334485"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1548978457">
+		<nd ref="14088673612"/>
+		<nd ref="74388563"/>
+		<nd ref="13615324313"/>
+		<nd ref="14088673613"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="parking:left" v="lane"/>
+		<tag k="parking:left:orientation" v="parallel"/>
+		<tag k="parking:right" v="no"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1548978458">
+		<nd ref="14088673613"/>
+		<nd ref="3160399516"/>
+		<nd ref="3160399565"/>
+		<nd ref="14088686154"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="Bow Street"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+  </modify>
+</osmChange>

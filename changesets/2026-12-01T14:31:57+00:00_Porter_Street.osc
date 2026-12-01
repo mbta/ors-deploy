@@ -1,0 +1,1783 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8604852">
+		<nd ref="61170875"/>
+		<nd ref="6113593694"/>
+		<nd ref="11123457015"/>
+		<nd ref="473486907"/>
+		<nd ref="945798754"/>
+		<nd ref="61171594"/>
+		<nd ref="473486904"/>
+		<nd ref="7259913017"/>
+		<nd ref="61170673"/>
+		<nd ref="61170676"/>
+		<nd ref="61182026"/>
+		<nd ref="61173625"/>
+		<nd ref="11123457019"/>
+		<nd ref="5274403206"/>
+		<nd ref="61173421"/>
+		<nd ref="5274403207"/>
+		<nd ref="61170622"/>
+		<nd ref="7916431996"/>
+		<nd ref="61170585"/>
+		<nd ref="71928786"/>
+		<nd ref="71930338"/>
+		<nd ref="11123457010"/>
+		<nd ref="5238744366"/>
+		<nd ref="61170593"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="149002"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008141127"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="8615944">
+		<nd ref="61325849"/>
+		<nd ref="7894108762"/>
+		<nd ref="61317601"/>
+		<nd ref="7894108701"/>
+		<nd ref="61324540"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="130161"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="8639377">
+		<nd ref="61352481"/>
+		<nd ref="8773851512"/>
+		<nd ref="10280489975"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="cycleway:right:lane" v="pictogram"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N348"/>
+		<tag k="massgis:way_id" v="158253"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="25.9"/>
+	</way>
+<way id="8648017">
+		<nd ref="61489946"/>
+		<nd ref="7632767558"/>
+		<nd ref="8688830133"/>
+		<nd ref="7003018974"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8649383">
+		<nd ref="8654467505"/>
+		<nd ref="8654475956"/>
+		<nd ref="61447536"/>
+		<nd ref="8773851500"/>
+		<nd ref="11371696766"/>
+		<nd ref="8773851513"/>
+		<nd ref="1404985355"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="158253"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="25.9"/>
+	</way>
+<way id="8650481">
+		<nd ref="61340072"/>
+		<nd ref="12122942624"/>
+		<nd ref="61340351"/>
+		<nd ref="9246806045"/>
+		<nd ref="6989601842"/>
+		<nd ref="61340378"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="108578"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="8651466">
+		<nd ref="61373756"/>
+		<nd ref="61385109"/>
+		<nd ref="8654475954"/>
+		<nd ref="8654467506"/>
+		<nd ref="8654467507"/>
+		<nd ref="8654467508"/>
+		<nd ref="8654467505"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="massgis:way_id" v="158253"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+	</way>
+<way id="8652310">
+		<nd ref="61357084"/>
+		<nd ref="61357077"/>
+		<nd ref="7425631862"/>
+		<nd ref="9979947483"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="207873"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="20.1"/>
+	</way>
+<way id="8655543">
+		<nd ref="61723010"/>
+		<nd ref="61720725"/>
+		<nd ref="61729060"/>
+		<nd ref="61725345"/>
+		<nd ref="8856691901"/>
+		<nd ref="61720924"/>
+		<nd ref="61723376"/>
+		<nd ref="61721197"/>
+		<nd ref="61721632"/>
+		<nd ref="61725882"/>
+		<nd ref="61724208"/>
+		<nd ref="61726451"/>
+		<nd ref="61720254"/>
+		<nd ref="61728156"/>
+		<nd ref="61719779"/>
+		<nd ref="61725715"/>
+		<nd ref="61724260"/>
+		<nd ref="61726816"/>
+		<nd ref="61728835"/>
+		<nd ref="6948315067"/>
+		<nd ref="61721441"/>
+		<nd ref="61722923"/>
+		<nd ref="5262781901"/>
+		<nd ref="61722109"/>
+		<nd ref="61728024"/>
+		<nd ref="61719951"/>
+		<nd ref="61719708"/>
+		<nd ref="61720292"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="113581"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8655643">
+		<nd ref="61727161"/>
+		<nd ref="61727376"/>
+		<nd ref="61724758"/>
+		<nd ref="61721601"/>
+		<nd ref="61728079"/>
+		<nd ref="61722021"/>
+		<nd ref="61723317"/>
+		<nd ref="61719906"/>
+		<nd ref="61725208"/>
+		<nd ref="61722720"/>
+		<nd ref="61724371"/>
+		<nd ref="61719621"/>
+		<nd ref="61725596"/>
+		<nd ref="61726542"/>
+		<nd ref="61725969"/>
+		<nd ref="61723097"/>
+		<nd ref="61725243"/>
+		<nd ref="61725338"/>
+		<nd ref="61725305"/>
+		<nd ref="61725595"/>
+		<nd ref="61723125"/>
+		<nd ref="61723218"/>
+		<nd ref="61720142"/>
+		<nd ref="61719605"/>
+		<nd ref="61725423"/>
+		<nd ref="61720412"/>
+		<nd ref="61726911"/>
+		<nd ref="61723719"/>
+		<nd ref="61726476"/>
+		<nd ref="61724392"/>
+		<nd ref="61723206"/>
+		<nd ref="61723399"/>
+		<nd ref="61727778"/>
+		<nd ref="61720048"/>
+		<nd ref="61723227"/>
+		<nd ref="61720198"/>
+		<nd ref="61724159"/>
+		<nd ref="61726022"/>
+		<nd ref="61728964"/>
+		<nd ref="61727545"/>
+		<nd ref="61722410"/>
+		<nd ref="61728511"/>
+		<nd ref="61720429"/>
+		<nd ref="61722396"/>
+		<nd ref="61728931"/>
+		<nd ref="61726087"/>
+		<nd ref="61722732"/>
+		<nd ref="61725901"/>
+		<nd ref="61724223"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="113581"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8655654">
+		<nd ref="61721822"/>
+		<nd ref="61728993"/>
+		<nd ref="61728131"/>
+		<nd ref="61725137"/>
+		<nd ref="61719790"/>
+		<nd ref="61728877"/>
+		<nd ref="61725341"/>
+		<nd ref="61726227"/>
+		<nd ref="61726436"/>
+		<nd ref="61728755"/>
+		<nd ref="61726745"/>
+		<nd ref="61725018"/>
+		<nd ref="61721525"/>
+		<nd ref="61728881"/>
+		<nd ref="61728282"/>
+		<nd ref="61726560"/>
+		<nd ref="61724152"/>
+		<nd ref="61722450"/>
+		<nd ref="61727381"/>
+		<nd ref="61728107"/>
+		<nd ref="61724239"/>
+		<nd ref="61728280"/>
+		<nd ref="61720749"/>
+		<nd ref="61721277"/>
+		<nd ref="61725726"/>
+		<nd ref="61721545"/>
+		<nd ref="61723880"/>
+		<nd ref="61726702"/>
+		<nd ref="61727653"/>
+		<nd ref="61728656"/>
+		<nd ref="61728578"/>
+		<nd ref="61722128"/>
+		<nd ref="61721576"/>
+		<nd ref="61726306"/>
+		<nd ref="61720105"/>
+		<nd ref="7175366033"/>
+		<nd ref="61728826"/>
+		<nd ref="7175366029"/>
+		<nd ref="61728803"/>
+		<nd ref="61727884"/>
+		<nd ref="61722126"/>
+		<nd ref="61724404"/>
+		<nd ref="61726259"/>
+		<nd ref="61727655"/>
+		<nd ref="61720115"/>
+		<nd ref="61724198"/>
+		<nd ref="61726362"/>
+		<nd ref="61727879"/>
+		<nd ref="61725942"/>
+		<nd ref="61727533"/>
+		<nd ref="61724080"/>
+		<nd ref="61725230"/>
+		<nd ref="61728585"/>
+		<nd ref="61728391"/>
+		<nd ref="61720468"/>
+		<nd ref="61725793"/>
+		<nd ref="61725914"/>
+		<nd ref="61725441"/>
+		<nd ref="61726151"/>
+		<nd ref="61726502"/>
+		<nd ref="61720440"/>
+		<nd ref="61726232"/>
+		<nd ref="61720810"/>
+		<nd ref="61722404"/>
+		<nd ref="61722359"/>
+		<nd ref="7144824387"/>
+		<nd ref="61724831"/>
+		<nd ref="9085307142"/>
+		<nd ref="61720434"/>
+		<nd ref="7051598019"/>
+		<nd ref="61720946"/>
+		<nd ref="61723229"/>
+		<nd ref="7305557234"/>
+		<nd ref="61723305"/>
+		<nd ref="61728521"/>
+		<nd ref="61725430"/>
+		<nd ref="61719652"/>
+		<nd ref="61729147"/>
+		<nd ref="61729154"/>
+		<nd ref="61727173"/>
+		<nd ref="61723222"/>
+		<nd ref="61721253"/>
+		<nd ref="61726866"/>
+		<nd ref="61722664"/>
+		<nd ref="61729127"/>
+		<nd ref="61726187"/>
+		<nd ref="61722421"/>
+		<nd ref="61720776"/>
+		<nd ref="61725838"/>
+		<nd ref="7085448095"/>
+		<nd ref="6976500636"/>
+		<nd ref="61722663"/>
+		<nd ref="61728408"/>
+		<nd ref="9055819695"/>
+		<nd ref="61722589"/>
+		<nd ref="61723010"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="113581"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8858202">
+		<nd ref="64139800"/>
+		<nd ref="9943542873"/>
+		<nd ref="64218703"/>
+		<nd ref="64231195"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="123576"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8859312">
+		<nd ref="64231195"/>
+		<nd ref="64265353"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="123576"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8873962">
+		<nd ref="64600973"/>
+		<nd ref="64614270"/>
+		<nd ref="64575315"/>
+		<nd ref="64617644"/>
+		<nd ref="13444555979"/>
+		<nd ref="9664653370"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="148005"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085815"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="8878942">
+		<nd ref="64729008"/>
+		<nd ref="64704873"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="204280"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102034"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="8882360">
+		<nd ref="64772277"/>
+		<nd ref="64806603"/>
+		<nd ref="64754102"/>
+		<nd ref="7184127265"/>
+		<nd ref="64802076"/>
+		<nd ref="64800862"/>
+		<nd ref="64809262"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201984"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102359"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8884472">
+		<nd ref="64809262"/>
+		<nd ref="64796420"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201984"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102359"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="8890080">
+		<nd ref="64871506"/>
+		<nd ref="64902510"/>
+		<nd ref="64816326"/>
+		<nd ref="64900418"/>
+		<nd ref="64918184"/>
+		<nd ref="64891669"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="161065"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8911224">
+		<nd ref="5461731704"/>
+		<nd ref="5461731708"/>
+		<nd ref="65219358"/>
+		<nd ref="65252367"/>
+		<nd ref="65243545"/>
+		<nd ref="65195736"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189468"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090318"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="8922942">
+		<nd ref="65354276"/>
+		<nd ref="65364205"/>
+		<nd ref="65341116"/>
+		<nd ref="65346969"/>
+		<nd ref="65367637"/>
+		<nd ref="65335861"/>
+		<nd ref="65357295"/>
+		<nd ref="65354227"/>
+		<nd ref="65347182"/>
+		<nd ref="65332956"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="163524"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="sidewalk" v="both"/>
+		<tag k="sidewalk:both:surface" v="concrete"/>
+		<tag k="smoothness" v="good"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090428"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8954988">
+		<nd ref="65589883"/>
+		<nd ref="9453084614"/>
+		<nd ref="7679514046"/>
+		<nd ref="9993012840"/>
+		<nd ref="65577924"/>
+		<nd ref="9993012852"/>
+		<nd ref="65526825"/>
+		<nd ref="9993012851"/>
+		<nd ref="9993012847"/>
+		<nd ref="65576160"/>
+		<nd ref="9993012845"/>
+		<nd ref="9596064126"/>
+		<nd ref="9993012859"/>
+		<nd ref="65573618"/>
+		<nd ref="9596064125"/>
+		<nd ref="9993012858"/>
+		<nd ref="1831681615"/>
+		<nd ref="1831681610"/>
+		<nd ref="9993012855"/>
+		<nd ref="65566503"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211817"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="9005755">
+		<nd ref="66053397"/>
+		<nd ref="65956832"/>
+		<nd ref="66014906"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202341"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102630"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="9007033">
+		<nd ref="66023150"/>
+		<nd ref="66055410"/>
+		<nd ref="65934180"/>
+		<nd ref="66000287"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="135081"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090651"/>
+	</way>
+<way id="9033930">
+		<nd ref="66386131"/>
+		<nd ref="66406329"/>
+		<nd ref="66320645"/>
+		<nd ref="66366632"/>
+		<nd ref="66378462"/>
+		<nd ref="66365864"/>
+		<nd ref="66320782"/>
+		<nd ref="66357673"/>
+		<nd ref="66362858"/>
+		<nd ref="66395276"/>
+		<nd ref="66405482"/>
+		<nd ref="13564414246"/>
+		<nd ref="13564414245"/>
+		<nd ref="13564414244"/>
+		<nd ref="13564414251"/>
+		<nd ref="66417692"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="153341"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102854"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="9045281">
+		<nd ref="66570682"/>
+		<nd ref="1728368347"/>
+		<nd ref="3922529888"/>
+		<nd ref="8214361598"/>
+		<nd ref="13581642920"/>
+		<nd ref="13581642919"/>
+		<nd ref="13581642914"/>
+		<nd ref="3922064278"/>
+		<nd ref="3922064280"/>
+		<nd ref="3922529899"/>
+		<nd ref="66570800"/>
+		<tag k="alt_name" v="Healthcare Heroes Way"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176994"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091015"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="9079953">
+		<nd ref="5860938779"/>
+		<nd ref="67029692"/>
+		<nd ref="12000169953"/>
+		<nd ref="12000151218"/>
+		<nd ref="67017270"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="139061"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102946"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9102229">
+		<nd ref="67223702"/>
+		<nd ref="13887573096"/>
+		<nd ref="67231193"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="156263"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9115704">
+		<nd ref="67479673"/>
+		<nd ref="6226234070"/>
+		<nd ref="67482622"/>
+		<nd ref="67480661"/>
+		<nd ref="67496263"/>
+		<nd ref="67492932"/>
+		<nd ref="67487557"/>
+		<nd ref="67492062"/>
+		<nd ref="10096546126"/>
+		<nd ref="67487869"/>
+		<nd ref="10096546127"/>
+		<nd ref="10096546128"/>
+		<nd ref="67492072"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108451"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100931"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9135345">
+		<nd ref="67580944"/>
+		<nd ref="4418150961"/>
+		<nd ref="4418150962"/>
+		<nd ref="67724666"/>
+		<nd ref="4418150958"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="201761"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103142"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9139817">
+		<nd ref="67664973"/>
+		<nd ref="2341170285"/>
+		<nd ref="2341060036"/>
+		<nd ref="380451469"/>
+		<nd ref="7184958596"/>
+		<nd ref="7184958632"/>
+		<nd ref="7342298053"/>
+		<nd ref="7342297918"/>
+		<nd ref="67695306"/>
+		<nd ref="7342308494"/>
+		<nd ref="2341059747"/>
+		<nd ref="67690149"/>
+		<nd ref="67721993"/>
+		<nd ref="8412019152"/>
+		<nd ref="8412019149"/>
+		<nd ref="7342301480"/>
+		<nd ref="67723331"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="189861"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091716"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9236211">
+		<nd ref="68931691"/>
+		<nd ref="69019979"/>
+		<nd ref="5477790018"/>
+		<nd ref="2876914058"/>
+		<nd ref="5477831417"/>
+		<nd ref="69104551"/>
+		<nd ref="69063678"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119654"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9236544">
+		<nd ref="68981371"/>
+		<nd ref="14059247044"/>
+		<nd ref="69089827"/>
+		<nd ref="69070159"/>
+		<nd ref="6869302468"/>
+		<nd ref="69027439"/>
+		<nd ref="9065158655"/>
+		<nd ref="68918931"/>
+		<nd ref="68931691"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="119654"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093715"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9272239">
+		<nd ref="69551405"/>
+		<nd ref="69532394"/>
+		<nd ref="69506373"/>
+		<nd ref="6275452566"/>
+		<nd ref="69528063"/>
+		<nd ref="69554798"/>
+		<nd ref="69513191"/>
+		<nd ref="2031325457"/>
+		<nd ref="69533226"/>
+		<nd ref="69512170"/>
+		<nd ref="69494403"/>
+		<nd ref="8323674457"/>
+		<nd ref="69520703"/>
+		<nd ref="2031325455"/>
+		<nd ref="69519236"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="134876"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="9317347">
+		<nd ref="70250720"/>
+		<nd ref="7849703015"/>
+		<nd ref="70252606"/>
+		<nd ref="70223732"/>
+		<nd ref="70214576"/>
+		<nd ref="70227221"/>
+		<nd ref="70253055"/>
+		<nd ref="70238619"/>
+		<nd ref="70214941"/>
+		<nd ref="70225590"/>
+		<nd ref="70213783"/>
+		<nd ref="70251553"/>
+		<nd ref="70223882"/>
+		<nd ref="2639935510"/>
+		<nd ref="70214108"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185828"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094247"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9324460">
+		<nd ref="70071141"/>
+		<nd ref="70239607"/>
+		<nd ref="70050076"/>
+		<nd ref="70146204"/>
+		<nd ref="70061751"/>
+		<nd ref="70296991"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9350804">
+		<nd ref="7214361281"/>
+		<nd ref="5472193821"/>
+		<nd ref="7214405489"/>
+		<nd ref="7214405059"/>
+		<nd ref="11065539926"/>
+		<nd ref="5472193827"/>
+		<nd ref="5472193822"/>
+		<nd ref="70684059"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="128332"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="ref" v="MA 27"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9351088">
+		<nd ref="70625276"/>
+		<nd ref="7214395445"/>
+		<nd ref="7566388675"/>
+		<nd ref="5664041658"/>
+		<nd ref="5664041660"/>
+		<nd ref="5664041659"/>
+		<nd ref="6773818164"/>
+		<nd ref="11070034196"/>
+		<nd ref="70673721"/>
+		<nd ref="11068834283"/>
+		<nd ref="70686470"/>
+		<nd ref="11068811898"/>
+		<nd ref="11068811899"/>
+		<nd ref="70712376"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="128332"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9357226">
+		<nd ref="70717529"/>
+		<nd ref="70750776"/>
+		<nd ref="70818542"/>
+		<nd ref="70809962"/>
+		<nd ref="70794185"/>
+		<nd ref="70838705"/>
+		<nd ref="70778267"/>
+		<nd ref="70729921"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="165903"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101240"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9357408">
+		<nd ref="70723793"/>
+		<nd ref="70738492"/>
+		<nd ref="70759179"/>
+		<nd ref="70837820"/>
+		<nd ref="70812394"/>
+		<nd ref="70820878"/>
+		<nd ref="70734828"/>
+		<nd ref="70818575"/>
+		<nd ref="70825154"/>
+		<nd ref="70721211"/>
+		<nd ref="70771966"/>
+		<nd ref="70820137"/>
+		<nd ref="70796160"/>
+		<nd ref="70780736"/>
+		<nd ref="70778124"/>
+		<nd ref="70747475"/>
+		<nd ref="70824654"/>
+		<nd ref="70757457"/>
+		<nd ref="70837852"/>
+		<nd ref="70739367"/>
+		<nd ref="70728933"/>
+		<nd ref="70737223"/>
+		<nd ref="70805388"/>
+		<nd ref="70717529"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="165903"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101240"/>
+		<tag k="width" v="14.6"/>
+	</way>
+<way id="9360731">
+		<nd ref="70859483"/>
+		<nd ref="70872983"/>
+		<nd ref="70867174"/>
+		<nd ref="70870633"/>
+		<nd ref="70862517"/>
+		<nd ref="70872812"/>
+		<nd ref="70867844"/>
+		<nd ref="70862968"/>
+		<nd ref="70876326"/>
+		<nd ref="70875530"/>
+		<nd ref="70877310"/>
+		<nd ref="70865632"/>
+		<nd ref="70870587"/>
+		<nd ref="70867423"/>
+		<nd ref="70874538"/>
+		<nd ref="70874251"/>
+		<nd ref="5675496796"/>
+		<nd ref="70860591"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="116064"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094400"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9388958">
+		<nd ref="71346684"/>
+		<nd ref="71326614"/>
+		<nd ref="71364954"/>
+		<nd ref="5291921198"/>
+		<nd ref="5291921196"/>
+		<nd ref="5291921194"/>
+		<nd ref="71303941"/>
+		<nd ref="12047128743"/>
+		<nd ref="5291921200"/>
+		<nd ref="5291921202"/>
+		<nd ref="5291895763"/>
+		<nd ref="71317689"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="198286"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093215"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="9471749">
+		<nd ref="72593229"/>
+		<nd ref="13956482591"/>
+		<nd ref="72625025"/>
+		<nd ref="10028349639"/>
+		<nd ref="72638225"/>
+		<nd ref="72585340"/>
+		<nd ref="72590932"/>
+		<nd ref="9053316783"/>
+		<nd ref="72577664"/>
+		<nd ref="72642272"/>
+		<nd ref="9053316773"/>
+		<nd ref="7915511836"/>
+		<nd ref="72580160"/>
+		<nd ref="72631827"/>
+		<nd ref="72578312"/>
+		<nd ref="72599210"/>
+		<nd ref="72628202"/>
+		<nd ref="72617313"/>
+		<nd ref="72601095"/>
+		<nd ref="72596139"/>
+		<nd ref="10028349638"/>
+		<nd ref="72595251"/>
+		<nd ref="72608683"/>
+		<nd ref="72609927"/>
+		<nd ref="72634204"/>
+		<nd ref="72594685"/>
+		<nd ref="72600963"/>
+		<nd ref="6765946947"/>
+		<nd ref="72592981"/>
+		<nd ref="72607065"/>
+		<nd ref="72588882"/>
+		<nd ref="72614644"/>
+		<nd ref="72629332"/>
+		<nd ref="72637415"/>
+		<nd ref="72592833"/>
+		<nd ref="72609744"/>
+		<nd ref="72587417"/>
+		<nd ref="72635792"/>
+		<nd ref="72613142"/>
+		<nd ref="72592083"/>
+		<nd ref="72590945"/>
+		<nd ref="72642063"/>
+		<nd ref="72616734"/>
+		<nd ref="72610662"/>
+		<nd ref="72581412"/>
+		<nd ref="72617718"/>
+		<nd ref="72608560"/>
+		<nd ref="72640031"/>
+		<nd ref="72607439"/>
+		<nd ref="72593417"/>
+		<nd ref="72593485"/>
+		<nd ref="72638186"/>
+		<nd ref="72634352"/>
+		<nd ref="72630437"/>
+		<nd ref="72618249"/>
+		<nd ref="72612891"/>
+		<nd ref="72585502"/>
+		<nd ref="72603769"/>
+		<nd ref="72629547"/>
+		<nd ref="6765946937"/>
+		<nd ref="72606439"/>
+		<nd ref="72589265"/>
+		<nd ref="72615275"/>
+		<nd ref="72635676"/>
+		<nd ref="72604290"/>
+		<nd ref="72613296"/>
+		<nd ref="72583948"/>
+		<nd ref="72628590"/>
+		<nd ref="72597756"/>
+		<nd ref="72641617"/>
+		<nd ref="72579647"/>
+		<nd ref="72590200"/>
+		<nd ref="72578220"/>
+		<nd ref="72639839"/>
+		<nd ref="72637719"/>
+		<nd ref="72631225"/>
+		<nd ref="72582988"/>
+		<nd ref="6765946941"/>
+		<nd ref="72623009"/>
+		<nd ref="72627120"/>
+		<nd ref="7863469862"/>
+		<nd ref="72600317"/>
+		<nd ref="72592914"/>
+		<nd ref="72584392"/>
+		<nd ref="72632618"/>
+		<nd ref="72636946"/>
+		<nd ref="6878266199"/>
+		<nd ref="72600884"/>
+		<nd ref="72597864"/>
+		<nd ref="72634649"/>
+		<nd ref="6774203408"/>
+		<nd ref="72621799"/>
+		<nd ref="72631072"/>
+		<nd ref="72638545"/>
+		<nd ref="72629973"/>
+		<nd ref="72580638"/>
+		<nd ref="72615350"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108744"/>
+		<tag k="maxspeed" v="40 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101213"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9503328">
+		<nd ref="73101994"/>
+		<nd ref="73087223"/>
+		<nd ref="73094971"/>
+		<nd ref="73118617"/>
+		<nd ref="73085568"/>
+		<nd ref="8370432590"/>
+		<nd ref="8370432582"/>
+		<nd ref="73101622"/>
+		<nd ref="8646705960"/>
+		<nd ref="8646705947"/>
+		<nd ref="73100138"/>
+		<nd ref="73125558"/>
+		<nd ref="73086570"/>
+		<nd ref="73089341"/>
+		<nd ref="73084848"/>
+		<nd ref="3108675272"/>
+		<nd ref="3108675273"/>
+		<nd ref="73122004"/>
+		<nd ref="3108675275"/>
+		<nd ref="3108675276"/>
+		<nd ref="73086165"/>
+		<nd ref="73087455"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="136174"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094641"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9503329">
+		<nd ref="73083894"/>
+		<nd ref="73107786"/>
+		<nd ref="73120237"/>
+		<nd ref="3108675283"/>
+		<nd ref="73119759"/>
+		<nd ref="3108675284"/>
+		<nd ref="3108675285"/>
+		<nd ref="73105434"/>
+		<nd ref="73113528"/>
+		<nd ref="3108675297"/>
+		<nd ref="3108675298"/>
+		<nd ref="3108675300"/>
+		<nd ref="3108675301"/>
+		<nd ref="73092188"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="136174"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094641"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9503395">
+		<nd ref="73087455"/>
+		<nd ref="73083894"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="136174"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094641"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9520314">
+		<nd ref="73402066"/>
+		<nd ref="73374901"/>
+		<nd ref="73391393"/>
+		<nd ref="73367937"/>
+		<nd ref="73340191"/>
+		<nd ref="73353192"/>
+		<nd ref="73344699"/>
+		<nd ref="73411190"/>
+		<nd ref="73343954"/>
+		<nd ref="73413983"/>
+		<nd ref="73341630"/>
+		<nd ref="73379047"/>
+		<nd ref="73338919"/>
+		<nd ref="73344832"/>
+		<nd ref="73381796"/>
+		<nd ref="73347108"/>
+		<nd ref="73374408"/>
+		<nd ref="73376472"/>
+		<nd ref="73413966"/>
+		<nd ref="73341007"/>
+		<nd ref="73341805"/>
+		<nd ref="73345209"/>
+		<nd ref="73384134"/>
+		<nd ref="73392144"/>
+		<nd ref="73381748"/>
+		<nd ref="73348323"/>
+		<nd ref="73403104"/>
+		<nd ref="73354641"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="185614"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100555"/>
+		<tag k="width" v="11.3"/>
+	</way>
+<way id="9521184">
+		<nd ref="73394162"/>
+		<nd ref="73375920"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="109139"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094718"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9548698">
+		<nd ref="73720574"/>
+		<nd ref="73690200"/>
+		<nd ref="73696992"/>
+		<nd ref="73686903"/>
+		<nd ref="73758587"/>
+		<nd ref="73722938"/>
+		<nd ref="73829943"/>
+		<nd ref="73671922"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="208367"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094736"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9569153">
+		<nd ref="74114832"/>
+		<nd ref="14070948131"/>
+		<nd ref="974028398"/>
+		<nd ref="74103280"/>
+		<nd ref="74153911"/>
+		<nd ref="14070948121"/>
+		<nd ref="74103182"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="128340"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094808"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9589403">
+		<nd ref="74372672"/>
+		<nd ref="3811079894"/>
+		<nd ref="3811079893"/>
+		<nd ref="3811079892"/>
+		<nd ref="3811079891"/>
+		<nd ref="3811079889"/>
+		<nd ref="3811079890"/>
+		<nd ref="74361727"/>
+		<nd ref="74338954"/>
+		<nd ref="9791536015"/>
+		<nd ref="9791536016"/>
+		<nd ref="74369883"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9593748">
+		<nd ref="74529755"/>
+		<nd ref="74550031"/>
+		<nd ref="74512921"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="139465"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093008"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="30007263">
+		<nd ref="330322074"/>
+		<nd ref="330294305"/>
+		<nd ref="330293451"/>
+		<nd ref="13545723609"/>
+		<nd ref="330319962"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="157058"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="83059573">
+		<nd ref="66570800"/>
+		<nd ref="66581867"/>
+		<nd ref="66564118"/>
+		<nd ref="66564485"/>
+		<nd ref="66576937"/>
+		<nd ref="66569972"/>
+		<nd ref="66577061"/>
+		<nd ref="66571720"/>
+		<nd ref="66554907"/>
+		<nd ref="66566958"/>
+		<nd ref="66574071"/>
+		<nd ref="66580578"/>
+		<nd ref="66568076"/>
+		<nd ref="66557055"/>
+		<nd ref="66568203"/>
+		<nd ref="66560349"/>
+		<tag k="alt_name" v="Healthcare Heroes Way"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Porter Street"/>
+	</way>
+<way id="196470771">
+		<nd ref="7003018974"/>
+		<nd ref="61339706"/>
+		<nd ref="7003018972"/>
+		<nd ref="2068027290"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="196470772">
+		<nd ref="2068027289"/>
+		<nd ref="6905954049"/>
+		<nd ref="61347665"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="196470774">
+		<nd ref="2068027290"/>
+		<nd ref="2068027289"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="197023712">
+		<nd ref="61339691"/>
+		<nd ref="2073106517"/>
+		<nd ref="5456777590"/>
+		<nd ref="8977528634"/>
+		<nd ref="6997778214"/>
+		<nd ref="8977528636"/>
+		<nd ref="5325689510"/>
+		<nd ref="13826305931"/>
+		<nd ref="13826305932"/>
+		<nd ref="6997736044"/>
+		<nd ref="61452121"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="horse" v="private"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="motor_vehicle" v="private"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="197023714">
+		<nd ref="61452011"/>
+		<nd ref="5456777603"/>
+		<nd ref="2068577865"/>
+		<nd ref="13826305953"/>
+		<nd ref="13826305954"/>
+		<nd ref="61452135"/>
+		<nd ref="13826305956"/>
+		<nd ref="13826305957"/>
+		<nd ref="13826305955"/>
+		<nd ref="61452115"/>
+		<nd ref="2073351069"/>
+		<nd ref="5351504515"/>
+		<nd ref="61452109"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="439241317">
+		<nd ref="74626783"/>
+		<nd ref="74479395"/>
+		<nd ref="74734421"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="531367963">
+		<nd ref="73207000"/>
+		<nd ref="5194749993"/>
+		<nd ref="73161226"/>
+		<nd ref="5194749982"/>
+		<nd ref="73168807"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="130920"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092735"/>
+		<tag k="width" v="7.9"/>
+	</way>
+<way id="554540762">
+		<nd ref="61452121"/>
+		<nd ref="13398181096"/>
+		<nd ref="13826305958"/>
+		<nd ref="13826305959"/>
+		<nd ref="13826305960"/>
+		<nd ref="5351504518"/>
+		<nd ref="6997736055"/>
+		<nd ref="13826305952"/>
+		<nd ref="5351504519"/>
+		<nd ref="13826305951"/>
+		<nd ref="5351504520"/>
+		<nd ref="13826305950"/>
+		<nd ref="13826305949"/>
+		<nd ref="13826305948"/>
+		<nd ref="13826305947"/>
+		<nd ref="5351506121"/>
+		<nd ref="5351506122"/>
+		<nd ref="5351506123"/>
+		<nd ref="13826305946"/>
+		<nd ref="7483137087"/>
+		<nd ref="7483137090"/>
+		<nd ref="5351504517"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="554541419">
+		<nd ref="9323318805"/>
+		<nd ref="7483137085"/>
+		<nd ref="2950259844"/>
+		<nd ref="61406899"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="destination" v="Terminal A B C E;Airport Exit"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="5"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="3"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="turn:lanes:forward" v="||right"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="591692027">
+		<nd ref="66560349"/>
+		<nd ref="7183637387"/>
+		<nd ref="66581181"/>
+		<nd ref="66583710"/>
+		<nd ref="66571779"/>
+		<nd ref="66564653"/>
+		<nd ref="66567700"/>
+		<nd ref="66578487"/>
+		<nd ref="66582390"/>
+		<nd ref="66567860"/>
+		<nd ref="1728553014"/>
+		<nd ref="1728553016"/>
+		<nd ref="66579341"/>
+		<nd ref="1728553017"/>
+		<nd ref="66563340"/>
+		<tag k="alt_name" v="Healthcare Heroes Way"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Porter Street"/>
+	</way>
+<way id="632507736">
+		<nd ref="7214361281"/>
+		<nd ref="9533616859"/>
+		<nd ref="11065684033"/>
+		<nd ref="11065684032"/>
+		<nd ref="7572829274"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="144033"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 138"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="643706091">
+		<nd ref="61347665"/>
+		<nd ref="6905954055"/>
+		<nd ref="5456777597"/>
+		<nd ref="61339655"/>
+		<nd ref="5456777584"/>
+		<nd ref="61339696"/>
+		<nd ref="6970042792"/>
+		<nd ref="61339691"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="913048169">
+		<nd ref="61724443"/>
+		<nd ref="61727161"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="113581"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="913048170">
+		<nd ref="61720292"/>
+		<nd ref="61720308"/>
+		<nd ref="61721217"/>
+		<nd ref="61728110"/>
+		<nd ref="61721596"/>
+		<nd ref="61724555"/>
+		<nd ref="61722671"/>
+		<nd ref="61725319"/>
+		<nd ref="61719643"/>
+		<nd ref="61728503"/>
+		<nd ref="61720553"/>
+		<nd ref="61723505"/>
+		<nd ref="61724391"/>
+		<nd ref="61725394"/>
+		<nd ref="61727659"/>
+		<nd ref="61728444"/>
+		<nd ref="61723050"/>
+		<nd ref="61723118"/>
+		<nd ref="61725660"/>
+		<nd ref="61719689"/>
+		<nd ref="61719845"/>
+		<nd ref="61724443"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="113581"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008151833"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="933747310">
+		<nd ref="8654519519"/>
+		<nd ref="11371714771"/>
+		<nd ref="7120934192"/>
+		<nd ref="11371714770"/>
+		<nd ref="61352481"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="933754813">
+		<nd ref="8654475957"/>
+		<nd ref="8654467509"/>
+		<nd ref="8654467510"/>
+		<nd ref="8654467511"/>
+		<nd ref="8654467512"/>
+		<nd ref="8654495816"/>
+		<nd ref="8654467513"/>
+		<nd ref="8654467514"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N348"/>
+		<tag k="massgis:way_id" v="158253"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="turn:lanes" v="left;right|right"/>
+		<tag k="width" v="25.9"/>
+	</way>
+<way id="966673716">
+		<nd ref="8710535933"/>
+		<nd ref="11065684048"/>
+		<nd ref="11070320273"/>
+		<nd ref="11065684049"/>
+		<nd ref="7214361281"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="144033"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 138"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1005778645">
+		<nd ref="65215223"/>
+		<nd ref="5461731704"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="189468"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090318"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="1010495207">
+		<nd ref="5351504517"/>
+		<nd ref="9323318805"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="5"/>
+		<tag k="lanes:backward" v="2"/>
+		<tag k="lanes:forward" v="3"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1010495208">
+		<nd ref="5351504517"/>
+		<nd ref="61452011"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="turn:lanes" v="none|right"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1119840926">
+		<nd ref="9979947483"/>
+		<nd ref="12166896874"/>
+		<nd ref="8688890838"/>
+		<nd ref="7632767564"/>
+		<nd ref="61363960"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207873"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="turn:lanes" v="left;slight_left|right"/>
+		<tag k="width" v="20.1"/>
+	</way>
+<way id="1124201030">
+		<nd ref="10280489975"/>
+		<nd ref="8654442010"/>
+		<nd ref="8773851499"/>
+		<nd ref="61451270"/>
+		<nd ref="8654492405"/>
+		<nd ref="8654492407"/>
+		<nd ref="8654475957"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:right" v="shared_lane"/>
+		<tag k="cycleway:right:lane" v="pictogram"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:ref" v="0 N348"/>
+		<tag k="massgis:way_id" v="158253"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="|through;right"/>
+		<tag k="width" v="25.9"/>
+	</way>
+<way id="1513271625">
+		<nd ref="61452109"/>
+		<nd ref="61452123"/>
+		<nd ref="61452121"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="184492"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1553838988">
+		<nd ref="74398461"/>
+		<nd ref="74318674"/>
+		<nd ref="74358479"/>
+		<nd ref="74391363"/>
+		<nd ref="3811079899"/>
+		<nd ref="3811079898"/>
+		<nd ref="3811079897"/>
+		<nd ref="3811079896"/>
+		<nd ref="3811079895"/>
+		<nd ref="74372672"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Porter Street"/>
+		<tag k="sidewalk:left" v="separate"/>
+		<tag k="sidewalk:right" v="no"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+  </modify>
+</osmChange>

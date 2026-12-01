@@ -1,0 +1,1705 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8663314">
+		<nd ref="61825165"/>
+		<nd ref="61828730"/>
+		<nd ref="61827746"/>
+		<nd ref="61821709"/>
+		<nd ref="61829213"/>
+		<nd ref="61824804"/>
+		<nd ref="61822147"/>
+		<nd ref="61828767"/>
+		<nd ref="61824611"/>
+		<nd ref="61826423"/>
+		<nd ref="61828688"/>
+		<nd ref="61825589"/>
+		<nd ref="61823703"/>
+		<nd ref="61826492"/>
+		<nd ref="61828311"/>
+		<nd ref="61821420"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="140299"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009084827"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="8671405">
+		<nd ref="61859940"/>
+		<nd ref="61835145"/>
+		<nd ref="61862787"/>
+		<nd ref="61832640"/>
+		<nd ref="8577512060"/>
+		<nd ref="61887632"/>
+		<nd ref="61850622"/>
+		<nd ref="61829935"/>
+		<nd ref="61832253"/>
+		<nd ref="61876869"/>
+		<nd ref="61867617"/>
+		<nd ref="61890180"/>
+		<nd ref="61879504"/>
+		<nd ref="61870353"/>
+		<nd ref="61879762"/>
+		<nd ref="61891825"/>
+		<nd ref="61839341"/>
+		<nd ref="61863770"/>
+		<nd ref="61836884"/>
+		<nd ref="8574547639"/>
+		<nd ref="61839635"/>
+		<nd ref="61839280"/>
+		<nd ref="61830141"/>
+		<nd ref="61855405"/>
+		<nd ref="61857359"/>
+		<nd ref="61841072"/>
+		<nd ref="61853932"/>
+		<nd ref="8574547646"/>
+		<nd ref="61829472"/>
+		<nd ref="61845900"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="136475"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100821"/>
+	</way>
+<way id="8709084">
+		<nd ref="62343084"/>
+		<nd ref="62319684"/>
+		<nd ref="62309992"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8744285">
+		<nd ref="62692467"/>
+		<nd ref="62692980"/>
+		<nd ref="62712741"/>
+		<nd ref="62695876"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="149353"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085053"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8750894">
+		<nd ref="62743126"/>
+		<nd ref="62780552"/>
+		<nd ref="62749390"/>
+		<nd ref="62780466"/>
+		<nd ref="62745099"/>
+		<nd ref="62808932"/>
+		<nd ref="62739633"/>
+		<nd ref="62729697"/>
+		<nd ref="62792242"/>
+		<nd ref="62762494"/>
+		<nd ref="7174444963"/>
+		<nd ref="62727546"/>
+		<nd ref="62726841"/>
+		<nd ref="62781163"/>
+		<nd ref="13143400007"/>
+		<nd ref="62736090"/>
+		<nd ref="62783376"/>
+		<nd ref="62723436"/>
+		<nd ref="62742852"/>
+		<nd ref="62792765"/>
+		<nd ref="62760349"/>
+		<nd ref="62727916"/>
+		<nd ref="62750998"/>
+		<nd ref="13143400005"/>
+		<nd ref="62731773"/>
+		<nd ref="62782359"/>
+		<nd ref="13143400009"/>
+		<nd ref="13143400012"/>
+		<nd ref="62769667"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="184583"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="sidewalk:both" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085058"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8750965">
+		<nd ref="62769667"/>
+		<nd ref="13143400015"/>
+		<nd ref="13143400017"/>
+		<nd ref="13143400019"/>
+		<nd ref="13143400022"/>
+		<nd ref="13143400024"/>
+		<nd ref="13143400026"/>
+		<nd ref="62782722"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="184583"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085058"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8812276">
+		<nd ref="63548102"/>
+		<nd ref="63548224"/>
+		<nd ref="63519420"/>
+		<nd ref="63526424"/>
+		<nd ref="63525668"/>
+		<nd ref="63541034"/>
+		<nd ref="63539769"/>
+		<nd ref="63539687"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="150189"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009085243"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8881299">
+		<nd ref="64788254"/>
+		<nd ref="64793884"/>
+		<nd ref="64796293"/>
+		<nd ref="13710106676"/>
+		<nd ref="64791867"/>
+		<nd ref="64777338"/>
+		<nd ref="13710106684"/>
+		<nd ref="13710106705"/>
+		<nd ref="64791784"/>
+		<nd ref="64798817"/>
+		<nd ref="64774899"/>
+		<nd ref="64767071"/>
+		<nd ref="64779384"/>
+		<nd ref="64770807"/>
+		<nd ref="64788351"/>
+		<nd ref="64796979"/>
+		<nd ref="64804938"/>
+		<nd ref="64798832"/>
+		<nd ref="64804056"/>
+		<nd ref="64769633"/>
+		<nd ref="64769326"/>
+		<nd ref="64770237"/>
+		<nd ref="64786961"/>
+		<nd ref="64767420"/>
+		<nd ref="64767675"/>
+		<nd ref="64791299"/>
+		<nd ref="64764921"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="142744"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100845"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="8889366">
+		<nd ref="64824582"/>
+		<nd ref="64932679"/>
+		<nd ref="64912893"/>
+		<nd ref="64870594"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="8889690">
+		<nd ref="64870594"/>
+		<nd ref="64832899"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="8918554">
+		<nd ref="65296888"/>
+		<nd ref="12011678376"/>
+		<nd ref="65323255"/>
+		<nd ref="65276486"/>
+		<nd ref="65308220"/>
+		<nd ref="65315887"/>
+		<nd ref="65297282"/>
+		<nd ref="65284662"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="198008"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090418"/>
+		<tag k="width" v="11.0"/>
+	</way>
+<way id="8930829">
+		<nd ref="65417057"/>
+		<nd ref="65395593"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107470"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090449"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="8951346">
+		<nd ref="65570443"/>
+		<nd ref="65553662"/>
+		<nd ref="65531079"/>
+		<nd ref="65529425"/>
+		<nd ref="65563825"/>
+		<nd ref="65555073"/>
+		<nd ref="65558403"/>
+		<nd ref="65546625"/>
+		<nd ref="6774257474"/>
+		<nd ref="65545301"/>
+		<nd ref="65549530"/>
+		<nd ref="65528187"/>
+		<nd ref="65561544"/>
+		<nd ref="65563858"/>
+		<nd ref="65568232"/>
+		<nd ref="65533937"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="200913"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090533"/>
+		<tag k="width" v="12.8"/>
+	</way>
+<way id="8955989">
+		<nd ref="13195677743"/>
+		<nd ref="65541300"/>
+		<nd ref="65524882"/>
+		<nd ref="65522142"/>
+		<nd ref="9482363682"/>
+		<nd ref="65592151"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="186105"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102532"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9006418">
+		<nd ref="66001272"/>
+		<nd ref="66049355"/>
+		<nd ref="65997498"/>
+		<nd ref="66012409"/>
+		<nd ref="66068614"/>
+		<nd ref="65944906"/>
+		<nd ref="65991835"/>
+		<nd ref="66021578"/>
+		<nd ref="65954044"/>
+		<nd ref="66014663"/>
+		<nd ref="66071010"/>
+		<nd ref="66005814"/>
+		<nd ref="66033818"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="207072"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090651"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9007369">
+		<nd ref="65977700"/>
+		<nd ref="65948932"/>
+		<nd ref="66084598"/>
+		<nd ref="66008237"/>
+		<nd ref="65967521"/>
+		<nd ref="66020997"/>
+		<nd ref="65921876"/>
+		<nd ref="66010539"/>
+		<nd ref="65931403"/>
+		<nd ref="65964039"/>
+		<nd ref="65970255"/>
+		<nd ref="66055371"/>
+		<nd ref="66009476"/>
+		<nd ref="65979648"/>
+		<nd ref="65960420"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="128650"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090651"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9023915">
+		<nd ref="66268914"/>
+		<nd ref="10847469394"/>
+		<nd ref="66259793"/>
+		<nd ref="6765764808"/>
+		<nd ref="66256419"/>
+		<nd ref="6870056843"/>
+		<nd ref="66255702"/>
+		<nd ref="66251068"/>
+		<nd ref="66260655"/>
+		<nd ref="6870056848"/>
+		<nd ref="66266944"/>
+		<nd ref="7281816423"/>
+		<nd ref="66258351"/>
+		<nd ref="7912952391"/>
+		<nd ref="7548795218"/>
+		<nd ref="7548795216"/>
+		<nd ref="66259986"/>
+		<nd ref="66260267"/>
+		<nd ref="66264009"/>
+		<nd ref="66252247"/>
+		<nd ref="66279241"/>
+		<nd ref="66259336"/>
+		<nd ref="9066047160"/>
+		<nd ref="66279812"/>
+		<nd ref="9066047165"/>
+		<nd ref="66275916"/>
+		<nd ref="66275427"/>
+		<nd ref="7060268981"/>
+		<nd ref="10847469393"/>
+		<nd ref="14047899109"/>
+		<nd ref="66262849"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182800"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102713"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9023940">
+		<nd ref="66262849"/>
+		<nd ref="9066047166"/>
+		<nd ref="66259128"/>
+		<nd ref="7852258279"/>
+		<nd ref="66277010"/>
+		<nd ref="66268000"/>
+		<nd ref="66266528"/>
+		<nd ref="66253788"/>
+		<nd ref="10847469392"/>
+		<nd ref="14047899175"/>
+		<nd ref="66280173"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182800"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102713"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9057533">
+		<nd ref="66634064"/>
+		<nd ref="6304679902"/>
+		<nd ref="6302450560"/>
+		<nd ref="13542531958"/>
+		<nd ref="66698512"/>
+		<nd ref="7170986657"/>
+		<nd ref="9078520703"/>
+		<nd ref="66591198"/>
+		<nd ref="66627247"/>
+		<nd ref="66726263"/>
+		<nd ref="9078432811"/>
+		<nd ref="66680540"/>
+		<nd ref="66700205"/>
+		<nd ref="66653273"/>
+		<nd ref="66688047"/>
+		<nd ref="66623005"/>
+		<nd ref="6353520436"/>
+		<nd ref="66622399"/>
+		<nd ref="13067970054"/>
+		<nd ref="66624131"/>
+		<nd ref="13067970046"/>
+		<nd ref="66697053"/>
+		<nd ref="66664464"/>
+		<nd ref="66629776"/>
+		<nd ref="5850031599"/>
+		<nd ref="6353520424"/>
+		<nd ref="6313650293"/>
+		<nd ref="10059038191"/>
+		<nd ref="66641415"/>
+		<nd ref="66699101"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9058719">
+		<nd ref="66636974"/>
+		<nd ref="11932174068"/>
+		<nd ref="7205221704"/>
+		<nd ref="9053984741"/>
+		<nd ref="7209734573"/>
+		<nd ref="7209734569"/>
+		<nd ref="7192403508"/>
+		<nd ref="7192403496"/>
+		<nd ref="66719843"/>
+		<nd ref="7271232747"/>
+		<nd ref="66716111"/>
+		<nd ref="6302450561"/>
+		<nd ref="6304679898"/>
+		<nd ref="66634064"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="112880"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100647"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="9100873">
+		<nd ref="6226328012"/>
+		<nd ref="67167747"/>
+		<nd ref="67179119"/>
+		<nd ref="67205629"/>
+		<nd ref="67160408"/>
+		<nd ref="67121447"/>
+		<nd ref="13114171326"/>
+		<nd ref="67222269"/>
+		<nd ref="67221749"/>
+		<nd ref="67156004"/>
+		<nd ref="67263472"/>
+		<nd ref="67142947"/>
+		<nd ref="67138603"/>
+		<nd ref="67167959"/>
+		<nd ref="67167542"/>
+		<nd ref="67195096"/>
+		<nd ref="5477807837"/>
+		<nd ref="67261905"/>
+		<nd ref="67202291"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="117836"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9107132">
+		<nd ref="67324349"/>
+		<nd ref="9671097907"/>
+		<nd ref="67338473"/>
+		<nd ref="67308829"/>
+		<nd ref="67357071"/>
+		<nd ref="67356914"/>
+		<nd ref="5618507678"/>
+		<nd ref="67308599"/>
+		<nd ref="9671097906"/>
+		<nd ref="67315552"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="137131"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091228"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9168582">
+		<nd ref="68186110"/>
+		<nd ref="67897477"/>
+		<nd ref="9217658874"/>
+		<nd ref="67892280"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9220559">
+		<nd ref="68839313"/>
+		<nd ref="68824170"/>
+		<nd ref="68814066"/>
+		<nd ref="68829276"/>
+		<nd ref="68820633"/>
+		<nd ref="68829575"/>
+		<nd ref="68847893"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="188369"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093703"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9226042">
+		<nd ref="68727036"/>
+		<nd ref="3637984064"/>
+		<nd ref="68849496"/>
+		<nd ref="68894163"/>
+		<nd ref="68824685"/>
+		<nd ref="68839482"/>
+		<nd ref="68886959"/>
+		<nd ref="68776019"/>
+		<nd ref="2701368068"/>
+		<nd ref="68707816"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxweight" v="2.5 st"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9299946">
+		<nd ref="69969700"/>
+		<nd ref="69876555"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="166230"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091953"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9300084">
+		<nd ref="69920923"/>
+		<nd ref="69969700"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="166230"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091953"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9364819">
+		<nd ref="70886158"/>
+		<nd ref="70901772"/>
+		<nd ref="70884950"/>
+		<nd ref="70941743"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="173580"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094403"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9415192">
+		<nd ref="71730589"/>
+		<nd ref="3618350959"/>
+		<nd ref="3618350958"/>
+		<nd ref="3618350964"/>
+		<nd ref="71708202"/>
+		<nd ref="71709194"/>
+		<nd ref="71716102"/>
+		<nd ref="71729010"/>
+		<nd ref="13325079115"/>
+		<nd ref="71713356"/>
+		<nd ref="71723905"/>
+		<nd ref="71721502"/>
+		<nd ref="71726955"/>
+		<nd ref="71730925"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124287"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092222"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9415642">
+		<nd ref="71730925"/>
+		<nd ref="71725203"/>
+		<nd ref="13954650494"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="124287"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092222"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9416384">
+		<nd ref="71618802"/>
+		<nd ref="12504858315"/>
+		<nd ref="71457987"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="146959"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093220"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9426141">
+		<nd ref="71855550"/>
+		<nd ref="71888184"/>
+		<nd ref="71893410"/>
+		<nd ref="71871707"/>
+		<nd ref="71853127"/>
+		<nd ref="71871197"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="169767"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093248"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9428963">
+		<nd ref="71952232"/>
+		<nd ref="7893335981"/>
+		<nd ref="71919286"/>
+		<nd ref="71945807"/>
+		<nd ref="1045509033"/>
+		<nd ref="7893335997"/>
+		<nd ref="71935591"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="166389"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9442055">
+		<nd ref="72036399"/>
+		<nd ref="72048240"/>
+		<nd ref="72054977"/>
+		<nd ref="72079569"/>
+		<nd ref="71985645"/>
+		<nd ref="72068761"/>
+		<nd ref="8524504332"/>
+		<nd ref="9090512567"/>
+		<nd ref="72049689"/>
+		<nd ref="8524504334"/>
+		<nd ref="72037583"/>
+		<nd ref="72062678"/>
+		<nd ref="72070485"/>
+		<nd ref="72100090"/>
+		<nd ref="72079762"/>
+		<nd ref="71988479"/>
+		<nd ref="71971364"/>
+		<nd ref="72070430"/>
+		<nd ref="72052958"/>
+		<nd ref="72084698"/>
+		<nd ref="71983935"/>
+		<nd ref="72095082"/>
+		<nd ref="72102616"/>
+		<nd ref="72018755"/>
+		<nd ref="72003715"/>
+		<nd ref="72056503"/>
+		<nd ref="72015607"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="172039"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093322"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9468542">
+		<nd ref="72243306"/>
+		<nd ref="72405913"/>
+		<nd ref="72559383"/>
+		<nd ref="72306575"/>
+		<nd ref="72093390"/>
+		<nd ref="72074347"/>
+		<nd ref="72154178"/>
+		<nd ref="72224760"/>
+		<nd ref="72430388"/>
+		<nd ref="72577141"/>
+		<nd ref="72429165"/>
+		<nd ref="72229328"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129210"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094535"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9500019">
+		<nd ref="10208746116"/>
+		<nd ref="72923955"/>
+		<nd ref="72982904"/>
+		<nd ref="72996668"/>
+		<nd ref="73045400"/>
+		<nd ref="72945984"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="334"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094622"/>
+	</way>
+<way id="9504503">
+		<nd ref="73085070"/>
+		<nd ref="73124703"/>
+		<nd ref="73067284"/>
+		<nd ref="73117565"/>
+		<nd ref="73080281"/>
+		<nd ref="73093168"/>
+		<nd ref="73087151"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="208877"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="9505656">
+		<nd ref="73125966"/>
+		<nd ref="73085070"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="208877"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9517350">
+		<nd ref="73251913"/>
+		<nd ref="8620455911"/>
+		<nd ref="7912379742"/>
+		<nd ref="73285256"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="141138"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092749"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9564364">
+		<nd ref="74018238"/>
+		<nd ref="74000093"/>
+		<nd ref="74039400"/>
+		<nd ref="74050608"/>
+		<nd ref="74070455"/>
+		<nd ref="74078321"/>
+		<nd ref="74005014"/>
+		<nd ref="74063347"/>
+		<nd ref="74064550"/>
+		<nd ref="74070588"/>
+		<nd ref="74047318"/>
+		<nd ref="73964078"/>
+		<nd ref="74024173"/>
+		<nd ref="73989189"/>
+		<nd ref="74028143"/>
+		<nd ref="74013602"/>
+		<nd ref="73969810"/>
+		<nd ref="74024747"/>
+		<nd ref="73979011"/>
+		<nd ref="74019451"/>
+		<nd ref="73972741"/>
+		<nd ref="73969121"/>
+		<nd ref="73993798"/>
+		<nd ref="74042152"/>
+		<nd ref="73978991"/>
+		<nd ref="73983236"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175119"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094800"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9564540">
+		<nd ref="73976392"/>
+		<nd ref="73983031"/>
+		<nd ref="74078267"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175119"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094800"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9564555">
+		<nd ref="74018238"/>
+		<nd ref="74080482"/>
+		<nd ref="7142990902"/>
+		<nd ref="73986195"/>
+		<nd ref="74009410"/>
+		<nd ref="74039070"/>
+		<nd ref="74067990"/>
+		<nd ref="74005338"/>
+		<nd ref="74076198"/>
+		<nd ref="74011671"/>
+		<nd ref="73984684"/>
+		<nd ref="7142990867"/>
+		<nd ref="73997271"/>
+		<nd ref="74052368"/>
+		<nd ref="73998720"/>
+		<nd ref="74076153"/>
+		<nd ref="74013282"/>
+		<nd ref="73976158"/>
+		<nd ref="74052440"/>
+		<nd ref="73981419"/>
+		<nd ref="73976261"/>
+		<nd ref="73980215"/>
+		<nd ref="74028946"/>
+		<nd ref="74046132"/>
+		<nd ref="74000236"/>
+		<nd ref="73963417"/>
+		<nd ref="74008514"/>
+		<nd ref="73987362"/>
+		<nd ref="73983474"/>
+		<nd ref="73976392"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="175119"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094800"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9564923">
+		<nd ref="74061370"/>
+		<nd ref="12337718625"/>
+		<nd ref="74037808"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="width" v="10.1"/>
+	</way>
+<way id="9574366">
+		<nd ref="73987271"/>
+		<nd ref="13546763672"/>
+		<nd ref="74059683"/>
+		<nd ref="10198515879"/>
+		<nd ref="74099211"/>
+		<nd ref="10198515878"/>
+		<nd ref="74127442"/>
+		<nd ref="74246354"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9574369">
+		<nd ref="74095434"/>
+		<nd ref="74226443"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9575338">
+		<nd ref="74190574"/>
+		<nd ref="73990968"/>
+		<nd ref="73969806"/>
+		<nd ref="74090742"/>
+		<nd ref="74219433"/>
+		<nd ref="10198515876"/>
+		<nd ref="74075162"/>
+		<nd ref="73987271"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9588693">
+		<nd ref="74393033"/>
+		<nd ref="74385750"/>
+		<nd ref="74415716"/>
+		<nd ref="74409943"/>
+		<nd ref="9719042761"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="131442"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092959"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9596459">
+		<nd ref="74601795"/>
+		<nd ref="10885457360"/>
+		<nd ref="10885472808"/>
+		<nd ref="5477375644"/>
+		<nd ref="74588454"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="171404"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093026"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9616163">
+		<nd ref="73588159"/>
+		<nd ref="9212550817"/>
+		<nd ref="74923778"/>
+		<nd ref="74961223"/>
+		<nd ref="9212550819"/>
+		<nd ref="9212550820"/>
+		<nd ref="74943129"/>
+		<nd ref="9212550821"/>
+		<nd ref="74958147"/>
+		<nd ref="13545037978"/>
+		<nd ref="9212550822"/>
+		<nd ref="74957413"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129959"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9616989">
+		<nd ref="74918453"/>
+		<nd ref="74960363"/>
+		<nd ref="74937379"/>
+		<nd ref="74961197"/>
+		<nd ref="74937777"/>
+		<nd ref="74921400"/>
+		<nd ref="74911713"/>
+		<nd ref="74960075"/>
+		<nd ref="74953655"/>
+		<nd ref="74929016"/>
+		<nd ref="7300946454"/>
+		<nd ref="74915357"/>
+		<nd ref="74963398"/>
+		<nd ref="5919458692"/>
+		<nd ref="5919458689"/>
+		<nd ref="666194632"/>
+		<nd ref="6774179229"/>
+		<nd ref="666194677"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129959"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9616992">
+		<nd ref="74923190"/>
+		<nd ref="74935928"/>
+		<nd ref="9212550830"/>
+		<nd ref="11118456421"/>
+		<nd ref="74959366"/>
+		<nd ref="74932383"/>
+		<nd ref="74963618"/>
+		<nd ref="74938233"/>
+		<nd ref="74959132"/>
+		<nd ref="74922119"/>
+		<nd ref="74921863"/>
+		<nd ref="74937429"/>
+		<nd ref="9212550832"/>
+		<nd ref="74930798"/>
+		<nd ref="74943061"/>
+		<nd ref="9212550833"/>
+		<nd ref="74932347"/>
+		<nd ref="13542364505"/>
+		<nd ref="74923395"/>
+		<nd ref="74922692"/>
+		<nd ref="74920611"/>
+		<nd ref="9212550835"/>
+		<nd ref="74920257"/>
+		<nd ref="9212550834"/>
+		<nd ref="74912081"/>
+		<nd ref="74933760"/>
+		<nd ref="74958189"/>
+		<nd ref="9212550836"/>
+		<nd ref="9212550837"/>
+		<nd ref="74954774"/>
+		<nd ref="74943852"/>
+		<nd ref="74959628"/>
+		<nd ref="74934280"/>
+		<nd ref="74949624"/>
+		<nd ref="74944105"/>
+		<nd ref="74934142"/>
+		<nd ref="9212550838"/>
+		<nd ref="9212550839"/>
+		<nd ref="74924617"/>
+		<nd ref="74915218"/>
+		<nd ref="74930743"/>
+		<nd ref="74919738"/>
+		<nd ref="74963609"/>
+		<nd ref="74912470"/>
+		<nd ref="74932529"/>
+		<nd ref="74915527"/>
+		<nd ref="74931925"/>
+		<nd ref="9212550840"/>
+		<nd ref="74937692"/>
+		<nd ref="9212550841"/>
+		<nd ref="74924574"/>
+		<nd ref="74948937"/>
+		<nd ref="74936315"/>
+		<nd ref="74932725"/>
+		<nd ref="9212550842"/>
+		<nd ref="74943264"/>
+		<nd ref="9212550843"/>
+		<nd ref="74920092"/>
+		<nd ref="74959355"/>
+		<nd ref="74938372"/>
+		<nd ref="74946515"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129959"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9617141">
+		<nd ref="2886862561"/>
+		<nd ref="5650707023"/>
+		<nd ref="7417056820"/>
+		<nd ref="74921047"/>
+		<nd ref="5456448157"/>
+		<nd ref="8621048664"/>
+		<nd ref="9701143377"/>
+		<nd ref="74926623"/>
+		<nd ref="9701143379"/>
+		<nd ref="74961074"/>
+		<nd ref="13542341554"/>
+		<nd ref="13542341557"/>
+		<nd ref="74922698"/>
+		<nd ref="74935468"/>
+		<nd ref="9212550827"/>
+		<nd ref="74926265"/>
+		<nd ref="13542341531"/>
+		<nd ref="74962667"/>
+		<nd ref="74932303"/>
+		<nd ref="74961514"/>
+		<nd ref="74915683"/>
+		<nd ref="9212550828"/>
+		<nd ref="11427923200"/>
+		<nd ref="9212550829"/>
+		<nd ref="74912867"/>
+		<nd ref="11118456418"/>
+		<nd ref="13542364524"/>
+		<nd ref="74923190"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129959"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9617297">
+		<nd ref="74946515"/>
+		<nd ref="74958824"/>
+		<nd ref="74917448"/>
+		<nd ref="74951181"/>
+		<nd ref="74932880"/>
+		<nd ref="74947147"/>
+		<nd ref="6885537478"/>
+		<nd ref="6885537473"/>
+		<nd ref="74934800"/>
+		<nd ref="74931561"/>
+		<nd ref="6885537468"/>
+		<nd ref="74917371"/>
+		<nd ref="6768814225"/>
+		<nd ref="74951766"/>
+		<nd ref="74922030"/>
+		<nd ref="74917175"/>
+		<nd ref="74916205"/>
+		<nd ref="74918453"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129959"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="18.9"/>
+	</way>
+<way id="9627320">
+		<nd ref="75106415"/>
+		<nd ref="75040830"/>
+		<nd ref="75124419"/>
+		<nd ref="75039800"/>
+		<nd ref="75058724"/>
+		<nd ref="75122051"/>
+		<nd ref="75130887"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="167111"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093126"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9634635">
+		<nd ref="75202267"/>
+		<nd ref="13546741293"/>
+		<nd ref="75108260"/>
+		<nd ref="75058136"/>
+		<nd ref="75142931"/>
+		<nd ref="74999779"/>
+		<nd ref="75081520"/>
+		<nd ref="75191113"/>
+		<nd ref="75044220"/>
+		<nd ref="75197468"/>
+		<nd ref="75154637"/>
+		<nd ref="75162991"/>
+		<nd ref="75168012"/>
+		<nd ref="75136495"/>
+		<nd ref="75079148"/>
+		<nd ref="75105998"/>
+		<nd ref="74995986"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9695097">
+		<nd ref="65731466"/>
+		<nd ref="65681643"/>
+		<nd ref="65731738"/>
+		<nd ref="65707396"/>
+		<nd ref="65690386"/>
+		<nd ref="65667179"/>
+		<nd ref="65723948"/>
+		<nd ref="65750824"/>
+		<nd ref="65742480"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="180495"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100855"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="25025706">
+		<nd ref="687718988"/>
+		<nd ref="2577765458"/>
+		<nd ref="272145981"/>
+		<nd ref="687763293"/>
+		<nd ref="272145982"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lincoln Avenue"/>
+	</way>
+<way id="30006199">
+		<nd ref="5226857929"/>
+		<nd ref="330297757"/>
+		<nd ref="330322858"/>
+		<nd ref="330302439"/>
+		<nd ref="330317967"/>
+		<nd ref="330291441"/>
+		<nd ref="330295690"/>
+		<nd ref="330326259"/>
+		<nd ref="330322738"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="148269"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 97;MA 113"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.0"/>
+	</way>
+<way id="30006443">
+		<nd ref="330311576"/>
+		<nd ref="330312547"/>
+		<nd ref="5226857929"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="148269"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 97;MA 113"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.0"/>
+	</way>
+<way id="30006976">
+		<nd ref="330322738"/>
+		<nd ref="330311987"/>
+		<nd ref="5226857930"/>
+		<nd ref="330319744"/>
+		<nd ref="330313031"/>
+		<nd ref="330324989"/>
+		<nd ref="330294690"/>
+		<nd ref="330312512"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="148269"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 97;MA 113"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.0"/>
+	</way>
+<way id="52387787">
+		<nd ref="666194677"/>
+		<nd ref="13395574133"/>
+		<nd ref="65245412"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129959"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="92194083">
+		<nd ref="330295738"/>
+		<nd ref="330319949"/>
+		<nd ref="330311024"/>
+		<nd ref="330289627"/>
+		<nd ref="13503101253"/>
+		<nd ref="330301457"/>
+		<nd ref="330302513"/>
+		<nd ref="330316709"/>
+		<nd ref="330296331"/>
+		<nd ref="330293173"/>
+		<nd ref="330315843"/>
+		<nd ref="330326702"/>
+		<nd ref="330295463"/>
+		<nd ref="330322582"/>
+		<nd ref="5464177735"/>
+		<nd ref="330311444"/>
+		<nd ref="5464177728"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="148269"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="ref" v="MA 97;MA 113"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="104718405">
+		<nd ref="74100783"/>
+		<nd ref="10198515910"/>
+		<nd ref="10198515911"/>
+		<nd ref="10198515912"/>
+		<nd ref="74009740"/>
+		<nd ref="74168724"/>
+		<nd ref="74187657"/>
+		<nd ref="74095434"/>
+		<nd ref="73948657"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="217374024">
+		<nd ref="64911010"/>
+		<nd ref="64891803"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="309595832">
+		<nd ref="3149303105"/>
+		<nd ref="3149303053"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lincoln Avenue"/>
+	</way>
+<way id="431587616">
+		<nd ref="74100783"/>
+		<nd ref="10198515908"/>
+		<nd ref="73994589"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="519338932">
+		<nd ref="67892280"/>
+		<nd ref="13719649537"/>
+		<nd ref="9217658875"/>
+		<nd ref="9217658876"/>
+		<nd ref="67969013"/>
+		<nd ref="9217658877"/>
+		<nd ref="9217658878"/>
+		<nd ref="68006639"/>
+		<nd ref="9217658879"/>
+		<nd ref="9217658880"/>
+		<nd ref="68179738"/>
+		<nd ref="9217658881"/>
+		<nd ref="9217658882"/>
+		<nd ref="9217658883"/>
+		<nd ref="67902322"/>
+		<nd ref="9217658884"/>
+		<nd ref="9217658885"/>
+		<nd ref="9217658886"/>
+		<nd ref="68162720"/>
+		<nd ref="68185074"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="530670607">
+		<nd ref="5152617399"/>
+		<nd ref="5178407989"/>
+		<nd ref="5178407992"/>
+		<nd ref="5178407991"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lincoln Avenue"/>
+	</way>
+<way id="533824088">
+		<nd ref="5178407991"/>
+		<nd ref="5178407985"/>
+		<nd ref="5178407997"/>
+		<nd ref="5152617396"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="surface" v="unpaved"/>
+	</way>
+<way id="540238668">
+		<nd ref="330312512"/>
+		<nd ref="330307705"/>
+		<nd ref="330311576"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="148269"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="ref" v="MA 97;MA 113"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="29.0"/>
+	</way>
+<way id="629029118">
+		<nd ref="5938934848"/>
+		<nd ref="9581529887"/>
+		<nd ref="9581529886"/>
+		<nd ref="5938934846"/>
+		<nd ref="9581529885"/>
+		<nd ref="9581529884"/>
+		<nd ref="9581529883"/>
+		<nd ref="5938934845"/>
+		<nd ref="5938934844"/>
+		<nd ref="9581529889"/>
+		<nd ref="9581529888"/>
+		<nd ref="5938934843"/>
+		<nd ref="9581529890"/>
+		<nd ref="69723266"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="living_street"/>
+		<tag k="lanes" v="1"/>
+		<tag k="maxspeed" v="7 mph"/>
+		<tag k="motorcycle" v="no"/>
+		<tag k="name" v="Lincoln Avenue"/>
+	</way>
+<way id="664932397">
+		<nd ref="73967092"/>
+		<nd ref="12253313518"/>
+		<nd ref="73966164"/>
+		<nd ref="12428706653"/>
+		<nd ref="12428706666"/>
+		<nd ref="12428706651"/>
+		<nd ref="12428706675"/>
+		<nd ref="73975152"/>
+		<nd ref="74058566"/>
+		<nd ref="12428706677"/>
+		<nd ref="12428706646"/>
+		<nd ref="12428706679"/>
+		<nd ref="12428706644"/>
+		<nd ref="12253313524"/>
+		<nd ref="74071181"/>
+		<nd ref="12428706462"/>
+		<nd ref="12428706451"/>
+		<nd ref="12428706450"/>
+		<nd ref="12428706421"/>
+		<nd ref="74015601"/>
+		<nd ref="12428706408"/>
+		<nd ref="12428706432"/>
+		<nd ref="7151494341"/>
+		<nd ref="73992021"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175119"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094800"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="664932398">
+		<nd ref="73983236"/>
+		<nd ref="74041175"/>
+		<nd ref="74020842"/>
+		<nd ref="74046432"/>
+		<nd ref="74080784"/>
+		<nd ref="73967199"/>
+		<nd ref="8721761442"/>
+		<nd ref="74070009"/>
+		<nd ref="74032361"/>
+		<nd ref="73971434"/>
+		<nd ref="73973534"/>
+		<nd ref="12337718645"/>
+		<nd ref="12337718643"/>
+		<nd ref="74037808"/>
+		<nd ref="74063787"/>
+		<nd ref="12428706661"/>
+		<nd ref="12428706663"/>
+		<nd ref="12428706665"/>
+		<nd ref="12428706659"/>
+		<nd ref="73967092"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175119"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094800"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="671871545">
+		<nd ref="6291632419"/>
+		<nd ref="6291632417"/>
+		<nd ref="6291632415"/>
+		<nd ref="6291632416"/>
+		<nd ref="6577927123"/>
+		<nd ref="6291632418"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="https://geo-massdot.opendata.arcgis.com/datasets"/>
+	</way>
+<way id="700456380">
+		<nd ref="67377588"/>
+		<nd ref="6577927121"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Lincoln Avenue"/>
+	</way>
+<way id="884000828">
+		<nd ref="330322738"/>
+		<nd ref="330322320"/>
+		<nd ref="5464128009"/>
+		<nd ref="5464128016"/>
+		<nd ref="330301082"/>
+		<nd ref="330295738"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="148269"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="ref" v="MA 97;MA 113"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="884000833">
+		<nd ref="5464177728"/>
+		<nd ref="330312727"/>
+		<nd ref="330307257"/>
+		<nd ref="5464177769"/>
+		<nd ref="330303417"/>
+		<nd ref="5464177801"/>
+		<nd ref="330289293"/>
+		<nd ref="5464180140"/>
+		<nd ref="330312702"/>
+		<nd ref="330319639"/>
+		<nd ref="330293591"/>
+		<nd ref="5799981604"/>
+		<nd ref="2745202924"/>
+		<tag k="NHS" v="yes"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="primary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="148269"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="ref" v="MA 97;MA 113"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="18.3"/>
+	</way>
+<way id="915594213">
+		<nd ref="66699101"/>
+		<nd ref="12895911691"/>
+		<nd ref="10059107339"/>
+		<nd ref="66610767"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1232231676">
+		<nd ref="64891803"/>
+		<nd ref="64852905"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="1232234495">
+		<nd ref="64825072"/>
+		<nd ref="64911010"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="1232234499">
+		<nd ref="64919522"/>
+		<nd ref="64825072"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="1232234502">
+		<nd ref="64888064"/>
+		<nd ref="64919522"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="1232234504">
+		<nd ref="64832899"/>
+		<nd ref="64888064"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="service"/>
+		<tag k="massgis:way_id" v="160"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090147"/>
+	</way>
+<way id="1265703334">
+		<nd ref="73987271"/>
+		<nd ref="74092532"/>
+		<nd ref="74100783"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1290335077">
+		<nd ref="8504871938"/>
+		<nd ref="10059107340"/>
+		<nd ref="8504871937"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1476493789">
+		<nd ref="74957413"/>
+		<nd ref="5456448131"/>
+		<nd ref="13542341514"/>
+		<nd ref="9212550823"/>
+		<nd ref="74927851"/>
+		<nd ref="74951531"/>
+		<nd ref="74948988"/>
+		<nd ref="74911080"/>
+		<nd ref="5456448136"/>
+		<nd ref="1454516748"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129959"/>
+		<tag k="name" v="Lincoln Avenue"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093108"/>
+		<tag k="width" v="15.2"/>
+	</way>
+  </modify>
+</osmChange>

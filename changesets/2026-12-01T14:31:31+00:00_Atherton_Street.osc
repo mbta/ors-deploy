@@ -1,0 +1,548 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8644978">
+		<nd ref="61347642"/>
+		<nd ref="9246795533"/>
+		<nd ref="61347641"/>
+		<nd ref="61347644"/>
+		<nd ref="61347643"/>
+		<nd ref="9468890520"/>
+		<nd ref="61339562"/>
+		<nd ref="9468890523"/>
+		<nd ref="61339564"/>
+		<nd ref="61339566"/>
+		<nd ref="9468884098"/>
+		<nd ref="4792400332"/>
+		<nd ref="61339619"/>
+		<nd ref="9468884100"/>
+		<nd ref="61339593"/>
+		<nd ref="61339591"/>
+		<nd ref="61339647"/>
+		<nd ref="61339428"/>
+		<nd ref="61364651"/>
+		<nd ref="10026579530"/>
+		<nd ref="9654295388"/>
+		<nd ref="61364633"/>
+		<nd ref="61364635"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="137785"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="oneway:bicycle" v="no"/>
+		<tag k="parking:both" v="yes"/>
+		<tag k="parking:both:orientation" v="parallel"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008193615"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="8859545">
+		<nd ref="64194762"/>
+		<nd ref="64292869"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="44"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+	</way>
+<way id="8859987">
+		<nd ref="64292869"/>
+		<nd ref="64134925"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118127"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101849"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9113837">
+		<nd ref="6234315759"/>
+		<nd ref="6234315773"/>
+		<nd ref="6234315779"/>
+		<nd ref="6234315763"/>
+		<nd ref="6234315766"/>
+		<nd ref="6234315777"/>
+		<nd ref="67437267"/>
+		<nd ref="67448077"/>
+		<nd ref="67432617"/>
+		<nd ref="6234315760"/>
+		<nd ref="67433397"/>
+		<nd ref="6234318278"/>
+		<nd ref="67439643"/>
+		<nd ref="67448733"/>
+		<nd ref="67464977"/>
+		<nd ref="6234526140"/>
+		<nd ref="67441310"/>
+		<nd ref="6234526142"/>
+		<nd ref="6234526139"/>
+		<nd ref="6234526137"/>
+		<nd ref="67441778"/>
+		<nd ref="6234526141"/>
+		<nd ref="6234526138"/>
+		<nd ref="67440998"/>
+		<nd ref="6234526143"/>
+		<nd ref="67445920"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="162716"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9114279">
+		<nd ref="67436953"/>
+		<nd ref="6199349176"/>
+		<nd ref="6199349178"/>
+		<nd ref="6199349182"/>
+		<nd ref="6199349173"/>
+		<nd ref="6199349181"/>
+		<nd ref="6199349180"/>
+		<nd ref="67462087"/>
+		<tag k="access" v="private"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bicycle" v="yes"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="foot" v="yes"/>
+		<tag k="highway" v="service"/>
+		<tag k="horse" v="yes"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147408"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9114280">
+		<nd ref="67440864"/>
+		<nd ref="9678530458"/>
+		<nd ref="6199777630"/>
+		<nd ref="10548310795"/>
+		<nd ref="7484383204"/>
+		<nd ref="67437726"/>
+		<nd ref="6202062057"/>
+		<nd ref="6202062060"/>
+		<nd ref="67445941"/>
+		<nd ref="6202062061"/>
+		<nd ref="6202062059"/>
+		<nd ref="67454318"/>
+		<nd ref="67464656"/>
+		<nd ref="6202062058"/>
+		<nd ref="67461111"/>
+		<nd ref="6202071120"/>
+		<nd ref="67431983"/>
+		<nd ref="6202071118"/>
+		<nd ref="67427142"/>
+		<nd ref="6202071112"/>
+		<nd ref="67459804"/>
+		<nd ref="6202071122"/>
+		<nd ref="7437199606"/>
+		<nd ref="67437414"/>
+		<nd ref="6202071121"/>
+		<nd ref="67441940"/>
+		<nd ref="6202071116"/>
+		<nd ref="7437199600"/>
+		<nd ref="6202071114"/>
+		<nd ref="6202071111"/>
+		<nd ref="6202078531"/>
+		<nd ref="6142332277"/>
+		<nd ref="6202071113"/>
+		<nd ref="6202071115"/>
+		<nd ref="6202078529"/>
+		<nd ref="6202078538"/>
+		<nd ref="67435792"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147408"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9114578">
+		<nd ref="6217419671"/>
+		<nd ref="6217419680"/>
+		<nd ref="6217431987"/>
+		<nd ref="6217431990"/>
+		<nd ref="6217431986"/>
+		<nd ref="6217431989"/>
+		<nd ref="67445098"/>
+		<nd ref="67422403"/>
+		<nd ref="6217419678"/>
+		<nd ref="6217419675"/>
+		<nd ref="67426448"/>
+		<nd ref="6234315776"/>
+		<nd ref="6234315758"/>
+		<nd ref="6234315761"/>
+		<nd ref="6234315770"/>
+		<nd ref="6234315781"/>
+		<nd ref="67441292"/>
+		<tag k="access" v="private"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147408"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="9114701">
+		<nd ref="6217419677"/>
+		<nd ref="6217431995"/>
+		<nd ref="6217419682"/>
+		<nd ref="6217419684"/>
+		<nd ref="67437703"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="147408"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9175773">
+		<nd ref="68233593"/>
+		<nd ref="12065252273"/>
+		<nd ref="68242525"/>
+		<nd ref="12065252292"/>
+		<nd ref="68269958"/>
+		<nd ref="1379603932"/>
+		<nd ref="3179604870"/>
+		<nd ref="3179604879"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="179542"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091440"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9187987">
+		<nd ref="68371190"/>
+		<nd ref="68369284"/>
+		<nd ref="68387583"/>
+		<nd ref="68386794"/>
+		<nd ref="68371026"/>
+		<nd ref="68400437"/>
+		<nd ref="68372050"/>
+		<nd ref="68387169"/>
+		<nd ref="68373766"/>
+		<nd ref="68373761"/>
+		<nd ref="68392459"/>
+		<nd ref="68388555"/>
+		<nd ref="68369480"/>
+		<nd ref="68386016"/>
+		<nd ref="68371308"/>
+		<nd ref="68370326"/>
+		<nd ref="12053681741"/>
+		<nd ref="68389161"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="110496"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100936"/>
+		<tag k="width" v="9.8"/>
+	</way>
+<way id="9349858">
+		<nd ref="70697039"/>
+		<nd ref="7566691477"/>
+		<nd ref="7567781044"/>
+		<nd ref="70712364"/>
+		<nd ref="5475182665"/>
+		<nd ref="7566691482"/>
+		<nd ref="70729977"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="202105"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9429127">
+		<nd ref="71941782"/>
+		<nd ref="7865803958"/>
+		<nd ref="71951139"/>
+		<nd ref="6759243391"/>
+		<nd ref="7863753330"/>
+		<nd ref="71937364"/>
+		<nd ref="7863753333"/>
+		<nd ref="61178806"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="131670"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093301"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9505261">
+		<nd ref="73131682"/>
+		<nd ref="73060300"/>
+		<nd ref="73099245"/>
+		<nd ref="5070575641"/>
+		<nd ref="5070575639"/>
+		<nd ref="5070575653"/>
+		<nd ref="5070575635"/>
+		<nd ref="5070575630"/>
+		<nd ref="5070575632"/>
+		<nd ref="5070575658"/>
+		<nd ref="73087360"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="107730"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9616370">
+		<nd ref="74921381"/>
+		<nd ref="9901934786"/>
+		<nd ref="9902978574"/>
+		<nd ref="74922471"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.6 m"/>
+	</way>
+<way id="29988943">
+		<nd ref="330134392"/>
+		<nd ref="330134238"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="123327"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107171258"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="601640781">
+		<nd ref="61178806"/>
+		<nd ref="61172550"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="147212"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008141127"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="664275314">
+		<nd ref="67437703"/>
+		<nd ref="6217419679"/>
+		<nd ref="6217431992"/>
+		<nd ref="6217419667"/>
+		<nd ref="6217419669"/>
+		<nd ref="67418467"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="147408"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="664275315">
+		<nd ref="67437703"/>
+		<nd ref="6219239547"/>
+		<nd ref="8624726488"/>
+		<nd ref="8624726480"/>
+		<nd ref="6199777605"/>
+		<nd ref="6199777615"/>
+		<nd ref="6199777634"/>
+		<nd ref="14288574864"/>
+		<nd ref="9678530457"/>
+		<nd ref="67440864"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147408"/>
+		<tag k="maxspeed" v="30 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="665961847">
+		<nd ref="67445920"/>
+		<nd ref="67448409"/>
+		<nd ref="6234539451"/>
+		<nd ref="67442044"/>
+		<nd ref="6234539452"/>
+		<nd ref="6234539450"/>
+		<nd ref="67454688"/>
+		<nd ref="6234634690"/>
+		<nd ref="6234634695"/>
+		<nd ref="67445545"/>
+		<nd ref="67423367"/>
+		<nd ref="6234634689"/>
+		<nd ref="6234634693"/>
+		<nd ref="6869633722"/>
+		<nd ref="6234634692"/>
+		<nd ref="6234634688"/>
+		<nd ref="67437826"/>
+		<nd ref="6234634691"/>
+		<nd ref="6234634694"/>
+		<nd ref="67436549"/>
+		<nd ref="6755892730"/>
+		<nd ref="6234656400"/>
+		<nd ref="67449973"/>
+		<nd ref="67448113"/>
+		<nd ref="67444346"/>
+		<nd ref="6234666561"/>
+		<nd ref="6234666563"/>
+		<nd ref="67443206"/>
+		<nd ref="6234666562"/>
+		<nd ref="67426277"/>
+		<nd ref="6234680586"/>
+		<nd ref="6870945001"/>
+		<nd ref="8370467763"/>
+		<nd ref="67422111"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="162716"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="665961848">
+		<nd ref="67422111"/>
+		<nd ref="67447009"/>
+		<nd ref="67446613"/>
+		<nd ref="6234756804"/>
+		<nd ref="6234756843"/>
+		<nd ref="6234756799"/>
+		<nd ref="6234756830"/>
+		<nd ref="67430369"/>
+		<nd ref="6234756795"/>
+		<nd ref="6234756810"/>
+		<nd ref="67426710"/>
+		<nd ref="6234756822"/>
+		<nd ref="6234756807"/>
+		<nd ref="67435416"/>
+		<nd ref="67463989"/>
+		<nd ref="6234756817"/>
+		<nd ref="67442715"/>
+		<nd ref="6234756802"/>
+		<nd ref="6234756839"/>
+		<nd ref="6234756816"/>
+		<nd ref="6234756829"/>
+		<nd ref="6234756792"/>
+		<nd ref="6234756832"/>
+		<nd ref="67441670"/>
+		<nd ref="6234756824"/>
+		<nd ref="6234756820"/>
+		<nd ref="6234756842"/>
+		<nd ref="67427947"/>
+		<nd ref="6234756800"/>
+		<nd ref="6234756798"/>
+		<nd ref="6234756841"/>
+		<nd ref="67432948"/>
+		<nd ref="6234756812"/>
+		<nd ref="6234756791"/>
+		<nd ref="6234756794"/>
+		<nd ref="6234756828"/>
+		<nd ref="6234756797"/>
+		<nd ref="67437767"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="162716"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="734422273">
+		<nd ref="67462087"/>
+		<nd ref="12042159894"/>
+		<nd ref="6202102236"/>
+		<nd ref="5459009821"/>
+		<nd ref="5459009826"/>
+		<nd ref="6202099318"/>
+		<nd ref="6202099317"/>
+		<nd ref="6202099306"/>
+		<nd ref="67438732"/>
+		<nd ref="6202099311"/>
+		<nd ref="6202099316"/>
+		<nd ref="6202071117"/>
+		<nd ref="6202071119"/>
+		<nd ref="6202071109"/>
+		<nd ref="6202071110"/>
+		<nd ref="67448903"/>
+		<nd ref="12042159915"/>
+		<nd ref="67428390"/>
+		<nd ref="8370376209"/>
+		<nd ref="6202078530"/>
+		<nd ref="6202078528"/>
+		<nd ref="6202078518"/>
+		<nd ref="6202078536"/>
+		<tag k="access" v="private"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="service"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147408"/>
+		<tag k="name" v="Atherton Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091249"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+  </modify>
+</osmChange>

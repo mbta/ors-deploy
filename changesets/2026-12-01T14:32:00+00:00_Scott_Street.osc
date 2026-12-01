@@ -1,0 +1,468 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8614608">
+		<nd ref="61333014"/>
+		<nd ref="61333012"/>
+		<nd ref="61333010"/>
+		<nd ref="61333008"/>
+		<nd ref="61333006"/>
+		<nd ref="61332694"/>
+		<nd ref="7883982176"/>
+		<nd ref="61318498"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="shared_lane"/>
+		<tag k="cycleway:both:lane" v="pictogram"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="206621"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.6"/>
+	</way>
+<way id="8614834">
+		<nd ref="61318498"/>
+		<nd ref="7883982174"/>
+		<nd ref="10204341346"/>
+		<nd ref="1036547208"/>
+		<nd ref="10204341341"/>
+		<nd ref="61327042"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:left" v="lane"/>
+		<tag k="cycleway:left:oneway" v="-1"/>
+		<tag k="cycleway:right" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="206621"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="maxspeed:type" v="sign"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="oneway:bicycle" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="9.1"/>
+	</way>
+<way id="8615526">
+		<nd ref="61324138"/>
+		<nd ref="7883982099"/>
+		<nd ref="61333014"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="cycleway:both" v="shared_lane"/>
+		<tag k="cycleway:both:lane" v="pictogram"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="206621"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071008165629"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="8744449">
+		<nd ref="62709045"/>
+		<nd ref="62705044"/>
+		<nd ref="62697439"/>
+		<nd ref="2292380049"/>
+		<nd ref="2292380050"/>
+		<nd ref="7684186193"/>
+		<nd ref="2292380052"/>
+		<nd ref="2292380054"/>
+		<nd ref="7684186192"/>
+		<nd ref="2292380055"/>
+		<nd ref="7684186189"/>
+		<nd ref="7684186190"/>
+		<nd ref="7684186191"/>
+		<nd ref="2292380059"/>
+		<nd ref="2292380061"/>
+		<nd ref="2292380063"/>
+		<nd ref="2292380067"/>
+		<nd ref="2292380068"/>
+		<nd ref="14210612452"/>
+		<nd ref="62696456"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8898005">
+		<nd ref="5949150177"/>
+		<nd ref="64986702"/>
+		<nd ref="65056624"/>
+		<nd ref="65011783"/>
+		<nd ref="65047552"/>
+		<nd ref="64955778"/>
+		<nd ref="64956068"/>
+		<nd ref="65031167"/>
+		<nd ref="65011039"/>
+		<nd ref="65007497"/>
+		<nd ref="64982240"/>
+		<nd ref="65014540"/>
+		<nd ref="64987248"/>
+		<nd ref="64960940"/>
+		<nd ref="64956377"/>
+		<nd ref="64954126"/>
+		<nd ref="64982938"/>
+		<nd ref="64986504"/>
+		<nd ref="65018513"/>
+		<nd ref="64956222"/>
+		<nd ref="64998340"/>
+		<nd ref="64967027"/>
+		<nd ref="64982917"/>
+		<nd ref="64967771"/>
+		<nd ref="65017661"/>
+		<nd ref="64993205"/>
+		<nd ref="65057601"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="143954"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090228"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="8979077">
+		<nd ref="65638385"/>
+		<nd ref="9446111610"/>
+		<nd ref="9446111611"/>
+		<nd ref="7540467764"/>
+		<nd ref="65664181"/>
+		<nd ref="9446135018"/>
+		<nd ref="9446135019"/>
+		<nd ref="65671907"/>
+		<nd ref="9446135020"/>
+		<nd ref="65639911"/>
+		<nd ref="9446135021"/>
+		<nd ref="65704911"/>
+		<nd ref="65705790"/>
+		<nd ref="65650447"/>
+		<nd ref="8370489793"/>
+		<nd ref="65674905"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="149537"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100855"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9038727">
+		<nd ref="66465554"/>
+		<nd ref="66445771"/>
+		<nd ref="1755511991"/>
+		<nd ref="1755511993"/>
+		<nd ref="1755511988"/>
+		<nd ref="1755511986"/>
+		<nd ref="66453872"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="118356"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9040440">
+		<nd ref="66811503"/>
+		<nd ref="5900220765"/>
+		<nd ref="5900220766"/>
+		<nd ref="66468275"/>
+		<nd ref="5900220771"/>
+		<nd ref="5900220770"/>
+		<nd ref="66472762"/>
+		<nd ref="5900220769"/>
+		<nd ref="5900220768"/>
+		<nd ref="5900220767"/>
+		<nd ref="66427965"/>
+		<nd ref="5900220764"/>
+		<nd ref="66456756"/>
+		<nd ref="5900220760"/>
+		<nd ref="5900220756"/>
+		<nd ref="5900220763"/>
+		<nd ref="5900220759"/>
+		<nd ref="5900220755"/>
+		<nd ref="5900220758"/>
+		<nd ref="5900220762"/>
+		<nd ref="5900220757"/>
+		<nd ref="5900220761"/>
+		<nd ref="5900220754"/>
+		<nd ref="66470685"/>
+		<nd ref="66506572"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="176473"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102728"/>
+	</way>
+<way id="9085794">
+		<nd ref="66931493"/>
+		<nd ref="12024628322"/>
+		<nd ref="12024628308"/>
+		<nd ref="66991300"/>
+		<nd ref="12024628304"/>
+		<nd ref="12024628305"/>
+		<nd ref="12024628306"/>
+		<nd ref="12024628307"/>
+		<nd ref="66900786"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="massgis:way_id" v="110505"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091517"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="14.0"/>
+	</way>
+<way id="9088450">
+		<nd ref="67039950"/>
+		<nd ref="67065789"/>
+		<nd ref="67069403"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="178055"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="note" v="FIXME unreviewed oneway"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102959"/>
+		<tag k="start_date" v="01/06/2006"/>
+	</way>
+<way id="9100615">
+		<nd ref="67177014"/>
+		<nd ref="67268668"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="185067"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009103010"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9107306">
+		<nd ref="67300373"/>
+		<nd ref="67335153"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175022"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091228"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9107316">
+		<nd ref="67335153"/>
+		<nd ref="67364238"/>
+		<nd ref="8062506971"/>
+		<nd ref="12297788496"/>
+		<nd ref="67329061"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="175022"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009091228"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9321671">
+		<nd ref="70142461"/>
+		<nd ref="8320664728"/>
+		<nd ref="8320664722"/>
+		<nd ref="13879727529"/>
+		<nd ref="70108893"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="177967"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093414"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="9588750">
+		<nd ref="74352065"/>
+		<nd ref="74346245"/>
+		<nd ref="3832697954"/>
+		<nd ref="74331233"/>
+		<nd ref="3832697955"/>
+		<nd ref="74380505"/>
+		<nd ref="74353085"/>
+		<nd ref="74397772"/>
+		<nd ref="74398299"/>
+		<nd ref="74392680"/>
+		<nd ref="14025286314"/>
+		<nd ref="74332232"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="sidewalk:both" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9589503">
+		<nd ref="74397772"/>
+		<nd ref="74305086"/>
+		<nd ref="74346568"/>
+		<nd ref="74402702"/>
+		<nd ref="74398581"/>
+		<nd ref="74292076"/>
+		<nd ref="14023284810"/>
+		<nd ref="74399127"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lane_markings" v="no"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="sidewalk:both" v="yes"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9599359">
+		<nd ref="74623334"/>
+		<nd ref="74630950"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="197404"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101153"/>
+		<tag k="width" v="11.3"/>
+	</way>
+<way id="9605295">
+		<nd ref="74680423"/>
+		<nd ref="12288813819"/>
+		<nd ref="74557907"/>
+		<nd ref="12433596957"/>
+		<nd ref="74757409"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183934"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="oneway" v="-1"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094852"/>
+		<tag k="width" v="10.7"/>
+	</way>
+<way id="9694732">
+		<nd ref="65693520"/>
+		<nd ref="11983599006"/>
+		<nd ref="65638385"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="149537"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009100855"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="30006615">
+		<nd ref="330320087"/>
+		<nd ref="330316278"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="139747"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="54911895">
+		<nd ref="691031206"/>
+		<nd ref="691031039"/>
+		<nd ref="691031040"/>
+		<nd ref="691031046"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Scott Street"/>
+	</way>
+<way id="776672980">
+		<nd ref="74630950"/>
+		<nd ref="74614742"/>
+		<nd ref="7440945973"/>
+		<nd ref="74613123"/>
+		<nd ref="7911685666"/>
+		<nd ref="74614301"/>
+		<nd ref="74641837"/>
+		<nd ref="74626577"/>
+		<nd ref="6771646421"/>
+		<nd ref="74638882"/>
+		<nd ref="74623030"/>
+		<nd ref="74624706"/>
+		<nd ref="74644697"/>
+		<nd ref="74634129"/>
+		<nd ref="74657391"/>
+		<nd ref="74622923"/>
+		<nd ref="74643470"/>
+		<nd ref="74631184"/>
+		<nd ref="74656210"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="197404"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101153"/>
+		<tag k="width" v="11.3"/>
+	</way>
+<way id="989312223">
+		<nd ref="330327165"/>
+		<nd ref="330308775"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="139747"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="source" v="massgis_import_v0.1_20090107211829"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="1205123334">
+		<nd ref="74399127"/>
+		<nd ref="11168828304"/>
+		<nd ref="74354140"/>
+		<nd ref="74378746"/>
+		<nd ref="74371602"/>
+		<nd ref="74412044"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="name" v="Scott Street"/>
+	</way>
+<way id="1329035764">
+		<nd ref="13889992180"/>
+		<nd ref="13890052503"/>
+		<nd ref="5464263467"/>
+		<nd ref="69527271"/>
+		<nd ref="69499026"/>
+		<nd ref="5464263462"/>
+		<nd ref="69492717"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147540"/>
+		<tag k="name" v="Scott Street"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101223"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

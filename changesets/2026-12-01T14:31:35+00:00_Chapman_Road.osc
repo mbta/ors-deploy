@@ -1,0 +1,326 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="9005478">
+		<nd ref="65947970"/>
+		<nd ref="10205081103"/>
+		<nd ref="10205081108"/>
+		<nd ref="10205138739"/>
+		<nd ref="65979566"/>
+		<nd ref="9085383672"/>
+		<nd ref="65967854"/>
+		<nd ref="10205081091"/>
+		<nd ref="65931879"/>
+		<nd ref="10205138724"/>
+		<nd ref="10205138756"/>
+		<nd ref="10205138745"/>
+		<nd ref="10205138748"/>
+		<nd ref="10205081092"/>
+		<nd ref="10205138752"/>
+		<nd ref="10205138754"/>
+		<nd ref="10205200933"/>
+		<nd ref="10205138727"/>
+		<tag k="access" v="private"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="track"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="204156"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102630"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9005958">
+		<nd ref="66048659"/>
+		<nd ref="66057122"/>
+		<nd ref="66005915"/>
+		<nd ref="65941443"/>
+		<nd ref="66048100"/>
+		<nd ref="65993388"/>
+		<nd ref="10205138750"/>
+		<tag k="access" v="private"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="track"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="204156"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102630"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+<way id="9017718">
+		<nd ref="66209380"/>
+		<nd ref="66205709"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9233061">
+		<nd ref="69052022"/>
+		<nd ref="69034288"/>
+		<nd ref="69031658"/>
+		<nd ref="69055147"/>
+		<nd ref="69026959"/>
+		<nd ref="5479227964"/>
+		<nd ref="5479227939"/>
+		<nd ref="5479227963"/>
+		<nd ref="5479227962"/>
+		<nd ref="69037133"/>
+		<nd ref="5479227961"/>
+		<nd ref="69029510"/>
+		<nd ref="5479227937"/>
+		<nd ref="5479227960"/>
+		<nd ref="5479227938"/>
+		<nd ref="5479227959"/>
+		<nd ref="5479227936"/>
+		<nd ref="5479227958"/>
+		<nd ref="5479227935"/>
+		<nd ref="69034190"/>
+		<nd ref="5479227957"/>
+		<nd ref="5479227956"/>
+		<nd ref="69059391"/>
+		<nd ref="69022120"/>
+		<nd ref="5479227950"/>
+		<nd ref="5479227953"/>
+		<nd ref="69056750"/>
+		<nd ref="5479227951"/>
+		<nd ref="5479227952"/>
+		<nd ref="12014395380"/>
+		<nd ref="69027203"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9256723">
+		<nd ref="69340093"/>
+		<nd ref="69327876"/>
+		<nd ref="69297082"/>
+		<nd ref="69297998"/>
+		<nd ref="69313185"/>
+		<nd ref="69290486"/>
+		<nd ref="69332029"/>
+		<nd ref="69321618"/>
+		<nd ref="69310855"/>
+		<nd ref="69285506"/>
+		<nd ref="69306146"/>
+		<nd ref="69301094"/>
+		<nd ref="69348448"/>
+		<nd ref="69314835"/>
+		<nd ref="69269077"/>
+		<nd ref="69335800"/>
+		<nd ref="69325240"/>
+		<nd ref="69350605"/>
+		<nd ref="69285546"/>
+		<nd ref="69310860"/>
+		<nd ref="69311759"/>
+		<nd ref="69313122"/>
+		<nd ref="69356184"/>
+		<nd ref="69315860"/>
+		<nd ref="69343162"/>
+		<nd ref="69321197"/>
+		<nd ref="69314845"/>
+		<nd ref="69327824"/>
+		<nd ref="69283150"/>
+		<nd ref="69308957"/>
+		<nd ref="69355888"/>
+		<nd ref="9458879280"/>
+		<nd ref="69356780"/>
+		<nd ref="69317593"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="11.9"/>
+	</way>
+<way id="9274521">
+		<nd ref="69433906"/>
+		<nd ref="69432974"/>
+		<nd ref="69503849"/>
+		<nd ref="69499760"/>
+		<nd ref="69479295"/>
+		<nd ref="69443406"/>
+		<nd ref="69588590"/>
+		<nd ref="69434378"/>
+		<nd ref="69591678"/>
+		<nd ref="69467796"/>
+		<nd ref="69518160"/>
+		<nd ref="69477696"/>
+		<nd ref="69427602"/>
+		<nd ref="69564183"/>
+		<nd ref="69585089"/>
+		<nd ref="69458115"/>
+		<nd ref="69570394"/>
+		<nd ref="69453266"/>
+		<nd ref="69478904"/>
+		<nd ref="69602478"/>
+		<nd ref="69459873"/>
+		<nd ref="69479898"/>
+		<nd ref="69569515"/>
+		<nd ref="69542486"/>
+		<nd ref="69524185"/>
+		<nd ref="69467045"/>
+		<nd ref="69519907"/>
+		<nd ref="69480214"/>
+		<nd ref="8646591725"/>
+		<nd ref="69445493"/>
+		<nd ref="69498362"/>
+		<nd ref="69594090"/>
+		<nd ref="69500059"/>
+		<nd ref="69560995"/>
+		<nd ref="69562054"/>
+		<nd ref="8763078882"/>
+		<nd ref="69560436"/>
+		<nd ref="69539783"/>
+		<nd ref="69612085"/>
+		<nd ref="69470630"/>
+		<nd ref="8647021510"/>
+		<nd ref="69606139"/>
+		<nd ref="69568103"/>
+		<nd ref="69570873"/>
+		<nd ref="69429793"/>
+		<nd ref="69503527"/>
+		<nd ref="69439473"/>
+		<nd ref="69505114"/>
+		<nd ref="69461654"/>
+		<nd ref="69507964"/>
+		<nd ref="69477882"/>
+		<nd ref="69504074"/>
+		<nd ref="69552353"/>
+		<nd ref="69445212"/>
+		<nd ref="69526895"/>
+		<nd ref="69534910"/>
+		<nd ref="69583639"/>
+		<nd ref="69579709"/>
+		<nd ref="69450627"/>
+		<nd ref="69599087"/>
+		<nd ref="69597085"/>
+		<nd ref="69604150"/>
+		<nd ref="69604431"/>
+		<nd ref="69480168"/>
+		<nd ref="69565628"/>
+		<nd ref="69560421"/>
+		<nd ref="69483136"/>
+		<nd ref="69479781"/>
+		<nd ref="69445845"/>
+		<nd ref="69603588"/>
+		<nd ref="69494428"/>
+		<nd ref="69501157"/>
+		<nd ref="69434218"/>
+		<nd ref="69606710"/>
+		<nd ref="69543574"/>
+		<nd ref="69476199"/>
+		<nd ref="69476398"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9408375">
+		<nd ref="64559061"/>
+		<nd ref="71634161"/>
+		<nd ref="71436057"/>
+		<nd ref="71442448"/>
+		<nd ref="71615922"/>
+		<nd ref="71464219"/>
+		<nd ref="71435670"/>
+		<nd ref="71616337"/>
+		<nd ref="71555421"/>
+		<nd ref="71545157"/>
+		<nd ref="6061632319"/>
+		<nd ref="71466834"/>
+		<nd ref="71486811"/>
+		<nd ref="71646850"/>
+		<nd ref="71651077"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="129979"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092147"/>
+		<tag k="width" v="10.4"/>
+	</way>
+<way id="9536336">
+		<nd ref="73598992"/>
+		<nd ref="73640278"/>
+		<nd ref="7433411673"/>
+		<nd ref="7433411660"/>
+		<nd ref="73646400"/>
+		<nd ref="73660969"/>
+		<nd ref="73634950"/>
+		<nd ref="8204434099"/>
+		<nd ref="8204434109"/>
+		<nd ref="8958659184"/>
+		<nd ref="73639947"/>
+		<nd ref="8958659173"/>
+		<nd ref="73638153"/>
+		<nd ref="73646150"/>
+		<nd ref="73664714"/>
+		<nd ref="73656824"/>
+		<nd ref="73612291"/>
+		<nd ref="73659861"/>
+		<nd ref="73634102"/>
+		<nd ref="73601491"/>
+		<nd ref="73602363"/>
+		<nd ref="73612620"/>
+		<nd ref="73658703"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="625085955">
+		<nd ref="70606661"/>
+		<nd ref="6592339181"/>
+		<nd ref="6592339182"/>
+		<nd ref="6592339180"/>
+		<nd ref="5654306483"/>
+		<nd ref="70646697"/>
+		<nd ref="70608257"/>
+		<nd ref="5654306484"/>
+		<nd ref="70607297"/>
+		<nd ref="8397365575"/>
+		<nd ref="70639109"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="151217"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093550"/>
+		<tag k="start_date" v="29/06/2006"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1115819021">
+		<nd ref="10205138734"/>
+		<nd ref="10205200922"/>
+		<nd ref="10205138743"/>
+		<nd ref="10205138738"/>
+		<tag k="access" v="private"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="deficient"/>
+		<tag k="highway" v="track"/>
+		<tag k="lanes" v="1"/>
+		<tag k="massgis:way_id" v="204156"/>
+		<tag k="name" v="Chapman Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102630"/>
+		<tag k="surface" v="unpaved"/>
+		<tag k="width" v="6.1"/>
+	</way>
+  </modify>
+</osmChange>
