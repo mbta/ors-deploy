@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="9370881">
+		<nd ref="70969856"/>
+		<nd ref="70978559"/>
+		<nd ref="71010469"/>
+		<nd ref="71007534"/>
+		<nd ref="70979727"/>
+		<nd ref="71032815"/>
+		<nd ref="70997523"/>
+		<nd ref="70965644"/>
+		<nd ref="70960781"/>
+		<nd ref="70985500"/>
+		<nd ref="70976153"/>
+		<nd ref="71021131"/>
+		<nd ref="71038526"/>
+		<nd ref="71013500"/>
+		<nd ref="71008273"/>
+		<nd ref="71023419"/>
+		<nd ref="71026757"/>
+		<nd ref="13950031892"/>
+		<nd ref="70979789"/>
+		<nd ref="71005354"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182444"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="West Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094409"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9370924">
+		<nd ref="70979816"/>
+		<nd ref="70979884"/>
+		<nd ref="70996223"/>
+		<nd ref="71007542"/>
+		<nd ref="70995506"/>
+		<nd ref="71022917"/>
+		<nd ref="70982567"/>
+		<nd ref="71027177"/>
+		<nd ref="70976298"/>
+		<nd ref="70970518"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182444"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="West Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094409"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9371033">
+		<nd ref="70977060"/>
+		<nd ref="70998276"/>
+		<nd ref="5700636655"/>
+		<nd ref="70990110"/>
+		<nd ref="7404697947"/>
+		<nd ref="70963589"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182444"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="West Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094409"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="46114680">
+		<nd ref="71035486"/>
+		<nd ref="70960759"/>
+		<nd ref="71010228"/>
+		<nd ref="70983189"/>
+		<nd ref="71007171"/>
+		<nd ref="70973392"/>
+		<nd ref="71015594"/>
+		<nd ref="71041940"/>
+		<nd ref="70962906"/>
+		<nd ref="71013235"/>
+		<nd ref="70980818"/>
+		<nd ref="71000935"/>
+		<nd ref="70995317"/>
+		<nd ref="71006747"/>
+		<nd ref="71015764"/>
+		<nd ref="6769325772"/>
+		<nd ref="71032288"/>
+		<nd ref="71010907"/>
+		<nd ref="71024847"/>
+		<nd ref="70996595"/>
+		<nd ref="70968273"/>
+		<nd ref="70990990"/>
+		<nd ref="71035256"/>
+		<nd ref="71030282"/>
+		<nd ref="70969716"/>
+		<nd ref="70994609"/>
+		<nd ref="70990180"/>
+		<nd ref="70973791"/>
+		<nd ref="71017534"/>
+		<nd ref="6867284317"/>
+		<nd ref="70970613"/>
+		<nd ref="70962189"/>
+		<nd ref="70957140"/>
+		<nd ref="70964138"/>
+		<nd ref="71031075"/>
+		<nd ref="71021755"/>
+		<nd ref="70961616"/>
+		<nd ref="70987428"/>
+		<nd ref="71036777"/>
+		<nd ref="70999274"/>
+		<nd ref="71033197"/>
+		<nd ref="71033628"/>
+		<nd ref="71037430"/>
+		<nd ref="70959254"/>
+		<nd ref="71020521"/>
+		<nd ref="70996442"/>
+		<nd ref="70969371"/>
+		<nd ref="71043183"/>
+		<nd ref="71024161"/>
+		<nd ref="71039224"/>
+		<nd ref="70962953"/>
+		<nd ref="70958785"/>
+		<nd ref="70997801"/>
+		<nd ref="71036803"/>
+		<nd ref="71014000"/>
+		<nd ref="71001795"/>
+		<nd ref="70984719"/>
+		<nd ref="71017544"/>
+		<nd ref="71027309"/>
+		<nd ref="70997568"/>
+		<nd ref="70982593"/>
+		<nd ref="70957293"/>
+		<nd ref="71016394"/>
+		<nd ref="71004891"/>
+		<nd ref="70988069"/>
+		<nd ref="70978779"/>
+		<nd ref="70995036"/>
+		<nd ref="71007363"/>
+		<nd ref="71023053"/>
+		<nd ref="71011210"/>
+		<nd ref="70997054"/>
+		<nd ref="70970123"/>
+		<nd ref="71035305"/>
+		<nd ref="70985958"/>
+		<nd ref="70968718"/>
+		<nd ref="70999141"/>
+		<nd ref="71027425"/>
+		<nd ref="70977195"/>
+		<nd ref="71005354"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182444"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="West Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094409"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="46114681">
+		<nd ref="70970518"/>
+		<nd ref="71035486"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="182444"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="West Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094409"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="paved"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="311488126">
+		<nd ref="70988619"/>
+		<nd ref="70986335"/>
+		<nd ref="71014553"/>
+		<nd ref="6771733947"/>
+		<nd ref="6771733955"/>
+		<nd ref="6869270426"/>
+		<nd ref="70975740"/>
+		<nd ref="7864216358"/>
+		<nd ref="7864216364"/>
+		<nd ref="71017776"/>
+		<nd ref="70973185"/>
+		<nd ref="7078901975"/>
+		<nd ref="5898613061"/>
+		<nd ref="70994806"/>
+		<nd ref="7078901966"/>
+		<nd ref="7078901968"/>
+		<nd ref="70966578"/>
+		<nd ref="70963364"/>
+		<nd ref="13759508708"/>
+		<nd ref="6773886750"/>
+		<nd ref="70989974"/>
+		<nd ref="71004879"/>
+		<nd ref="71018826"/>
+		<nd ref="70979816"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="182444"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="name" v="West Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094409"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="311488127">
+		<nd ref="70963589"/>
+		<nd ref="70988619"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="bridge" v="yes"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="1"/>
+		<tag k="massgis:way_id" v="182444"/>
+		<tag k="maxspeed" v="35 mph"/>
+		<tag k="maxweight" v="11 st"/>
+		<tag k="maxweight:hgv" v="17 st"/>
+		<tag k="maxweight:hgv_articulated" v="27 st"/>
+		<tag k="name" v="West Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009094409"/>
+		<tag k="source:maxspeed" v="massgis"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1329990975">
+		<nd ref="64982023"/>
+		<nd ref="5738367489"/>
+		<nd ref="12305222141"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="good"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="108695"/>
+		<tag k="maxheight" v="14'0&quot;"/>
+		<tag k="name" v="West Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102447"/>
+		<tag k="width" v="12.2"/>
+	</way>
+  </modify>
+</osmChange>

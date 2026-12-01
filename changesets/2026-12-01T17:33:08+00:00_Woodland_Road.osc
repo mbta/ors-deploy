@@ -1,0 +1,665 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="8814314">
+		<nd ref="63571489"/>
+		<nd ref="11575154612"/>
+		<nd ref="63558929"/>
+		<nd ref="63567653"/>
+		<nd ref="63568328"/>
+		<nd ref="63560297"/>
+		<nd ref="63562812"/>
+		<nd ref="63566284"/>
+		<nd ref="63552531"/>
+		<nd ref="63536168"/>
+		<nd ref="63591875"/>
+		<nd ref="63532783"/>
+		<nd ref="63556099"/>
+		<nd ref="63587100"/>
+		<nd ref="63564658"/>
+		<nd ref="63567191"/>
+		<nd ref="63583772"/>
+		<nd ref="63567677"/>
+		<nd ref="63574339"/>
+		<nd ref="63591686"/>
+		<nd ref="63536025"/>
+		<nd ref="63579763"/>
+		<nd ref="63542529"/>
+		<nd ref="63566667"/>
+		<nd ref="63568044"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178829"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101959"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.7"/>
+	</way>
+<way id="8815409">
+		<nd ref="63589375"/>
+		<nd ref="11961961369"/>
+		<nd ref="11990883116"/>
+		<nd ref="63569291"/>
+		<nd ref="63535824"/>
+		<nd ref="63568044"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178829"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101959"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="9038679">
+		<nd ref="66454735"/>
+		<nd ref="1721363146"/>
+		<nd ref="66463176"/>
+		<nd ref="66464677"/>
+		<nd ref="66439457"/>
+		<nd ref="1721363156"/>
+		<nd ref="66457675"/>
+		<nd ref="1721363158"/>
+		<nd ref="66477351"/>
+		<nd ref="1721363159"/>
+		<nd ref="66484964"/>
+		<nd ref="1721363161"/>
+		<nd ref="1721363162"/>
+		<nd ref="13198167006"/>
+		<nd ref="603331849"/>
+		<nd ref="66468585"/>
+		<nd ref="66424219"/>
+		<nd ref="2334915967"/>
+		<nd ref="10134480428"/>
+		<nd ref="10134480429"/>
+		<nd ref="66464214"/>
+		<nd ref="10134480430"/>
+		<nd ref="66428856"/>
+		<nd ref="10134480431"/>
+		<nd ref="66468170"/>
+		<nd ref="10134480432"/>
+		<nd ref="10134480433"/>
+		<nd ref="66449212"/>
+		<nd ref="10134480434"/>
+		<nd ref="1477405709"/>
+		<nd ref="66446293"/>
+		<nd ref="10134480435"/>
+		<nd ref="66435458"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183513"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="9038680">
+		<nd ref="66473587"/>
+		<nd ref="1477405710"/>
+		<nd ref="66423372"/>
+		<nd ref="10134480436"/>
+		<nd ref="1477405708"/>
+		<nd ref="1477405707"/>
+		<nd ref="66453772"/>
+		<nd ref="1721363304"/>
+		<nd ref="66466341"/>
+		<nd ref="1721363282"/>
+		<nd ref="66481181"/>
+		<nd ref="66470256"/>
+		<nd ref="1477405706"/>
+		<nd ref="2334915965"/>
+		<nd ref="66439422"/>
+		<nd ref="12356177207"/>
+		<nd ref="940961064"/>
+		<nd ref="13198167004"/>
+		<nd ref="66438876"/>
+		<nd ref="66446957"/>
+		<nd ref="940961069"/>
+		<nd ref="2394117881"/>
+		<nd ref="66478285"/>
+		<nd ref="12803799814"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183513"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="9343080">
+		<nd ref="70571822"/>
+		<nd ref="10134480588"/>
+		<nd ref="1477406061"/>
+		<nd ref="10134481727"/>
+		<nd ref="70569790"/>
+		<nd ref="10134481728"/>
+		<nd ref="10134481729"/>
+		<nd ref="938178483"/>
+		<nd ref="938178484"/>
+		<nd ref="70580244"/>
+		<nd ref="70564617"/>
+		<nd ref="70587316"/>
+		<nd ref="10134481731"/>
+		<nd ref="70553632"/>
+		<nd ref="70580602"/>
+		<nd ref="10134481739"/>
+		<nd ref="938178487"/>
+		<nd ref="10134481741"/>
+		<nd ref="70566181"/>
+		<nd ref="10134060653"/>
+		<nd ref="938178488"/>
+		<nd ref="10134481707"/>
+		<nd ref="10134060654"/>
+		<nd ref="70565929"/>
+		<nd ref="10134060655"/>
+		<nd ref="10134060656"/>
+		<nd ref="938178490"/>
+		<nd ref="70584015"/>
+		<nd ref="70587794"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="59013037">
+		<nd ref="70580177"/>
+		<nd ref="10134061007"/>
+		<nd ref="1477406649"/>
+		<nd ref="1477406647"/>
+		<nd ref="10134060993"/>
+		<nd ref="70592353"/>
+		<nd ref="10134060994"/>
+		<nd ref="1477406640"/>
+		<nd ref="10134060995"/>
+		<nd ref="70593066"/>
+		<nd ref="10134060992"/>
+		<nd ref="12356177208"/>
+		<nd ref="70570571"/>
+		<nd ref="10134060979"/>
+		<nd ref="70571706"/>
+		<nd ref="1477406624"/>
+		<nd ref="10134060977"/>
+		<nd ref="70566344"/>
+		<nd ref="10134060976"/>
+		<nd ref="1477406619"/>
+		<nd ref="10134060974"/>
+		<nd ref="70588285"/>
+		<nd ref="10134060973"/>
+		<nd ref="1477406611"/>
+		<nd ref="10134060972"/>
+		<nd ref="70560214"/>
+		<nd ref="10134060971"/>
+		<nd ref="70576409"/>
+		<nd ref="10134060970"/>
+		<nd ref="1477406581"/>
+		<nd ref="10134060591"/>
+		<nd ref="10134060969"/>
+		<nd ref="10134060968"/>
+		<nd ref="70560697"/>
+		<nd ref="10134060965"/>
+		<nd ref="1477406580"/>
+		<nd ref="10134060966"/>
+		<nd ref="1477406579"/>
+		<nd ref="1477406578"/>
+		<nd ref="70583256"/>
+		<nd ref="1477406576"/>
+		<nd ref="10134060964"/>
+		<nd ref="1477406575"/>
+		<nd ref="10134060963"/>
+		<nd ref="70576471"/>
+		<nd ref="70572441"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="69706455">
+		<nd ref="70584180"/>
+		<nd ref="70594626"/>
+		<nd ref="10134060952"/>
+		<nd ref="70587002"/>
+		<nd ref="10134060951"/>
+		<nd ref="70556930"/>
+		<nd ref="1477406577"/>
+		<nd ref="10134480754"/>
+		<nd ref="70564576"/>
+		<nd ref="10134060950"/>
+		<nd ref="70561168"/>
+		<nd ref="10134060949"/>
+		<nd ref="832284881"/>
+		<nd ref="70583401"/>
+		<nd ref="10134060948"/>
+		<nd ref="70577117"/>
+		<nd ref="10134060596"/>
+		<nd ref="10134060947"/>
+		<nd ref="70582393"/>
+		<nd ref="1477406620"/>
+		<nd ref="10134060946"/>
+		<nd ref="70581460"/>
+		<nd ref="70568177"/>
+		<nd ref="1477406630"/>
+		<nd ref="10134060945"/>
+		<nd ref="70563376"/>
+		<nd ref="70562770"/>
+		<nd ref="5080155061"/>
+		<nd ref="10134060996"/>
+		<nd ref="70590143"/>
+		<nd ref="10134060997"/>
+		<nd ref="10134060597"/>
+		<nd ref="1477406644"/>
+		<nd ref="10134060598"/>
+		<nd ref="5080155053"/>
+		<nd ref="70580359"/>
+		<nd ref="10134061003"/>
+		<nd ref="70570964"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="69706456">
+		<nd ref="70570964"/>
+		<nd ref="10134061002"/>
+		<nd ref="10134061047"/>
+		<nd ref="10134061046"/>
+		<nd ref="1477406665"/>
+		<nd ref="10134061045"/>
+		<nd ref="1477406669"/>
+		<nd ref="70574579"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="591493236">
+		<nd ref="70577694"/>
+		<nd ref="70559314"/>
+		<nd ref="70567817"/>
+		<nd ref="70574163"/>
+		<nd ref="70583391"/>
+		<nd ref="10134481664"/>
+		<nd ref="70565661"/>
+		<nd ref="10134481663"/>
+		<nd ref="70579498"/>
+		<nd ref="10134481662"/>
+		<nd ref="70582632"/>
+		<nd ref="10134481661"/>
+		<nd ref="1477405754"/>
+		<nd ref="10134481659"/>
+		<nd ref="70588283"/>
+		<nd ref="10134481660"/>
+		<nd ref="70570577"/>
+		<nd ref="10134481657"/>
+		<nd ref="70567280"/>
+		<nd ref="70585579"/>
+		<nd ref="10134481656"/>
+		<nd ref="1721363410"/>
+		<nd ref="1477405722"/>
+		<nd ref="10134481655"/>
+		<nd ref="70593718"/>
+		<nd ref="1477405720"/>
+		<nd ref="10134480487"/>
+		<nd ref="70559732"/>
+		<nd ref="70565111"/>
+		<nd ref="10134481652"/>
+		<nd ref="1477405718"/>
+		<nd ref="70558177"/>
+		<nd ref="1477405716"/>
+		<nd ref="70563207"/>
+		<nd ref="70560710"/>
+		<nd ref="70560282"/>
+		<nd ref="1477405715"/>
+		<nd ref="1477405714"/>
+		<nd ref="1477405713"/>
+		<nd ref="70584096"/>
+		<nd ref="1477405712"/>
+		<nd ref="10134480407"/>
+		<nd ref="70578229"/>
+		<nd ref="10134480408"/>
+		<nd ref="1477405711"/>
+		<nd ref="66473587"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="591493239">
+		<nd ref="66435458"/>
+		<nd ref="70586629"/>
+		<nd ref="70565693"/>
+		<nd ref="938178474"/>
+		<nd ref="10134480409"/>
+		<nd ref="70576354"/>
+		<nd ref="938178475"/>
+		<nd ref="70593604"/>
+		<nd ref="938178477"/>
+		<nd ref="70569376"/>
+		<nd ref="70580011"/>
+		<nd ref="70590318"/>
+		<nd ref="10134481653"/>
+		<nd ref="1477405717"/>
+		<nd ref="938178480"/>
+		<nd ref="70585047"/>
+		<nd ref="938178482"/>
+		<nd ref="70555191"/>
+		<nd ref="1477405719"/>
+		<nd ref="70556705"/>
+		<nd ref="10134481654"/>
+		<nd ref="70581199"/>
+		<nd ref="1477405721"/>
+		<nd ref="70564488"/>
+		<nd ref="70589438"/>
+		<nd ref="70558917"/>
+		<nd ref="70553269"/>
+		<nd ref="1477405734"/>
+		<nd ref="70565097"/>
+		<nd ref="1477405756"/>
+		<nd ref="70568139"/>
+		<nd ref="70561118"/>
+		<nd ref="70577083"/>
+		<nd ref="70563203"/>
+		<nd ref="70566723"/>
+		<nd ref="10134480590"/>
+		<nd ref="10134480589"/>
+		<nd ref="70571822"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="1316117405">
+		<nd ref="63567733"/>
+		<nd ref="11961961305"/>
+		<nd ref="11990855866"/>
+		<nd ref="63541280"/>
+		<nd ref="63533586"/>
+		<nd ref="63542120"/>
+		<nd ref="12282304589"/>
+		<nd ref="63564354"/>
+		<nd ref="12282304590"/>
+		<nd ref="63577439"/>
+		<nd ref="63570519"/>
+		<nd ref="12282304591"/>
+		<nd ref="63533128"/>
+		<nd ref="12282304592"/>
+		<nd ref="63553824"/>
+		<nd ref="63536618"/>
+		<nd ref="63573851"/>
+		<nd ref="63592019"/>
+		<nd ref="3187109403"/>
+		<nd ref="13846830636"/>
+		<nd ref="12181886270"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="178829"/>
+		<tag k="maxspeed" v="20 mph"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009101959"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="12.2"/>
+	</way>
+<way id="1360870382">
+		<nd ref="70561338"/>
+		<nd ref="70553753"/>
+		<nd ref="10134481706"/>
+		<nd ref="1477406450"/>
+		<nd ref="70589780"/>
+		<nd ref="1477406388"/>
+		<nd ref="70586717"/>
+		<nd ref="70559835"/>
+		<nd ref="70583992"/>
+		<nd ref="70559360"/>
+		<nd ref="70575909"/>
+		<nd ref="12356177224"/>
+		<nd ref="10134481627"/>
+		<nd ref="1477406109"/>
+		<nd ref="70557108"/>
+		<nd ref="10134481635"/>
+		<nd ref="938178501"/>
+		<nd ref="10134481634"/>
+		<nd ref="10134481633"/>
+		<nd ref="70555711"/>
+		<nd ref="10134481632"/>
+		<nd ref="1477406060"/>
+		<nd ref="10134481631"/>
+		<nd ref="70577694"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="1360870383">
+		<nd ref="70587794"/>
+		<nd ref="70559452"/>
+		<nd ref="70558279"/>
+		<nd ref="938178492"/>
+		<nd ref="938178493"/>
+		<nd ref="10134060660"/>
+		<nd ref="70554984"/>
+		<nd ref="10134060661"/>
+		<nd ref="938178402"/>
+		<nd ref="70577616"/>
+		<nd ref="10134060662"/>
+		<nd ref="70585126"/>
+		<nd ref="10134060663"/>
+		<nd ref="1477406546"/>
+		<nd ref="70588184"/>
+		<nd ref="1477406557"/>
+		<nd ref="10134060664"/>
+		<nd ref="70587278"/>
+		<nd ref="1477406562"/>
+		<nd ref="10134060665"/>
+		<nd ref="70588870"/>
+		<nd ref="1477406566"/>
+		<nd ref="70577825"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="1382943378">
+		<nd ref="12803799814"/>
+		<nd ref="66443511"/>
+		<nd ref="1721363151"/>
+		<nd ref="1721363148"/>
+		<nd ref="1721363147"/>
+		<nd ref="66447190"/>
+		<nd ref="12803799813"/>
+		<nd ref="940961277"/>
+		<nd ref="66424412"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="183513"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes" v="none|right"/>
+		<tag k="width" v="30.2"/>
+	</way>
+<way id="1436596135">
+		<nd ref="70577825"/>
+		<nd ref="70570066"/>
+		<nd ref="10134060669"/>
+		<nd ref="70589273"/>
+		<nd ref="10134060673"/>
+		<nd ref="70576189"/>
+		<nd ref="70584180"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk" v="no"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="1436596136">
+		<nd ref="70589870"/>
+		<nd ref="1477406567"/>
+		<nd ref="70572764"/>
+		<nd ref="938178401"/>
+		<nd ref="1477406564"/>
+		<nd ref="70570452"/>
+		<nd ref="1721363532"/>
+		<nd ref="1477406553"/>
+		<nd ref="10134060646"/>
+		<nd ref="70580797"/>
+		<nd ref="10134060647"/>
+		<nd ref="1477406538"/>
+		<nd ref="10134060648"/>
+		<nd ref="938178403"/>
+		<nd ref="10134060649"/>
+		<nd ref="70576980"/>
+		<nd ref="70558060"/>
+		<nd ref="10134060659"/>
+		<nd ref="1477406497"/>
+		<nd ref="70561338"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+<way id="1436596141">
+		<nd ref="70572441"/>
+		<nd ref="70589870"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="massgis:way_id" v="211827"/>
+		<tag k="name" v="Woodland Road"/>
+		<tag k="oneway" v="yes"/>
+		<tag k="sidewalk:left" v="no"/>
+		<tag k="sidewalk:right" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009093540"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="24.4"/>
+	</way>
+  </modify>
+</osmChange>

@@ -81,12 +81,14 @@ else
   osmconvert files/data.osm.pbf -o=files/data.o5m
 fi
 
+osmfilter files/data.o5m --ignore-dependencies --keep= --keep-ways="hgv=no or hgv=destination" --drop="name=Storrow\ Drive or amenity=" -o=tmp/no-hgv.o5m
+
 if [[ "$config" ]]; then
   printf "Filtering OSM data for ways with %s\n $config"
-  osmfilter files/data.o5m --parameter-file="$config" --ignore-dependencies -o=tmp/filtered.o5m
+  osmfilter tmp/no-hgv.o5m --parameter-file="$config" --ignore-dependencies -o=tmp/filtered.o5m
 else
   printf "Filtering OSM data for ways with %s\n $search_key=$search_value"
-  osmfilter files/data.o5m --ignore-dependencies --keep= --keep-ways="hgv=no and $search_key=$search_value" --drop="name=Storrow\ Drive or amenity=" -o=tmp/filtered.o5m
+  osmfilter tmp/no-hgv.o5m --ignore-dependencies --keep-ways="$search_key=$search_value" -o=tmp/filtered.o5m
 fi
 
 printf "Modifying filtered OSM tags with %s\n" "$modify_string"

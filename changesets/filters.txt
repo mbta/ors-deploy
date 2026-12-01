@@ -1,14 +1,5 @@
---keep=""
-
---drop="
-name=Storrow\ Drive OR
-hgv=designated OR
-amenity=
-"
-
 --keep-ways="
-(hgv=no OR hgv=destination) AND
-(name=Adams\ Street OR
+name=Adams\ Street OR
 name=Advance\ Street OR
 name=Albion\ Street OR
 name=Alewife\ Brook\ Parkway OR
@@ -143,4 +134,4 @@ name=Winthrop\ Avenue OR
 name=Winthrop\ Shore\ Drive OR
 name=Woodland\ Road OR
 ref=I\ 93
-)"
+"
