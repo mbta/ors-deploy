@@ -37,8 +37,6 @@ It will typically take a while to start. Check its status with
 
 - `bash generate_changeset.sh -f "filters.txt"`
 
-3. If it would be helpful to actually look up height or hgv restrictions, or would like to see all properties by way id, use https://overpass-turbo.eu/
-
-Zoom in on the area of interest and use the "Wizard" to generate with simple filters like `hgv=no` or `name=Devine Road` or `massgis:way_id=208556`.
+3. If it would be helpful to actually look up height or hgv restrictions, or would like to see all properties by way id, use https://overpass-turbo.eu/ Zoom in on the area of interest and use the "Wizard" to generate with simple filters like `hgv=no` or `name=Devine Road` or `massgis:way_id=208556`.
 
 4. If the build is running out of memory locally, you will likely need to increase the memory limit of containers in your docker or colima settings. Verify that the memory limit is what you set via `docker info --format '{{.MemTotal}}'`, as sometimes the terminal or docker may need restarting.
