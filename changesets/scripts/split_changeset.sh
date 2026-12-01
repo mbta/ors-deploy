@@ -34,5 +34,5 @@ while read -r ref; do
 done < refs.txt
 
 rm refs.txt
-#rm "$input_file"
+rm "$input_file"
  
