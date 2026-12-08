@@ -5,6 +5,7 @@ The changesets were created to get the ways for all "problem" roads where heavy 
 Script is meant to automate the creation of changeset files to keep track of changes made to Open
 Street Map data. Script builds a dockerfile with `osmctools` to perform operations on OSM data.
 `.osc` changeset files in `/changesets` will be applied to the OSM data when `ors-deploy` is deployed.
+Generated filenames use Windows-compatible characters.
 
 The `filters.txt` osmfilter config is meant to take the guesswork out of which changesets are needed. It may need to be updated as road names change, or new hgv properties are used.
 
@@ -27,7 +28,7 @@ OR one-by-one key-value filters
 
 # Split Changeset Script
 
-Script to split up a changeset by name and create an individual changeset for each name. This makes evaluating whether the generated changeset is composed of the roads we are interested in.
+Script to split up a changeset by name and create an individual changeset for each name. Unnamed ways are grouped by reference. This makes evaluating whether the generated changeset is composed of the roads we are interested in. Output filenames are sanitized for Windows compatibility.
 
 ## Usage
 

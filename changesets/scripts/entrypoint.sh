@@ -94,7 +94,7 @@ fi
 printf "Modifying filtered OSM tags with %s\n" "$modify_string"
 osmfilter tmp/filtered.o5m --modify-tags="$modify_string" --drop-version -o=tmp/modified.o5m
 
-timestamp=$(date -Iseconds -u)
+timestamp=$(date -u +'%Y-%m-%dT%H-%M-%SZ')
 changeset_name="$timestamp"_changeset.osc
 
 printf "Creating changeset file: %s\n" "$changeset_name"
