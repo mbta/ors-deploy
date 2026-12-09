@@ -27,7 +27,7 @@ OR one-by-one key-value filters
 
 # Split Changeset Script
 
-Script to split up a changeset by name and create an individual changeset for each name. This makes evaluating whether the generated changeset is composed of the roads we are interested in.
+Script to split up a changeset by name and create an individual changeset for each name. This allows us to evaluate whether the generated changeset is composed of the roads we are interested in.
 
 ## Usage
 
