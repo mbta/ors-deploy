@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="9075955">
+		<nd ref="66920503"/>
+		<nd ref="12026952924"/>
+		<nd ref="66935306"/>
+		<nd ref="66936611"/>
+		<nd ref="66952235"/>
+		<nd ref="66940408"/>
+		<nd ref="66935030"/>
+		<nd ref="13360650908"/>
+		<nd ref="13360650909"/>
+		<nd ref="66953276"/>
+		<nd ref="66919429"/>
+		<nd ref="12026952953"/>
+		<nd ref="66954690"/>
+		<nd ref="66938511"/>
+		<nd ref="66954778"/>
+		<nd ref="66951407"/>
+		<nd ref="12026952948"/>
+		<nd ref="66935091"/>
+		<nd ref="66933069"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="122376"/>
+		<tag k="name" v="North Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009102940"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="7.6"/>
+	</way>
+<way id="9225029">
+		<nd ref="68752892"/>
+		<nd ref="1649257101"/>
+		<nd ref="13087976574"/>
+		<nd ref="13087976570"/>
+		<nd ref="13087976586"/>
+		<nd ref="13087976571"/>
+		<nd ref="68917643"/>
+		<nd ref="2070920385"/>
+		<tag k="cycleway" v="shared_lane"/>
+		<tag k="flood_prone" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="North Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="9328032">
+		<nd ref="70374542"/>
+		<nd ref="70372911"/>
+		<nd ref="70295108"/>
+		<nd ref="70381662"/>
+		<nd ref="70318342"/>
+		<nd ref="70398950"/>
+		<nd ref="70389907"/>
+		<nd ref="70386397"/>
+		<nd ref="70307719"/>
+		<nd ref="70311686"/>
+		<nd ref="70328440"/>
+		<nd ref="70372631"/>
+		<nd ref="70359948"/>
+		<nd ref="70394906"/>
+		<nd ref="70392932"/>
+		<nd ref="70363406"/>
+		<nd ref="70350597"/>
+		<nd ref="70388272"/>
+		<nd ref="70354111"/>
+		<nd ref="70327000"/>
+		<nd ref="70327307"/>
+		<nd ref="70340020"/>
+		<nd ref="70359961"/>
+		<nd ref="70320300"/>
+		<nd ref="9078429833"/>
+		<nd ref="70347213"/>
+		<nd ref="70375466"/>
+		<nd ref="70381065"/>
+		<nd ref="9078429831"/>
+		<nd ref="70317251"/>
+		<nd ref="6453664596"/>
+		<nd ref="70397916"/>
+		<nd ref="70367583"/>
+		<nd ref="70364526"/>
+		<nd ref="70369960"/>
+		<nd ref="70371093"/>
+		<nd ref="70374389"/>
+		<nd ref="70323478"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="147284"/>
+		<tag k="name" v="North Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092036"/>
+		<tag k="width" v="9.5"/>
+	</way>
+<way id="859127272">
+		<nd ref="6600825870"/>
+		<nd ref="1691754948"/>
+		<nd ref="68751346"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="flood_prone" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="North Street"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="859127273">
+		<nd ref="6600825869"/>
+		<nd ref="14101054200"/>
+		<nd ref="6600825870"/>
+		<tag k="flood_prone" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="layer" v="-1"/>
+		<tag k="lit" v="yes"/>
+		<tag k="maxheight" v="11'0&quot;"/>
+		<tag k="maxheight:signed" v="yes"/>
+		<tag k="name" v="North Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+<way id="1450329122">
+		<nd ref="2070920385"/>
+		<nd ref="6600825869"/>
+		<tag k="flood_prone" v="yes"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="residential"/>
+		<tag k="lanes" v="2"/>
+		<tag k="lit" v="yes"/>
+		<tag k="name" v="North Street"/>
+		<tag k="surface" v="asphalt"/>
+	</way>
+  </modify>
+</osmChange>

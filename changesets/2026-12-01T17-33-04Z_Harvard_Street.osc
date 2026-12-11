@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osmChange version="0.6" generator="osmconvert 0.8.10">
+	<bounds minlat="40.82573" minlon="-73.51096" maxlat="42.88768" maxlon="-68.71948"/>
+<modify>
+<way id="9039100">
+		<nd ref="9953730677"/>
+		<nd ref="66473838"/>
+		<nd ref="11384964845"/>
+		<nd ref="66478930"/>
+		<nd ref="66477122"/>
+		<nd ref="66480195"/>
+		<nd ref="5456607812"/>
+		<nd ref="9953730674"/>
+		<nd ref="5456607808"/>
+		<nd ref="5456607811"/>
+		<nd ref="11378905310"/>
+		<nd ref="66445414"/>
+		<nd ref="11378905312"/>
+		<nd ref="11378905315"/>
+		<nd ref="66424601"/>
+		<nd ref="11345697797"/>
+		<nd ref="66456701"/>
+		<nd ref="11345671446"/>
+		<nd ref="12762162751"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="162354"/>
+		<tag k="name" v="Harvard Street"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="9506486">
+		<nd ref="73086688"/>
+		<nd ref="10749771024"/>
+		<nd ref="1399784652"/>
+		<nd ref="1399784633"/>
+		<nd ref="73079027"/>
+		<nd ref="1399784635"/>
+		<nd ref="73105165"/>
+		<nd ref="73066634"/>
+		<nd ref="1399784632"/>
+		<nd ref="73106313"/>
+		<nd ref="73133093"/>
+		<nd ref="1399784639"/>
+		<nd ref="73041930"/>
+		<nd ref="1399784638"/>
+		<nd ref="73116675"/>
+		<nd ref="73089541"/>
+		<nd ref="73059766"/>
+		<nd ref="13565829888"/>
+		<nd ref="73119731"/>
+		<nd ref="13565829881"/>
+		<nd ref="13565829882"/>
+		<nd ref="13565829887"/>
+		<nd ref="73085810"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201973"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Harvard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="591691931">
+		<nd ref="73122136"/>
+		<nd ref="10754701137"/>
+		<nd ref="73048441"/>
+		<nd ref="13890328420"/>
+		<nd ref="13890328422"/>
+		<nd ref="73135539"/>
+		<nd ref="73124884"/>
+		<nd ref="10754700913"/>
+		<nd ref="73084901"/>
+		<nd ref="9652950203"/>
+		<nd ref="10749771062"/>
+		<nd ref="73113082"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201973"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Harvard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="649720793">
+		<nd ref="73113082"/>
+		<nd ref="10749771064"/>
+		<nd ref="9652950202"/>
+		<nd ref="9652950201"/>
+		<nd ref="73059591"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201973"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Harvard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="652031699">
+		<nd ref="73059591"/>
+		<nd ref="10749771021"/>
+		<nd ref="73086688"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="tertiary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="201973"/>
+		<tag k="maxspeed" v="25 mph"/>
+		<tag k="name" v="Harvard Street"/>
+		<tag k="source" v="massgis_import_v0.1_20071009092358"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="15.2"/>
+	</way>
+<way id="1351016951">
+		<nd ref="66481280"/>
+		<nd ref="7868819766"/>
+		<nd ref="7687097334"/>
+		<nd ref="66444079"/>
+		<nd ref="5456607818"/>
+		<nd ref="9953730677"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="2"/>
+		<tag k="massgis:way_id" v="162354"/>
+		<tag k="name" v="Harvard Street"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="width" v="13.4"/>
+	</way>
+<way id="1378314577">
+		<nd ref="12762162751"/>
+		<nd ref="9962830086"/>
+		<nd ref="66440128"/>
+		<tag k="attribution" v="Office of Geographic and Environmental Information (MassGIS)"/>
+		<tag k="condition" v="fair"/>
+		<tag k="cycleway:both" v="no"/>
+		<tag k="hgv" v="yes"/>
+		<tag k="highway" v="secondary"/>
+		<tag k="lanes" v="3"/>
+		<tag k="lanes:backward" v="1"/>
+		<tag k="lanes:forward" v="2"/>
+		<tag k="massgis:way_id" v="162354"/>
+		<tag k="name" v="Harvard Street"/>
+		<tag k="parking:both" v="no"/>
+		<tag k="sidewalk:both" v="separate"/>
+		<tag k="source" v="massgis_import_v0.1_20071009090921"/>
+		<tag k="surface" v="asphalt"/>
+		<tag k="turn:lanes:forward" v="left|none"/>
+		<tag k="width" v="13.4"/>
+	</way>
+  </modify>
+</osmChange>
